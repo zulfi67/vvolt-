@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="VVolt Capsule : la batterie vélo avec quatre ports USB-C et des plaques à induction à l'intérieur. Concept 3D interactif.">
+<meta property="og:title" content="VVolt Capsule">
+<meta name="theme-color" content="#0A0F24">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23FFB547'/%3E%3Cpath d='M18 5 L9 18 H16 L13 27 L23 13 H16 Z' fill='%230A0F24'/%3E%3C/svg%3E">
+<style>body{margin:0}img{max-width:100%}</style>
+<title>VVolt Capsule</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: product reveal. A live 3D model of the battery is the hero, with a numbered feature panel beside it; specs and use cases follow. One committed dark "night ride" look shared with the VVolt sites. */
+:root {
+  color-scheme: dark;
+  --night: #0A0F24;
+  --night-2: #111836;
+  --night-3: #1A2350;
+  --line: #28336A;
+  --star: #F2F0FF;
+  --mist: #A3ACD3;
+  --amber: #FFB547;
+  --mint: #6FE3C1;
+  --f-display: "Bricolage Grotesque", "Arial Black", system-ui, sans-serif;
+  --f-body: "Figtree", "Segoe UI", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { background: var(--night); color: var(--star); font-family: var(--f-body); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1240px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--f-display); margin: 0; line-height: 1.02; letter-spacing: -0.02em; text-wrap: balance; }
+p { margin: 0; }
+.kicker { font-family: var(--f-mono); font-size: .76rem; letter-spacing: .14em; text-transform: uppercase; color: var(--amber); }
+:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; border-radius: 8px; }
+
+header.top .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-block: 18px; }
+.logo { display: flex; align-items: center; gap: 10px; font-family: var(--f-display); font-weight: 800; font-size: 1.25rem; }
+.logo svg { width: 30px; height: 30px; }
+.tag { font-family: var(--f-mono); font-size: .78rem; color: var(--mist); border: 1px solid var(--line); padding: 6px 10px; border-radius: 99px; }
+
+.intro { padding-block: 24px 28px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 32px; align-items: end; }
+.intro h1 { font-size: clamp(3rem, 8vw, 6.4rem); font-weight: 800; letter-spacing: -0.045em; line-height: .9; }
+.intro h1 span { color: var(--amber); }
+.intro p.lead { color: var(--mist); font-size: 1.12rem; max-width: 52ch; }
+@media (max-width: 860px) { .intro { grid-template-columns: 1fr; } }
+
+/* Viewer */
+.viewer { display: grid; grid-template-columns: 1fr 360px; gap: 16px; }
+.stage { position: relative; min-width: 0; border-radius: 28px; overflow: hidden; background: radial-gradient(90% 80% at 50% 45%, #1C2658 0%, #0D1330 60%, #090D20 100%); border: 1px solid var(--line); aspect-ratio: 16 / 11; max-width: 100%; }
+.stage canvas { display: block; width: 100%; height: 100%; touch-action: pan-y; cursor: grab; }
+.stage canvas:active { cursor: grabbing; }
+.hot { position: absolute; left: 0; top: 0; width: 28px; height: 28px; margin: -14px 0 0 -14px; border-radius: 50%; border: 0; cursor: pointer; font: 700 .8rem var(--f-mono); color: #170E02; background: var(--amber); box-shadow: 0 0 0 4px rgba(255,181,71,.25); transition: transform .15s, box-shadow .15s, opacity .2s; will-change: transform; }
+.hot[aria-pressed="true"] { background: var(--star); box-shadow: 0 0 0 6px rgba(242,240,255,.25); }
+.hint { position: absolute; left: 16px; bottom: 14px; font-family: var(--f-mono); font-size: .75rem; color: var(--mist); background: rgba(10,15,36,.7); padding: 6px 10px; border-radius: 8px; pointer-events: none; }
+.toolbar { position: absolute; left: 12px; right: 12px; top: 12px; display: flex; gap: 8px; flex-wrap: wrap; }
+.tb { font: 600 .85rem var(--f-body); color: var(--star); background: rgba(17,24,54,.82); border: 1px solid var(--line); padding: 9px 12px; border-radius: 10px; cursor: pointer; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.tb:hover { border-color: var(--mist); }
+.tb[aria-pressed="true"] { background: var(--amber); color: #170E02; border-color: var(--amber); }
+.tb.sep { margin-left: auto; }
+.fallback { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 24px; color: var(--mist); }
+
+.panel { background: var(--night-2); border: 1px solid var(--line); border-radius: 28px; padding: 22px; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.panel h2 { font-size: 1.35rem; margin-bottom: 8px; }
+.feat { display: grid; grid-template-columns: 30px 1fr; gap: 12px; text-align: left; background: transparent; border: 1px solid transparent; color: inherit; font: inherit; padding: 12px; border-radius: 16px; cursor: pointer; }
+.feat:hover { background: var(--night-3); }
+.feat[aria-pressed="true"] { background: var(--night-3); border-color: var(--line); }
+.feat .n { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--amber); color: #170E02; font: 700 .8rem var(--f-mono); }
+.feat[aria-pressed="true"] .n { background: var(--star); }
+.feat b { display: block; font-weight: 700; line-height: 1.3; }
+.feat small { display: block; color: var(--mist); font-size: .9rem; line-height: 1.45; margin-top: 4px; }
+@media (max-width: 1000px) { .viewer { grid-template-columns: 1fr; } .stage { aspect-ratio: 4 / 3; } }
+@media (max-width: 560px) { .stage { aspect-ratio: 3 / 4; } .tb.sep { margin-left: 0; } }
+
+/* Below */
+section.band { padding-block: 88px; }
+.head { display: grid; gap: 14px; max-width: 720px; margin-bottom: 40px; }
+.head h2 { font-size: clamp(2rem, 4.6vw, 3.3rem); font-weight: 800; }
+.head p { color: var(--mist); font-size: 1.08rem; }
+.modes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.mode { background: var(--night-2); border: 1px solid var(--line); border-radius: 24px; padding: 26px; display: grid; gap: 12px; align-content: start; min-width: 0; }
+.mode svg { width: 100%; height: auto; max-width: 260px; }
+.mode h3 { font-size: 1.3rem; }
+.mode p { color: var(--mist); }
+.mode .unit { font-family: var(--f-mono); font-size: .82rem; color: var(--amber); }
+@media (max-width: 900px) { .modes { grid-template-columns: 1fr; } }
+.specs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 40px; }
+.spec { border-top: 1px solid var(--line); padding: 16px 0; display: grid; gap: 2px; }
+.spec span { color: var(--mist); font-size: .88rem; }
+.spec b { font-family: var(--f-mono); font-weight: 600; font-variant-numeric: tabular-nums; }
+@media (max-width: 860px) { .specs { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .specs { grid-template-columns: 1fr; } }
+.note { margin-top: 32px; color: var(--mist); font-size: .88rem; max-width: 80ch; }
+footer { border-top: 1px solid var(--line); padding-block: 32px; color: var(--mist); font-size: .9rem; }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="logo">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#FFB547"/><path d="M18 5 L9 18 H16 L13 27 L23 13 H16 Z" fill="#0A0F24"/></svg>
+      VVolt
+    </div>
+    <span class="tag">Concept produit · 2026</span>
+  </div>
+</header>
+
+<main>
+  <div class="wrap intro">
+    <div>
+      <p class="kicker">Nouvelle batterie VVolt</p>
+      <h1 style="margin-top:14px">VVolt <span>Capsule</span></h1>
+    </div>
+    <p class="lead">Une batterie qui s'ouvre comme un écrin. Tu branches tes appareils sur les ports USB-C du côté, ou tu les poses à l'intérieur, sur les plaques à induction. Tu refermes, et tout se recharge pendant que tu roules.</p>
+  </div>
+
+  <div class="wrap viewer">
+    <div class="stage" id="stage">
+      <canvas id="c" aria-label="Modèle 3D de la batterie VVolt Capsule. Glisse pour la faire tourner."></canvas>
+      <div class="toolbar" role="toolbar" aria-label="Commandes du modèle 3D">
+        <button class="tb" id="lidBtn" type="button" aria-pressed="true">Couvercle ouvert</button>
+        <button class="tb" id="chgBtn" type="button" aria-pressed="true">Recharge en cours</button>
+        <button class="tb sep" type="button" data-view="overview">Vue d'ensemble</button>
+        <button class="tb" type="button" data-view="top">Intérieur</button>
+        <button class="tb" type="button" data-view="ports">Ports USB-C</button>
+      </div>
+      <p class="hint" id="hint">Glisse pour faire tourner la batterie</p>
+      <div id="hots"></div>
+      <div class="fallback" id="fallback" hidden><p>Le modèle 3D n'a pas pu s'afficher sur cet appareil. Les caractéristiques de la VVolt Capsule sont détaillées à côté et plus bas.</p></div>
+    </div>
+
+    <aside class="panel" aria-label="Ce qu'il y a sur la batterie">
+      <h2>Fais le tour</h2>
+      <div id="feats"></div>
+    </aside>
+  </div>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="head">
+        <p class="kicker">Trois façons de charger</p>
+        <h2>Avec un câble, sans câble, ou les deux à la fois.</h2>
+        <p>Jusqu'à six appareils en même temps : quatre sur les ports USB-C, deux posés à l'intérieur.</p>
+      </div>
+      <div class="modes">
+        <div class="mode">
+          <svg viewBox="0 0 260 120" aria-hidden="true">
+            <rect x="10" y="30" width="150" height="70" rx="16" fill="#1A2350" stroke="#28336A" stroke-width="2"/>
+            <g fill="#FFB547"><rect x="156" y="40" width="8" height="10" rx="2"/><rect x="156" y="55" width="8" height="10" rx="2"/><rect x="156" y="70" width="8" height="10" rx="2"/><rect x="156" y="85" width="8" height="10" rx="2"/></g>
+            <path d="M164 45 C200 45 196 20 228 20" fill="none" stroke="#F2F0FF" stroke-width="3" stroke-linecap="round"/>
+            <rect x="226" y="6" width="26" height="44" rx="5" fill="#0A0F24" stroke="#A3ACD3" stroke-width="2"/>
+            <path d="M239 16 L233 28 H238 L236 38 L243 25 H238 Z" fill="#FFB547"/>
+          </svg>
+          <h3>Branché sur le côté</h3>
+          <p>Quatre ports USB-C pour le téléphone, le GPS du vélo, une lampe ou une tablette. Ils chargent même couvercle fermé.</p>
+          <span class="unit">4 × USB-C · 65 W partagés</span>
+        </div>
+        <div class="mode">
+          <svg viewBox="0 0 260 120" aria-hidden="true">
+            <rect x="20" y="20" width="220" height="90" rx="20" fill="#1A2350" stroke="#28336A" stroke-width="2"/>
+            <circle cx="95" cy="65" r="34" fill="none" stroke="#FFB547" stroke-width="2"/><circle cx="95" cy="65" r="22" fill="none" stroke="#FFB547" stroke-width="2" opacity=".6"/>
+            <rect x="62" y="44" width="66" height="42" rx="7" fill="#0A0F24" stroke="#A3ACD3" stroke-width="2"/>
+            <circle cx="185" cy="65" r="22" fill="none" stroke="#FFB547" stroke-width="2"/>
+            <rect x="171" y="54" width="28" height="22" rx="10" fill="#F2F0FF"/>
+          </svg>
+          <h3>Posé à l'intérieur</h3>
+          <p>Ouvre le couvercle et pose ton téléphone et tes écouteurs sur les plaques à induction. Aucun câble à brancher.</p>
+          <span class="unit">Qi2 15 W + 5 W</span>
+        </div>
+        <div class="mode">
+          <svg viewBox="0 0 260 120" aria-hidden="true">
+            <circle cx="55" cy="80" r="34" fill="none" stroke="#A3ACD3" stroke-width="3"/>
+            <circle cx="205" cy="80" r="34" fill="none" stroke="#A3ACD3" stroke-width="3"/>
+            <path d="M55 80 L110 82 L98 40 Z M98 42 L170 40 L176 54 L110 82 M176 54 L205 80" fill="none" stroke="#A3ACD3" stroke-width="3" stroke-linejoin="round"/>
+            <rect x="112" y="22" width="60" height="22" rx="7" fill="#FFB547"/>
+            <circle cx="205" cy="80" r="7" fill="#FFB547"/>
+            <path d="M205 73 C200 55 186 50 172 40" fill="none" stroke="#FFB547" stroke-width="2.5" stroke-dasharray="4 5"/>
+          </svg>
+          <h3>Rechargée en roulant</h3>
+          <p>Fixée sur le porte-bagages, la Capsule se remplit grâce à la dynamo du vélo. Ton énergie de la journée vient de tes jambes.</p>
+          <span class="unit">Entrée dynamo 6 V · 3 W</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <p class="kicker">Caractéristiques visées</p>
+        <h2>La fiche technique.</h2>
+      </div>
+      <div class="specs">
+        <div class="spec"><span>Capacité</span><b>20 000 mAh · 74 Wh</b></div>
+        <div class="spec"><span>Ports USB-C</span><b>4 × USB-C PD · 65 W partagés</b></div>
+        <div class="spec"><span>Plaques à induction</span><b>Qi2 15 W + 5 W</b></div>
+        <div class="spec"><span>Appareils en même temps</span><b>jusqu'à 6</b></div>
+        <div class="spec"><span>Recharge</span><b>dynamo 6 V ou USB-C 65 W</b></div>
+        <div class="spec"><span>Couvercle</span><b>verre trempé fumé, joint étanche</b></div>
+        <div class="spec"><span>Étanchéité</span><b>IPX4 couvercle fermé</b></div>
+        <div class="spec"><span>Dimensions</span><b>240 × 140 × 60 mm</b></div>
+        <div class="spec"><span>Poids</span><b>≈ 780 g</b></div>
+      </div>
+      <p class="note">La VVolt Capsule est un concept : ce modèle 3D sert à visualiser l'idée. Les caractéristiques sont des objectifs à valider avec un fabricant, en particulier la gestion de la chaleur quand les plaques à induction chargent couvercle fermé.</p>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 VVolt. L'énergie de tes jambes.</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function () {
+  const FEATS = [
+    { t: "Couvercle en verre trempé", d: "Il se referme sur tes appareils pour les protéger de la pluie et des chocs pendant qu'ils chargent.", view: "overview" },
+    { t: "Deux plaques à induction", d: "Une grande pour le téléphone (Qi2, 15 W), une petite pour les écouteurs ou la montre (5 W). Tu poses, ça charge.", view: "top" },
+    { t: "Quatre ports USB-C", d: "Sur le côté, 65 W partagés : téléphone, GPS, lampe, et même une tablette. Ils marchent couvercle fermé.", view: "ports" },
+    { t: "Jauge lumineuse", d: "Cinq segments sur la face avant pour le niveau. Le liseré orange s'allume quand la dynamo recharge.", view: "front" },
+    { t: "Entrée dynamo", d: "La batterie de 20 000 mAh se remplit pendant que tu pédales, grâce à la dynamo du vélo.", view: "left" },
+    { t: "Rails de fixation", d: "Dessous, deux rails pour clipser la Capsule sur le porte-bagages ou un support de cadre, sans outil.", view: "under" }
+  ];
+  const featsEl = document.getElementById('feats');
+  const hotsEl = document.getElementById('hots');
+  FEATS.forEach((f, i) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'feat'; b.setAttribute('aria-pressed', 'false'); b.dataset.i = i;
+    b.innerHTML = '<span class="n">' + (i + 1) + '</span><span><b>' + f.t + '</b><small>' + f.d + '</small></span>';
+    featsEl.appendChild(b);
+    const h = document.createElement('button');
+    h.type = 'button'; h.className = 'hot'; h.textContent = i + 1; h.dataset.i = i; h.setAttribute('aria-pressed', 'false');
+    h.setAttribute('aria-label', f.t);
+    hotsEl.appendChild(h);
+  });
+
+  const stage = document.getElementById('stage');
+  const canvas = document.getElementById('c');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (!window.THREE) { document.getElementById('fallback').hidden = false; hotsEl.hidden = true; return; }
+  let renderer;
+  try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true }); }
+  catch (e) { document.getElementById('fallback').hidden = false; hotsEl.hidden = true; return; }
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.outputEncoding = THREE.sRGBEncoding;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.15;
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 100);
+
+  // Lights
+  scene.add(new THREE.HemisphereLight(0xb8c4ff, 0x0a0f24, 0.55));
+  const key = new THREE.DirectionalLight(0xffffff, 1.1); key.position.set(3, 5, 4); scene.add(key);
+  const rim = new THREE.DirectionalLight(0x7f8cff, 0.8); rim.position.set(-4, 2, -3); scene.add(rim);
+  const inner = new THREE.PointLight(0xffb547, 0.9, 2.2, 2); inner.position.set(0, 0.45, 0); scene.add(inner);
+
+  // Helpers
+  function rr(w, h, r) {
+    const s = new THREE.Shape(), x = -w / 2, y = -h / 2;
+    s.moveTo(x + r, y); s.lineTo(x + w - r, y); s.quadraticCurveTo(x + w, y, x + w, y + r);
+    s.lineTo(x + w, y + h - r); s.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+    s.lineTo(x + r, y + h); s.quadraticCurveTo(x, y + h, x, y + h - r);
+    s.lineTo(x, y + r); s.quadraticCurveTo(x, y, x + r, y); return s;
+  }
+  function ext(shape, depth, bevel) {
+    const g = new THREE.ExtrudeGeometry(shape, { depth, bevelEnabled: !!bevel, bevelSize: bevel || 0, bevelThickness: bevel || 0, bevelSegments: 4, curveSegments: 18 });
+    g.rotateX(-Math.PI / 2); return g;
+  }
+  function canvasTex(w, h, draw) {
+    const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h);
+    const t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; t.anisotropy = 4; return t;
+  }
+
+  const W = 2.4, D = 1.4, H = 0.55, R = 0.24, T = 0.1;
+  const model = new THREE.Group(); scene.add(model);
+
+  const bodyMat = new THREE.MeshStandardMaterial({ color: 0x1b2352, metalness: 0.55, roughness: 0.32 });
+  const darkMat = new THREE.MeshStandardMaterial({ color: 0x0c112b, metalness: 0.2, roughness: 0.85 });
+  const amberMat = new THREE.MeshStandardMaterial({ color: 0xffb547, emissive: 0xffb547, emissiveIntensity: 1.2, roughness: 0.4 });
+  const blackMat = new THREE.MeshStandardMaterial({ color: 0x05070f, roughness: 0.6 });
+
+  // Shell walls + floor
+  const wallShape = rr(W, D, R); wallShape.holes.push(rr(W - 2 * T, D - 2 * T, R - T));
+  const walls = new THREE.Mesh(ext(wallShape, H - 0.04, 0.02), bodyMat); walls.position.y = 0.02; model.add(walls);
+  const floor = new THREE.Mesh(ext(rr(W, D, R), 0.06, 0.02), bodyMat); floor.position.y = 0.02; model.add(floor);
+  const liner = new THREE.Mesh(ext(rr(W - 2 * T, D - 2 * T, R - T), 0.012, 0), darkMat); liner.position.y = 0.1; model.add(liner);
+
+  // Light strip around the shell
+  const stripShape = rr(W + 0.05, D + 0.05, R + 0.025); stripShape.holes.push(rr(W - 0.02, D - 0.02, R - 0.01));
+  const strip = new THREE.Mesh(ext(stripShape, 0.018, 0), amberMat); strip.position.y = H - 0.13; model.add(strip);
+
+  // Induction pads
+  function pad(x, r, rings) {
+    const g = new THREE.Group(); g.position.set(x, 0.112, 0);
+    const disc = new THREE.Mesh(new THREE.CylinderGeometry(r, r, 0.02, 64), new THREE.MeshStandardMaterial({ color: 0x141b40, roughness: 0.7, metalness: 0.1 }));
+    disc.position.y = 0.01; g.add(disc);
+    const coils = [];
+    rings.forEach(rad => {
+      const m = new THREE.MeshStandardMaterial({ color: 0xffb547, emissive: 0xffb547, emissiveIntensity: 1, roughness: 0.4 });
+      const ring = new THREE.Mesh(new THREE.TorusGeometry(rad, 0.009, 8, 96), m);
+      ring.rotation.x = Math.PI / 2; ring.position.y = 0.022; g.add(ring); coils.push(m);
+    });
+    model.add(g); return coils;
+  }
+  const coils = pad(-0.45, 0.42, [0.37, 0.27, 0.17]).concat(pad(0.72, 0.27, [0.23, 0.14]));
+
+  // Phone inside (on big pad)
+  const phoneScreen = canvasTex(512, 256, (g, w, h) => {
+    const gr = g.createLinearGradient(0, 0, w, h); gr.addColorStop(0, '#141c46'); gr.addColorStop(1, '#0a0f24');
+    g.fillStyle = gr; g.fillRect(0, 0, w, h);
+    g.strokeStyle = 'rgba(255,181,71,.25)'; g.lineWidth = 14; g.beginPath(); g.arc(150, 128, 78, 0, Math.PI * 2); g.stroke();
+    g.strokeStyle = '#FFB547'; g.lineCap = 'round'; g.beginPath(); g.arc(150, 128, 78, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * .76); g.stroke();
+    g.fillStyle = '#FFB547'; g.beginPath(); g.moveTo(158, 92); g.lineTo(132, 134); g.lineTo(150, 134); g.lineTo(142, 166); g.lineTo(170, 120); g.lineTo(152, 120); g.closePath(); g.fill();
+    g.fillStyle = '#F2F0FF'; g.font = '700 64px sans-serif'; g.fillText('76 %', 270, 140);
+    g.fillStyle = '#A3ACD3'; g.font = '600 24px monospace'; g.fillText('Induction · 15 W', 272, 182);
+  });
+  function phone(x, y, z, tex, rotY) {
+    const g = new THREE.Group(); g.position.set(x, y, z); g.rotation.y = rotY || 0;
+    const body = new THREE.Mesh(ext(rr(1.2, 0.6, 0.09), 0.04, 0.01), new THREE.MeshStandardMaterial({ color: 0x0b0e1a, metalness: 0.7, roughness: 0.25 }));
+    g.add(body);
+    const scr = new THREE.Mesh(new THREE.PlaneGeometry(1.12, 0.52), new THREE.MeshBasicMaterial({ map: tex, toneMapped: false }));
+    scr.rotation.x = -Math.PI / 2; scr.position.y = 0.052; g.add(scr);
+    model.add(g); return g;
+  }
+  phone(-0.45, 0.135, 0, phoneScreen);
+
+  // Earbuds case (on small pad)
+  const buds = new THREE.Mesh(ext(rr(0.36, 0.28, 0.13), 0.14, 0.02), new THREE.MeshStandardMaterial({ color: 0xf2f0ff, roughness: 0.35 }));
+  buds.position.set(0.72, 0.15, 0); model.add(buds);
+  const budsLed = new THREE.Mesh(new THREE.SphereGeometry(0.012, 12, 12), new THREE.MeshBasicMaterial({ color: 0x6fe3c1 }));
+  budsLed.position.set(0.72, 0.24, 0.14); model.add(budsLed);
+
+  // USB-C ports (right side)
+  const portX = W / 2 + 0.021;
+  const portZ = [-0.39, -0.13, 0.13, 0.39];
+  const portGlow = [];
+  portZ.forEach(z => {
+    const m = new THREE.MeshStandardMaterial({ color: 0xffb547, emissive: 0xffb547, emissiveIntensity: 0.9 });
+    const ring = new THREE.Mesh(new THREE.BoxGeometry(0.006, 0.1, 0.2), m); ring.position.set(portX, 0.31, z); model.add(ring); portGlow.push(m);
+    const slot = new THREE.Mesh(new THREE.BoxGeometry(0.008, 0.055, 0.15), blackMat); slot.position.set(portX + 0.002, 0.31, z); model.add(slot);
+  });
+
+  // Cable from a port to a phone lying outside
+  const outScreen = canvasTex(512, 256, (g, w, h) => {
+    g.fillStyle = '#0d1330'; g.fillRect(0, 0, w, h);
+    g.fillStyle = '#6FE3C1'; g.beginPath(); g.moveTo(108, 70); g.lineTo(78, 132); g.lineTo(100, 132); g.lineTo(90, 186); g.lineTo(124, 118); g.lineTo(102, 118); g.closePath(); g.fill();
+    g.fillStyle = '#F2F0FF'; g.font = '700 64px sans-serif'; g.fillText('58 %', 170, 140);
+    g.fillStyle = '#A3ACD3'; g.font = '600 24px monospace'; g.fillText('USB-C · 27 W', 172, 182);
+  });
+  phone(2.6, 0.012, 0.62, outScreen, -0.25);
+  const curve = new THREE.CatmullRomCurve3([
+    new THREE.Vector3(portX + 0.02, 0.31, -0.13), new THREE.Vector3(1.5, 0.31, -0.13), new THREE.Vector3(1.72, 0.14, 0.0),
+    new THREE.Vector3(1.86, 0.05, 0.3), new THREE.Vector3(2.02, 0.045, 0.48)
+  ]);
+  model.add(new THREE.Mesh(new THREE.TubeGeometry(curve, 64, 0.014, 10, false), new THREE.MeshStandardMaterial({ color: 0xe9e7f7, roughness: 0.5 })));
+  const plug = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.06, 0.1), new THREE.MeshStandardMaterial({ color: 0xe9e7f7, roughness: 0.4 }));
+  plug.position.set(portX + 0.07, 0.31, -0.13); model.add(plug);
+
+  // Front gauge + logo
+  const gaugeMats = [];
+  for (let i = 0; i < 5; i++) {
+    const lit = i < 4;
+    const m = new THREE.MeshStandardMaterial({ color: lit ? 0xffb547 : 0x2a335f, emissive: lit ? 0xffb547 : 0x000000, emissiveIntensity: lit ? 1.1 : 0 });
+    const seg = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.028, 0.008), m); seg.position.set(0.42 + i * 0.13, 0.33, D / 2 + 0.022); model.add(seg); gaugeMats.push(m);
+  }
+  const logoTex = canvasTex(512, 128, (g) => { g.fillStyle = '#F2F0FF'; g.font = '800 92px sans-serif'; g.fillText('VVolt', 8, 96); });
+  const logo = new THREE.Mesh(new THREE.PlaneGeometry(0.62, 0.155), new THREE.MeshBasicMaterial({ map: logoTex, transparent: true, toneMapped: false, opacity: .9 }));
+  logo.position.set(-0.7, 0.33, D / 2 + 0.023); model.add(logo);
+
+  // Dynamo input (left side)
+  const dyn = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.04, 32), amberMat); dyn.rotation.z = Math.PI / 2; dyn.position.set(-W / 2 - 0.03, 0.31, 0.2); model.add(dyn);
+  const dynCore = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 0.045, 24), blackMat); dynCore.rotation.z = Math.PI / 2; dynCore.position.copy(dyn.position); model.add(dynCore);
+
+  // Rails underneath
+  [-0.34, 0.34].forEach(z => { const r = new THREE.Mesh(new THREE.BoxGeometry(W - 0.5, 0.05, 0.09), darkMat); r.position.set(0, -0.005, z); model.add(r); });
+
+  // Lid (hinged at the back)
+  const lid = new THREE.Group(); lid.position.set(0, H + 0.012, -D / 2); model.add(lid);
+  const frameShape = rr(W, D, R); frameShape.holes.push(rr(W - 0.3, D - 0.3, R - 0.12));
+  const lidFrame = new THREE.Mesh(ext(frameShape, 0.035, 0.015), bodyMat); lidFrame.position.z = D / 2; lid.add(lidFrame);
+  const glass = new THREE.Mesh(ext(rr(W - 0.26, D - 0.26, R - 0.1), 0.02, 0), new THREE.MeshPhysicalMaterial({ color: 0x8796ff, metalness: 0, roughness: 0.05, transparent: true, opacity: 0.28, clearcoat: 1 }));
+  glass.position.set(0, 0.008, D / 2); lid.add(glass);
+
+  // Ground glow + contact shadow
+  const glowTex = canvasTex(256, 256, (g, w) => { const r = g.createRadialGradient(w / 2, w / 2, 0, w / 2, w / 2, w / 2); r.addColorStop(0, 'rgba(255,181,71,.22)'); r.addColorStop(1, 'rgba(255,181,71,0)'); g.fillStyle = r; g.fillRect(0, 0, w, w); });
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(7, 7), new THREE.MeshBasicMaterial({ map: glowTex, transparent: true, depthWrite: false })); ground.rotation.x = -Math.PI / 2; ground.position.set(0.5, -0.03, 0); scene.add(ground);
+  const shTex = canvasTex(256, 128, (g, w, h) => { const r = g.createRadialGradient(w / 2, h / 2, 0, w / 2, h / 2, w / 2); r.addColorStop(0, 'rgba(0,0,0,.6)'); r.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = r; g.fillRect(0, 0, w, h); });
+  const shadow = new THREE.Mesh(new THREE.PlaneGeometry(3.6, 2.2), new THREE.MeshBasicMaterial({ map: shTex, transparent: true, depthWrite: false })); shadow.rotation.x = -Math.PI / 2; shadow.position.y = -0.028; scene.add(shadow);
+
+  // Energy particles above the pads
+  const N = 80, pos = new Float32Array(N * 3), seeds = [];
+  for (let i = 0; i < N; i++) {
+    const big = i < 55, a = Math.random() * Math.PI * 2, r = Math.random() * (big ? 0.38 : 0.22);
+    seeds.push({ x: (big ? -0.45 : 0.72) + Math.cos(a) * r, z: Math.sin(a) * r, p: Math.random(), s: 0.25 + Math.random() * 0.35 });
+  }
+  const pGeo = new THREE.BufferGeometry(); pGeo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  const pMat = new THREE.PointsMaterial({ color: 0xffc66b, size: 0.028, transparent: true, opacity: 0.85, blending: THREE.AdditiveBlending, depthWrite: false });
+  const particles = new THREE.Points(pGeo, pMat); model.add(particles);
+
+  // Hotspot anchors
+  function anchor(parent, x, y, z, n) { const o = new THREE.Object3D(); o.position.set(x, y, z); o.userData.n = n ? new THREE.Vector3(n[0], n[1], n[2]) : null; parent.add(o); return o; }
+  const anchors = [
+    anchor(lid, 0.6, 0.06, D / 2 + 0.25),
+    anchor(model, -0.45, 0.32, 0.36, [0, 1, 0]),
+    anchor(model, W / 2 + 0.06, 0.48, 0.3, [1, 0, 0]),
+    anchor(model, 0.68, 0.42, D / 2 + 0.06, [0, 0, 1]),
+    anchor(model, -W / 2 - 0.08, 0.45, 0.2, [-1, 0, 0]),
+    anchor(model, -0.7, -0.06, D / 2 - 0.2, [0, -1, 0])
+  ];
+
+  // Camera orbit
+  const VIEWS = {
+    overview: { th: 0.75, ph: 0.98, r: 8.2, tx: 0.7 },
+    top:      { th: 0.15, ph: 0.42, r: 5.6, tx: 0.1 },
+    ports:    { th: 1.5,  ph: 1.08, r: 5.4, tx: 0.7 },
+    front:    { th: 0.08, ph: 1.2,  r: 5.2, tx: 0.1 },
+    left:     { th: -1.35, ph: 1.08, r: 5.4, tx: -0.1 },
+    under:    { th: 0.35, ph: 1.62, r: 5.8, tx: 0.2 }
+  };
+  const cam = Object.assign({}, VIEWS.overview), goal = Object.assign({}, VIEWS.overview);
+  let tweening = false, interacted = false;
+  function setView(name) { Object.assign(goal, VIEWS[name]); tweening = true; interacted = true; }
+
+  let drag = null;
+  canvas.addEventListener('pointerdown', e => { drag = { x: e.clientX, y: e.clientY, type: e.pointerType }; tweening = false; interacted = true; canvas.setPointerCapture(e.pointerId); document.getElementById('hint').hidden = true; });
+  canvas.addEventListener('pointermove', e => {
+    if (!drag) return;
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y; drag.x = e.clientX; drag.y = e.clientY;
+    cam.th -= dx * 0.008; goal.th = cam.th;
+    if (drag.type === 'mouse') { cam.ph = Math.min(1.65, Math.max(0.3, cam.ph - dy * 0.006)); goal.ph = cam.ph; }
+  });
+  const end = () => { drag = null; };
+  canvas.addEventListener('pointerup', end); canvas.addEventListener('pointercancel', end);
+
+  // State
+  let lidOpen = 1, lidGoal = 1, charging = true;
+  const lidBtn = document.getElementById('lidBtn'), chgBtn = document.getElementById('chgBtn');
+  lidBtn.addEventListener('click', () => { lidGoal = lidGoal ? 0 : 1; lidBtn.setAttribute('aria-pressed', lidGoal ? 'true' : 'false'); lidBtn.textContent = lidGoal ? 'Couvercle ouvert' : 'Couvercle fermé'; });
+  chgBtn.addEventListener('click', () => { charging = !charging; chgBtn.setAttribute('aria-pressed', charging ? 'true' : 'false'); chgBtn.textContent = charging ? 'Recharge en cours' : 'Recharge en pause'; });
+  document.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click', () => setView(b.dataset.view)));
+
+  let selected = -1;
+  function select(i) {
+    selected = i;
+    document.querySelectorAll('.feat, .hot').forEach(el => el.setAttribute('aria-pressed', +el.dataset.i === i ? 'true' : 'false'));
+    setView(FEATS[i].view);
+    if (i === 1 && !lidGoal) lidBtn.click();
+  }
+  featsEl.addEventListener('click', e => { const b = e.target.closest('.feat'); if (b) select(+b.dataset.i); });
+  hotsEl.addEventListener('click', e => { const b = e.target.closest('.hot'); if (b) select(+b.dataset.i); });
+
+  // Resize
+  function resize() {
+    const w = stage.clientWidth, h = stage.clientHeight;
+    renderer.setSize(w, h, false); camera.aspect = w / h;
+    camera.fov = w / h < 0.9 ? 46 : 32; camera.updateProjectionMatrix();
+  }
+  new ResizeObserver(resize).observe(stage); resize();
+
+  const hotEls = hotsEl.querySelectorAll('.hot');
+  const v = new THREE.Vector3(), camDir = new THREE.Vector3(), toAnchor = new THREE.Vector3();
+  const clock = new THREE.Clock();
+  function frame() {
+    const dt = Math.min(clock.getDelta(), 0.05), t = clock.elapsedTime;
+    if (tweening) {
+      const k = 1 - Math.pow(0.002, dt);
+      ['th', 'ph', 'r', 'tx'].forEach(p => { cam[p] += (goal[p] - cam[p]) * k; });
+      if (Math.abs(goal.th - cam.th) < 0.001 && Math.abs(goal.ph - cam.ph) < 0.001) tweening = false;
+    } else if (!interacted && !reduce) { cam.th += dt * 0.12; goal.th = cam.th; }
+    const target = new THREE.Vector3(cam.tx, 0.22, 0);
+    camera.position.set(target.x + cam.r * Math.sin(cam.ph) * Math.sin(cam.th), target.y + cam.r * Math.cos(cam.ph), target.z + cam.r * Math.sin(cam.ph) * Math.cos(cam.th));
+    camera.lookAt(target);
+
+    lidOpen += (lidGoal - lidOpen) * (1 - Math.pow(0.01, dt));
+    lid.rotation.x = -lidOpen * 1.72;
+
+    const pulse = charging ? (reduce ? 1 : 0.75 + 0.45 * Math.sin(t * 3)) : 0.08;
+    coils.forEach(m => m.emissiveIntensity = pulse);
+    portGlow.forEach((m, i) => m.emissiveIntensity = charging ? (i === 1 ? 1.4 : 0.7) : 0.15);
+    amberMat.emissiveIntensity = charging ? 1.2 : 0.25;
+    inner.intensity = charging ? 0.5 + 0.5 * lidOpen : 0.05;
+    particles.visible = charging;
+    if (charging) {
+      for (let i = 0; i < N; i++) {
+        const s = seeds[i]; const p = reduce ? s.p : (s.p + t * s.s) % 1;
+        pos[i * 3] = s.x; pos[i * 3 + 1] = 0.16 + p * (0.25 + 0.45 * lidOpen); pos[i * 3 + 2] = s.z;
+      }
+      pGeo.attributes.position.needsUpdate = true;
+      pMat.opacity = 0.35 + 0.5 * lidOpen;
+    }
+
+    renderer.render(scene, camera);
+
+    // Project hotspots
+    const w = stage.clientWidth, h = stage.clientHeight;
+    camera.getWorldDirection(camDir);
+    anchors.forEach((a, i) => {
+      a.getWorldPosition(v);
+      toAnchor.copy(v).sub(camera.position).normalize();
+      const front = !a.userData.n || a.userData.n.dot(toAnchor) < 0.05;
+      const facing = toAnchor.dot(camDir) > 0 && front;
+      v.project(camera);
+      const x = (v.x * 0.5 + 0.5) * w, y = (-v.y * 0.5 + 0.5) * h;
+      const el = hotEls[i];
+      const inside = facing && x > 14 && x < w - 14 && y > 56 && y < h - 14;
+      el.style.transform = 'translate(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px)';
+      el.style.opacity = inside ? 1 : 0; el.style.pointerEvents = inside ? 'auto' : 'none';
+    });
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
