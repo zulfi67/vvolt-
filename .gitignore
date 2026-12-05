@@ -3,3 +3,6 @@ episode1/vendor/three-build/
 episode1/rendus/*.txt
 episode1/rendus/valombre_2d_muet.mp4
 episode1/3d/vendor/
+rendus/*_muet.mp4
+rendus/*.txt
+audio_commun/__pycache__/

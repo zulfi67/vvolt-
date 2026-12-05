@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>Valombre Épisode 2</title>
+<script src="gsap.min.js"></script>
+<style>
+  html, body { margin: 0; background: #000; }
+  #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background:#000; }
+  #scene { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="84">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 84;
+window.EP_S = [
+  [0.8, 4.0, "Noah se réveille dans son lit. Il fait <b>jour</b>."],
+  [4.2, 7.4, "Il ne se souvient pas comment il est monté dans sa chambre."],
+  [7.8, 11.2, "En bas, son grand-père l'attend, comme si de rien n'était."],
+  [11.6, 15.4, "<i>« C'est moi qui t'ai parlé hier soir. J'étais à la cave. »</i>", "papi"],
+  [15.7, 19.5, "<i>« Tu aurais dû rester dans ton lit. Elle t'a vu à la fenêtre. »</i>", "papi"],
+  [19.9, 22.8, "<i>« Maintenant, elle connaît ton visage. »</i>", "papi"],
+  [23.4, 26.0, "Dans un vieux carnet, trois règles."],
+  [26.4, 29.2, "Ne jamais <b>répondre</b> quand elle t'appelle."],
+  [29.6, 32.0, "Ne jamais lui <b>ouvrir</b>."],
+  [32.4, 35.4, "Ne jamais la <b>regarder</b> dans les yeux."],
+  [35.8, 38.8, "Noah a déjà enfreint la <b>troisième</b>."],
+  [39.2, 42.5, "Dans le village, tous les volets sont fermés. Même le jour."],
+  [42.9, 46.4, "Sur les portes, des prénoms à la craie… <b>barrés</b>."],
+  [46.8, 49.4, "En rentrant, il s'arrête net."],
+  [50.0, 53.2, "Quelqu'un a écrit son prénom sur la porte."],
+  [57.8, 62.0, "<i>« Noah ! Je suis coincé dehors ! Ouvre vite, elle arrive ! »</i>", "voix"],
+  [62.4, 65.2, "Noah se retourne. La chambre de son grand-père est <b>vide</b>."],
+  [65.6, 69.6, "<i>« N'ouvre pas, Noah. Je suis là. »</i>", "papi"],
+  [70.0, 73.0, "Deux voix. Le même homme."],
+  [73.4, 77.6, "<b>Lequel</b> des deux est vraiment son grand-père ?"],
+];
+window.EP_T = [
+  ["21:00", 53.6, 55.3, "titre heure"],
+  ["TOC.", 55.6, 57.5, "toc t1"], ["TOC.", 56.3, 57.5, "toc t2"], ["TOC.", 57.0, 57.5, "toc t3"],
+  ["FIN DE L'ÉPISODE 2", 78.6, 84.2, "fin"],
+  ["Le nom sur la porte", 79.6, 84.2, "fin2"],
+];
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script>
+"use strict";
+const PLANS = [
+  [0, 7.6, "reveil"], [7.6, 11.4, "cuisine"], [11.4, 19.7, "papiParle"], [19.7, 23.2, "noahInquiet"],
+  [23.2, 35.6, "carnet"], [35.6, 39, "souvenir"], [39, 42.7, "villageJour"], [42.7, 46.6, "portesCraie"],
+  [46.6, 49.7, "retour"], [49.7, 53.4, "porteNoah"], [53.4, 55.45, "horloge"], [55.45, 57.65, "coups"],
+  [57.65, 62.25, "porteVoix"], [62.25, 65.45, "chambreVide"], [65.45, 70, "escalier"], [70, 78.4, "entreDeux"], [78.4, 84.5, "fin"],
+];
+const coupsT=[55.6,56.3,57.0];
+function scene(nom, t, u){
+  switch(nom){
+  case "reveil": {
+    c.save(); zoomCam(560,1050,1.06-.06*doux(u)); chambre(t,{lum:clamp(t/2)});
+    const eveil=clamp((t-1.3)/.5); const cl = t<1.3 ? 1 : (t>3.1&&t<3.25?1:1-eveil);
+    personnage(NOAH,"sweat",600,1020+lerp(40,0,eveil),1.25,{expr:t>4.4?"peur":"neutre",regard:[t>5?-.7:0,t>5?-.2:0],cligne:cl,chaud:.6,froid:.3,rot:lerp(-.22,-.04,eveil)});
+    couverture(1430+lerp(20,0,eveil),t);
+    c.restore(); break; }
+  case "cuisine": {
+    c.save(); zoomCam(560,1050,1.0+.06*doux(u)); cuisine(t);
+    personnage(PAPI,"gilet",560,1030,.72,{expr:"severe",regard:[0,0],chaud:.5,froid:.3});
+    table(1340); tasse(760,1400,.9,t);
+    c.save(); c.translate(380,1400); c.rotate(-.12); c.fillStyle="#4a1e14"; c.fillRect(-110,-36,220,36); c.fillStyle="#d8c8a0"; c.fillRect(-104,-46,208,14); c.restore();
+    c.restore(); break; }
+  case "papiParle": {
+    c.fillStyle=linear(0,0,0,H,[[0,"#4a3a2c"],[1,"#1e1610"]]); c.fillRect(0,0,W,H); glow(880,500,800,"rgba(255,225,180,.35)",1);
+    c.save(); zoomCam(540,900,1.0+.1*doux(u));
+    const e = t<15.6 ? parle(t,11.7,15.3,"neutre") : parle(t,15.8,19.4,"severe");
+    personnage(PAPI,"gilet",540,930,2.25,{expr:e,regard:[t<15.6?-.5:0,0],chaud:.6,froid:.35,cligne:(t>14.2&&t<14.35)?1:0});
+    c.restore(); break; }
+  case "noahInquiet": {
+    c.fillStyle=linear(0,0,0,H,[[0,"#3a3440"],[1,"#16121a"]]); c.fillRect(0,0,W,H); glow(150,500,800,"rgba(255,225,180,.3)",1);
+    c.save(); zoomCam(540,920,1.0+.08*doux(u));
+    personnage(PAPI,"gilet",250,800,.95,{expr:parle(t,19.9,22.7,"severe"),regard:[1,0]}); c.fillStyle="rgba(30,24,30,.55)"; c.fillRect(0,0,W,H);
+    personnage(NOAH,"sweat",620,980,2.1,{expr:t>21.5?"terreur":"peur",regard:[-.9,0],chaud:.4,froid:.6,cligne:(t>20.6&&t<20.75)?1:0});
+    c.restore(); break; }
+  case "carnet": {
+    const k=clamp((t-33)/2.5);
+    c.save(); zoomCam(540,lerp(900,1150,doux(k)),1.0+.15*doux(u));
+    carnet(t,[
+      ["Ce qu'il faut savoir", 23.4, 25.6, "titre", 120, 490],
+      ["1. Ne jamais répondre", 26.4, 28.0, "regle", 120, 680],
+      ["    quand elle t'appelle.", 27.9, 29.0, "regle", 120, 742],
+      ["2. Ne jamais lui ouvrir.", 29.6, 31.2, "regle", 120, 928],
+      ["3. Ne jamais la regarder", 32.4, 33.9, "regle", 120, 1114],
+      ["    dans les yeux.", 33.8, 34.8, "regle", 120, 1176],
+    ],{souligne:[130,1196,720,(t-34.9)/.6], seed:3});
+    c.restore(); break; }
+  case "souvenir": {
+    const flash = t>36.6&&t<37.4;
+    if(flash){ c.fillStyle="#020203"; c.fillRect(0,0,W,H); c.save(); c.translate(540,900); c.scale(1.4,1.4); creatureVisage({yeux:1,bouche:.3,regard:0},t); c.restore();
+      c.save(); c.globalCompositeOperation="multiply"; c.fillStyle="rgba(150,170,220,1)"; c.fillRect(0,0,W,H); c.restore(); break; }
+    c.fillStyle="#120e10"; c.fillRect(0,0,W,H); glow(900,600,900,"rgba(170,190,240,.3)",1);
+    c.save(); zoomCam(540,900,1.05+.12*doux(u)); personnage(NOAH,"sweat",540,930,2.4,{expr:t>37.4?"terreur":"peur",regard:[t>37.4?0:-.4,0],chaud:.3,froid:.8}); c.restore();
+    break; }
+  case "villageJour": {
+    c.save(); zoomCam(540,1000,1.05+.08*doux(u));
+    c.fillStyle=linear(0,0,0,1000,[[0,"#6a7280"],[1,"#a8acb0"]]); c.fillRect(0,0,W,1000);
+    rue(t,{nuit:.42, vy:1000, volets:()=>1, allume:0, lampe:false});
+    couchesBrume(t,860,380,.35,10);
+    noahEnPied(lerp(560,520,u),lerp(1350,1500,u),lerp(.16,.22,u),1,t);
+    c.restore(); break; }
+  case "portesCraie": {
+    c.save(); zoomCam(lerp(460,620,doux(u)),960,1.08);
+    porteCraie(t,{noms:[["Marthe",140,560,-.08,1,(t-43.2)/.4],["Louis",520,800,.05,1,(t-43.8)/.4],["Ernest",180,1040,-.03,1,(t-44.4)/.4],["Lise",560,1270,.06,1,(t-45)/.4]]});
+    c.restore(); break; }
+  case "retour": {
+    c.save(); zoomCam(540,1150,1.0+.06*doux(u)); maisonPapi(t,{nuit:.45,fenetres:.8,craie:1});
+    const k=expoOut(prog(t,46.6,48.6)); noahEnPied(lerp(1250,800,k),1760,.62,1-k,t);
+    couchesBrume(t,1350,400,.3,15); c.restore(); break; }
+  case "porteNoah": {
+    c.save(); zoomCam(540,1000,1.0+.12*doux(u),-.01);
+    porteCraie(t,{teinte:"#3a2214",noms:[["NOAH",150,1080,-.07,(t-50.0)/2.0]]});
+    c.restore();
+    if(t>52.6){ c.save(); c.globalAlpha=.12*Math.max(0,Math.sin((t-52.6)*3)); c.fillStyle="#600"; c.fillRect(0,0,W,H); c.restore(); }
+    break; }
+  case "horloge": { salon(t,{}); c.save(); zoomCam(540,900,1.6+.25*expoOut(u)); horloge(540,860,1.2,t); c.restore(); break; }
+  case "coups": {
+    const ks=coupsT.map(a=>t>=a&&t<a+.25?(1-(t-a)/.25):0).reduce((a,b)=>Math.max(a,b),0);
+    c.save(); zoomCam(540,1000,1.0+.04*u+ks*.02, ks*.01); salon(t,{lx:900,ly:1150});
+    porteBois(330,620,420,960,Math.sin(t*90)*ks*8); c.fillStyle=`rgba(200,220,255,${.25+ks*.4})`; c.fillRect(330,1574,420,8);
+    horloge(150,700,.5,t); lampe(900,1460,.9,1); fauteuil(870,1820,.9,true,t);
+    personnage(NOAH,"sweat",230,1420,.7,{expr:"peur",regard:[.9,-.1],chaud:.6,froid:.2});
+    c.restore(); break; }
+  case "porteVoix": {
+    c.save(); zoomCam(540,1300,1.15+.2*doux(u)); salon(t,{});
+    porteBois(140,300,800,1520,t>59.5&&t<60.2?Math.sin(t*60)*4:0);
+    c.fillStyle="rgba(170,200,255,.75)"; c.fillRect(140,1814,800,14); glow(540,1820,500,"rgba(140,180,255,.5)",.6);
+    const sh=Math.sin(t*.8)*20; c.fillStyle="#000"; c.fillRect(330+sh,1810,90,22); c.fillRect(560+sh*.7,1810,110,22);
+    c.restore(); break; }
+  case "chambreVide": {
+    c.save(); zoomCam(500,1150,1.0+.14*doux(u)); chambreVide(t); c.restore(); break; }
+  case "escalier": {
+    c.save(); zoomCam(560,lerp(900,700,doux(u)),1.0+.2*doux(u)); escalier(t,{lum:.45});
+    const a=clamp((t-66)/1.2); if(a>0){ c.save(); c.globalAlpha=a*.9; c.fillStyle="#050508"; c.translate(600,330); c.beginPath(); c.arc(0,-40,34,0,PI*2); c.fill(); c.beginPath(); c.moveTo(-60,0); c.lineTo(60,0); c.lineTo(70,220); c.lineTo(-70,220); c.fill(); c.restore();
+      const gl=(t>66.8&&!(t>68.4&&t<68.6))?a:0; [-12,12].forEach(dx=>{ glow(600+dx,288,40,"rgba(220,230,255,.9)",gl); c.fillStyle=`rgba(240,245,255,${gl})`; c.fillRect(600+dx-5,286,10,4); }); }
+    c.restore(); break; }
+  case "entreDeux": {
+    c.fillStyle="#0c0a0c"; c.fillRect(0,0,W,H);
+    const sway=Math.sin((t-70)*1.6)*(1-clamp((t-73.4)/1));
+    c.save(); c.globalCompositeOperation="lighter"; c.fillStyle=linear(0,0,W,0,[[0,`rgba(255,150,70,${.28+.15*Math.max(0,-sway)})`],[.5,"rgba(0,0,0,0)"],[1,`rgba(120,150,230,${.28+.15*Math.max(0,sway)})`]]); c.fillRect(0,0,W,H); c.restore();
+    c.save(); zoomCam(540+sway*30,920,1.0+.25*doux(clamp((t-73.4)/4)));
+    personnage(NOAH,"sweat",540,940,2.3,{expr:"terreur",regard:[sway,-.05],chaud:.7,froid:.7,cligne:(t>72.2&&t<72.35)?1:0});
+    c.restore();
+    if(t>77.9){ c.fillStyle="#000"; c.fillRect(0,0,W,H); }
+    break; }
+  case "fin": {
+    c.fillStyle="#000"; c.fillRect(0,0,W,H);
+    const a=clamp((t-80.4)/.8)*(t<82.6?1:clamp(1-(t-82.6)/.4));
+    if(a>0){ c.save(); c.globalAlpha=a*.55; craie("NOAH",330,1380,-.05,1,undefined,130); c.restore(); }
+    break; }
+  }
+}
+window.renderAt = function(t){
+  t = Math.max(0, Math.min(t, window.EP_DUREE+.4));
+  const p = PLANS.find(q=>t>=q[0]&&t<q[1]) || PLANS[PLANS.length-1];
+  const u = (t-p[0])/(p[1]-p[0]);
+  c.save(); c.setTransform(1,0,0,1,0,0); c.filter="none"; c.globalAlpha=1; c.globalCompositeOperation="source-over";
+  scene(p[2], t, clamp(u));
+  c.restore();
+  c.save(); c.setTransform(1,0,0,1,0,0);
+  let fond=0; PLANS.forEach(q=>{ const d=t-q[0]; if(d>=0&&d<.12) fond=Math.max(fond,1-d/.12); });
+  if(fond>0){ c.fillStyle=`rgba(0,0,0,${fond*.6})`; c.fillRect(0,0,W,H); }
+  if(t<.6){ c.fillStyle=`rgba(0,0,0,${1-t/.6})`; c.fillRect(0,0,W,H); }
+  grainEtVignette(t, 1);
+  c.restore();
+};
+window.renderAt(0);
+setTimeout(()=>window.__pret && window.__pret(), 400);
+</script>
+</body>
+</html>
