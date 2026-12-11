@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>La lettre de 2046</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#9ad0ff;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #9ad0ff}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#9ad0ff;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="55.46">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 55.46;
+window.EP_S = [[3.15, 8.58, "Nadia trouve une enveloppe datée du <b>12 mars 2046</b>. L'écriture est la sienne."], [8.83, 15.7, "<i>« Demain, ne prends pas ta voiture. Prends le train de 8 h 14. Place 42. »</i>", "dlg"], [15.95, 18.2, "Intriguée, elle obéit."], [18.45, 24.24, "Place 43, un homme lit son livre préféré. Un livre que <b>personne</b> ne connaît."], [24.49, 28.12, "Ils discutent. Ils rient. Elle rate son arrêt."], [28.37, 33.8, "Le soir, aux infos : un carambolage, sur l'autoroute qu'elle prend chaque jour."], [34.05, 36.4, "Vingt ans plus tard."], [36.65, 40.64, "Nadia s'assoit à son bureau et écrit une lettre."], [40.89, 47.4, "Derrière elle, l'homme du train lui apporte un café. <i>« Tu écris à qui ? »</i>", "dlg"], [47.65, 52.36, "Elle sourit : <i>« À moi. Pour qu'on se rencontre. »</i>", "dlg"]];
+window.EP_T = [["La lettre de 2046", 0.35, 2.9, "titreH"], ["FANTASTIQUE", 0.25, 2.9, "genreH"], ["2046", 34.1, 36.1, "date"], ["FIN", 52.76, 55.41, "finH"]];
+window.HIST = {"cast": {"nadia": {"peau": "mate", "cheveux": "brun", "coiffure": "longlisse", "haut": {"type": "veste", "c1": "#8a3a3a", "c2": "#e8e0d8"}, "pied": {"haut": "#8a3a3a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}}, "homme": {"peau": "claire", "cheveux": "chatain", "coiffure": "meche", "haut": {"type": "pull", "c1": "#3a5a4a"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "barbe": [100, 70, 44]}, "nv": {"peau": "mate", "cheveux": "gris", "coiffure": "longlisse", "haut": {"type": "veste", "c1": "#8a3a3a", "c2": "#e8e0d8"}, "pied": {"haut": "#8a3a3a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "age": 1}, "hv": {"peau": "claire", "cheveux": "gris", "coiffure": "meche", "haut": {"type": "pull", "c1": "#3a5a4a"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "barbe": [100, 70, 44], "age": 1}}, "plans": [{"a": 0, "b": 3.0, "decor": "fond", "d": {"couleur": "#14101a"}, "el": [{"k": "obj", "n": "enveloppe", "x": 540, "y": 900, "s": 1.3, "txt": "Nadia", "timbre": "2046"}], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 8.68, "decor": "fond", "d": {"couleur": "#14101a"}, "el": [{"k": "obj", "n": "enveloppe", "x": 540, "y": 900, "s": 1.3, "txt": "Nadia", "timbre": "2046"}], "fx": []}, {"a": 8.68, "b": 15.8, "decor": "fond", "d": {"couleur": "#14101a"}, "el": [{"k": "obj", "n": "lettre", "x": 540, "y": 900, "s": 1.15, "lignes": ["Demain, ne prends pas", "ta voiture.", "Train de 8 h 14,", "place 42."], "date": "2046"}], "fx": []}, {"a": 15.8, "b": 18.3, "decor": "gare", "d": {"heure": [8, 14], "train": 1}, "el": [{"k": "pied", "p": "nadia", "x": 400, "y": 1720, "s": 0.8, "expr": "surpris"}], "fx": []}, {"a": 18.3, "b": 24.34, "decor": "bus", "d": {"nuit": 0, "siege": "#5a3a2a"}, "el": [{"k": "por", "p": "homme", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire"}], "fx": []}, {"a": 24.34, "b": 28.22, "decor": "bus", "d": {"nuit": 0, "siege": "#5a3a2a"}, "el": [{"k": "por", "p": "nadia", "x": 330, "y": 1250, "s": 1.0, "expr": "rire", "parle": true}, {"k": "por", "p": "homme", "x": 770, "y": 1250, "s": 1.0, "expr": "rire"}], "fx": []}, {"a": 28.22, "b": 33.9, "decor": "salonG", "d": {"lampe": 0.5}, "el": [{"k": "por", "p": "nadia", "x": 540, "y": 1150, "s": 1.45, "expr": "peur"}], "fx": []}, {"a": 33.9, "b": 36.5, "decor": "noir", "d": {}, "el": [], "fx": []}, {"a": 36.5, "b": 40.74, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "por", "p": "nv", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire", "regard": [0, 1]}], "fx": []}, {"a": 40.74, "b": 47.5, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "por", "p": "hv", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire", "parle": true}], "fx": []}, {"a": 47.5, "b": 52.46, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "por", "p": "nv", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire", "parle": true}], "fx": ["chaud", "coeurs"]}, {"a": 52.46, "b": 55.46, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "por", "p": "nv", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire", "parle": true}], "fx": ["chaud", "coeurs", "fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

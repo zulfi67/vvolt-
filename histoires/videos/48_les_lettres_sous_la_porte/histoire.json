@@ -1,0 +1,157 @@
+{
+"id": "48",
+"titre": "Les lettres sous la porte",
+"genre": "emotion",
+"duree": 58.84,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"whoosh",
+3.05
+],
+[
+"plume",
+9.09
+],
+[
+"oiseaux",
+16.49
+],
+[
+"tic",
+21.45
+],
+[
+"pop",
+27.49
+],
+[
+"lumiere",
+49.13
+],
+[
+"fin",
+56.14
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "couloir",
+"fx": [],
+"d": {
+"style": "immeuble"
+}
+},
+{
+"a": 3.0,
+"b": 9.04,
+"decor": "couloir",
+"fx": [],
+"d": {
+"style": "immeuble"
+}
+},
+{
+"a": 9.04,
+"b": 12.92,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#1a1410"
+}
+},
+{
+"a": 12.92,
+"b": 16.44,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 16.44,
+"b": 21.4,
+"decor": "rueJour",
+"fx": [],
+"d": {}
+},
+{
+"a": 21.4,
+"b": 27.44,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 27.44,
+"b": 34.2,
+"decor": "couloir",
+"fx": [],
+"d": {
+"style": "immeuble"
+}
+},
+{
+"a": 34.2,
+"b": 37.72,
+"decor": "couloir",
+"fx": [],
+"d": {
+"style": "immeuble"
+}
+},
+{
+"a": 37.72,
+"b": 44.12,
+"decor": "couloir",
+"fx": [],
+"d": {
+"style": "immeuble"
+}
+},
+{
+"a": 44.12,
+"b": 49.08,
+"decor": "couloir",
+"fx": [
+"chaud"
+],
+"d": {
+"style": "immeuble"
+}
+},
+{
+"a": 49.08,
+"b": 55.84,
+"decor": "couloir",
+"fx": [
+"chaud",
+"coeurs"
+],
+"d": {
+"style": "immeuble"
+}
+},
+{
+"a": 55.84,
+"b": 58.84,
+"decor": "couloir",
+"fx": [
+"chaud",
+"coeurs",
+"fondFin"
+],
+"d": {
+"style": "immeuble"
+}
+}
+]
+}

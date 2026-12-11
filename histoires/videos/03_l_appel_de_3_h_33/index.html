@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>L'appel de 3 h 33</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#ff3b2f;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #ff3b2f}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#ff3b2f;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="49.8">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 49.8;
+window.EP_S = [[3.15, 6.42, "3 h 33. Le téléphone d'Inès <b>sonne</b>."], [6.67, 9.94, "Elle décroche… et entend sa <b>propre voix</b>."], [10.19, 13.82, "<i>« Ne descends pas à la cuisine. »</i>", "voix"], [14.07, 18.42, "Elle raccroche. Elle a dû rêver… Mais elle a soif."], [18.67, 20.92, "Elle descend."], [21.17, 24.44, "La lumière de la cuisine est <b>allumée</b>."], [24.69, 28.68, "Une femme lui tourne le dos, téléphone à l'oreille."], [28.93, 31.84, "Elle porte le <b>même pyjama</b> qu'Inès."], [32.09, 36.8, "Elle chuchote : <i>« Ne descends pas à la cuisine… »</i>"], [37.05, 39.3, "Puis elle se retourne."], [39.55, 43.54, "<i>« Trop tard. Maintenant, c'est toi qui appelles. »</i>", "voix"], [43.79, 46.7, "À l'étage, son téléphone sonne <b>déjà</b>."]];
+window.EP_T = [["L'appel de 3 h 33", 0.35, 2.9, "titreH"], ["HORREUR", 0.25, 2.9, "genreH"], ["FIN", 47.1, 49.75, "finH"]];
+window.HIST = {"cast": {"ines": {"peau": "mate", "cheveux": "noir", "coiffure": "long", "haut": {"type": "tshirt", "c1": "#8a6ab0"}, "pied": {"haut": "#8a6ab0", "bas": "#6a5a90", "chaussures": "#e8e2d8"}}, "dbl": {"peau": "mate", "cheveux": "noir", "coiffure": "long", "haut": {"type": "tshirt", "c1": "#8a6ab0"}, "pied": {"haut": "#8a6ab0", "bas": "#6a5a90", "chaussures": "#e8e2d8"}, "yeuxNoirs": true}}, "plans": [{"a": 0, "b": 3.0, "decor": "fond", "d": {"couleur": "#06060c"}, "el": [{"k": "obj", "n": "telephone", "x": 540, "y": 900, "s": 1.6, "heure": "3:33", "appel": "Numéro inconnu"}], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 6.52, "decor": "fond", "d": {"couleur": "#06060c"}, "el": [{"k": "obj", "n": "telephone", "x": 540, "y": 900, "s": 1.6, "heure": "3:33", "appel": "Numéro inconnu"}], "fx": []}, {"a": 6.52, "b": 10.04, "decor": "chambreEnfant", "d": {"nuit": 1, "drap": "#6a5a90"}, "el": [{"k": "por", "p": "ines", "x": 540, "y": 1150, "s": 1.45, "expr": "surpris", "mains": "tient"}], "fx": []}, {"a": 10.04, "b": 13.92, "decor": "fond", "d": {"couleur": "#06060c"}, "el": [{"k": "obj", "n": "telephone", "x": 540, "y": 900, "s": 1.8, "heure": "3:33", "sous": "…"}], "fx": [], "cam": [1, 1.2, 540, 900]}, {"a": 13.92, "b": 18.52, "decor": "chambreEnfant", "d": {"nuit": 1, "drap": "#6a5a90"}, "el": [{"k": "por", "p": "ines", "x": 540, "y": 1150, "s": 1.45, "expr": "neutre", "regard": [-0.6, 0]}], "fx": []}, {"a": 18.52, "b": 21.02, "decor": "escalierG", "d": {"lum": 0.35}, "el": [], "fx": []}, {"a": 21.02, "b": 24.54, "decor": "cuisineG", "d": {}, "el": [], "fx": ["sombre"]}, {"a": 24.54, "b": 28.78, "decor": "cuisineG", "d": {}, "el": [{"k": "pied", "p": "dbl", "x": 540, "y": 1700, "s": 0.85, "expr": "neutre", "dos": true}], "fx": ["sombre"], "cam": [1, 1.1, 540, 1100]}, {"a": 28.78, "b": 31.94, "decor": "cuisineG", "d": {}, "el": [{"k": "pied", "p": "dbl", "x": 540, "y": 1700, "s": 0.85, "expr": "neutre", "dos": true}, {"k": "por", "p": "ines", "x": 820, "y": 1500, "s": 1.0, "expr": "peur", "regard": [-1, 0]}], "fx": ["sombre"]}, {"a": 31.94, "b": 36.9, "decor": "cuisineG", "d": {}, "el": [{"k": "por", "p": "dbl", "x": 540, "y": 1100, "s": 1.5, "expr": "neutre", "dos": true}], "fx": ["sombre"], "cam": [1, 1.15, 540, 1000]}, {"a": 36.9, "b": 39.4, "decor": "cuisineG", "d": {}, "el": [{"k": "por", "p": "dbl", "x": 540, "y": 1100, "s": 1.5, "expr": "mechant", "ap": [0.2, 0.5]}], "fx": ["sombre", "rouge"], "secoue": 5}, {"a": 39.4, "b": 43.64, "decor": "cuisineG", "d": {}, "el": [{"k": "por", "p": "dbl", "x": 540, "y": 1080, "s": 1.7, "expr": "mechant", "parle": true}], "fx": ["rouge"], "cam": [1.1, 1.3, 540, 1000]}, {"a": 43.64, "b": 46.8, "decor": "escalierG", "d": {"lum": 0.2}, "el": [], "fx": ["sombre"]}, {"a": 46.8, "b": 49.8, "decor": "escalierG", "d": {"lum": 0.2}, "el": [], "fx": ["sombre", "fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

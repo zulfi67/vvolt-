@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>La forêt sans nord</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#ffb020;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #ffb020}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#ffb020;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="54.44">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 54.44;
+window.EP_S = [[3.15, 6.78, "Trois amis partent en randonnée. Pas de réseau."], [7.03, 10.66, "Le troisième jour, la boussole <b>tourne en rond</b>."], [10.91, 13.82, "Ils marquent les arbres d'une croix."], [14.07, 18.06, "Une heure plus tard, ils retombent sur leurs croix."], [18.31, 23.02, "Puis sur des croix qu'ils n'ont <b>pas faites</b>. Couvertes de mousse."], [23.27, 26.54, "D'autres se sont perdus ici avant eux."], [26.79, 33.3, "Maya a une idée : <i>« On ne cherche plus le chemin. On suit l'eau. »</i>", "dlg"], [33.55, 36.1, "Un ruisseau. Puis une rivière."], [36.35, 39.62, "Toute rivière finit par croiser des humains."], [39.87, 45.66, "Deux jours plus tard, ils sortent de la forêt. À 40 kilomètres du départ."], [45.91, 51.34, "Derrière eux, sur le dernier arbre, quelqu'un a gravé : <b>« Bravo. »</b>"]];
+window.EP_T = [["La forêt sans nord", 0.35, 2.9, "titreH"], ["SURVIE", 0.25, 2.9, "genreH"], ["FIN", 51.74, 54.39, "finH"]];
+window.HIST = {"cast": {"maya": {"peau": "mate", "cheveux": "brun", "coiffure": "queue", "haut": {"type": "veste", "c1": "#5a7a3a", "c2": "#e8e0d8"}, "pied": {"haut": "#5a7a3a", "bas": "#3a3a2a", "chaussures": "#e8e2d8", "sac": "#c8702a"}}, "leo": {"peau": "claire", "cheveux": "blond", "coiffure": "meche", "haut": {"type": "sweat", "c1": "#3a5a8a", "c2": "#f2efe8"}, "pied": {"haut": "#3a5a8a", "bas": "#2a2a2a", "chaussures": "#e8e2d8", "sac": "#8a3a2a"}}, "nils": {"peau": "foncee", "cheveux": "noir", "coiffure": "rase", "haut": {"type": "veste", "c1": "#8a5a2a", "c2": "#e8e0d8"}, "pied": {"haut": "#8a5a2a", "bas": "#2a2a2a", "chaussures": "#e8e2d8", "sac": "#3a6a4a"}}}, "plans": [{"a": 0, "b": 3.0, "decor": "foret", "d": {}, "el": [{"k": "pied", "p": "leo", "x": 270, "y": 1720, "s": 0.7, "expr": "sourire", "marche": 1}, {"k": "pied", "p": "maya", "x": 540, "y": 1720, "s": 0.75, "expr": "sourire", "marche": 1}, {"k": "pied", "p": "nils", "x": 810, "y": 1720, "s": 0.72, "expr": "sourire", "marche": 1}], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 6.88, "decor": "foret", "d": {}, "el": [{"k": "pied", "p": "leo", "x": 270, "y": 1720, "s": 0.7, "expr": "sourire", "marche": 1}, {"k": "pied", "p": "maya", "x": 540, "y": 1720, "s": 0.75, "expr": "sourire", "marche": 1}, {"k": "pied", "p": "nils", "x": 810, "y": 1720, "s": 0.72, "expr": "sourire", "marche": 1}], "fx": []}, {"a": 6.88, "b": 10.76, "decor": "fond", "d": {"couleur": "#1a2414"}, "el": [{"k": "obj", "n": "boussole", "x": 540, "y": 900, "s": 1.6, "fou": 1}], "fx": []}, {"a": 10.76, "b": 13.92, "decor": "foret", "d": {"croix": 1, "chemin": false}, "el": [], "fx": [], "cam": [1, 1.15, 300, 800]}, {"a": 13.92, "b": 18.16, "decor": "foret", "d": {"croix": 1, "soir": 1}, "el": [{"k": "por", "p": "leo", "x": 540, "y": 1150, "s": 1.4, "expr": "peur"}], "fx": []}, {"a": 18.16, "b": 23.12, "decor": "foret", "d": {"croix": 4, "chemin": false, "soir": 1}, "el": [], "fx": ["brume"]}, {"a": 23.12, "b": 26.64, "decor": "foret", "d": {"nuit": 1, "croix": 4}, "el": [], "fx": ["sombre"]}, {"a": 26.64, "b": 33.4, "decor": "foret", "d": {"nuit": 1}, "el": [{"k": "por", "p": "maya", "x": 540, "y": 1150, "s": 1.45, "expr": "severe", "parle": true}], "fx": []}, {"a": 33.4, "b": 36.2, "decor": "foret", "d": {"riviere": 1, "chemin": false}, "el": [], "fx": []}, {"a": 36.2, "b": 39.72, "decor": "foret", "d": {"riviere": 1, "chemin": false}, "el": [{"k": "pied", "p": "maya", "x": 540, "y": 1650, "s": 0.8, "expr": "severe", "marche": 1}], "fx": []}, {"a": 39.72, "b": 45.76, "decor": "rueJour", "d": {}, "el": [{"k": "pied", "p": "leo", "x": 270, "y": 1720, "s": 0.7, "expr": "rire", "bras": "haut"}, {"k": "pied", "p": "maya", "x": 540, "y": 1720, "s": 0.75, "expr": "sourire"}, {"k": "pied", "p": "nils", "x": 810, "y": 1720, "s": 0.72, "expr": "rire", "bras": "haut"}], "fx": []}, {"a": 45.76, "b": 51.44, "decor": "foret", "d": {"chemin": false}, "el": [{"k": "txt", "txt": "Bravo.", "x": 540, "y": 800, "s": 1, "taille": 110, "col": "#e8dcc0", "style": "italic 700"}], "fx": [], "cam": [1, 1.2, 540, 800]}, {"a": 51.44, "b": 54.44, "decor": "foret", "d": {"chemin": false}, "el": [{"k": "txt", "txt": "Bravo.", "x": 540, "y": 800, "s": 1, "taille": 110, "col": "#e8dcc0", "style": "italic 700"}], "fx": ["fondFin"], "cam": [1.2, 1.24, 540, 800]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

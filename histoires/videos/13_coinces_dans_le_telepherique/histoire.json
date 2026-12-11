@@ -1,0 +1,158 @@
+{
+"id": "13",
+"titre": "Coincés dans le téléphérique",
+"genre": "survie",
+"duree": 52.06,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"craquement",
+3.05
+],
+[
+"tonnerre",
+3.05
+],
+[
+"bip",
+20.01
+],
+[
+"bourdon",
+36.69
+],
+[
+"lumiere",
+39.49
+],
+[
+"fin",
+49.36
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "montagne",
+"fx": [],
+"d": {
+"cable": 1,
+"tempete": 1,
+"cabineX": 560
+}
+},
+{
+"a": 3.0,
+"b": 7.24,
+"decor": "montagne",
+"fx": [],
+"d": {
+"cable": 1,
+"tempete": 1,
+"cabineX": 560
+}
+},
+{
+"a": 7.24,
+"b": 12.56,
+"decor": "telepherique",
+"fx": [],
+"d": {}
+},
+{
+"a": 12.56,
+"b": 17.16,
+"decor": "telepherique",
+"fx": [
+"froid"
+],
+"d": {
+"givre": 1
+}
+},
+{
+"a": 17.16,
+"b": 19.96,
+"decor": "telepherique",
+"fx": [],
+"d": {}
+},
+{
+"a": 19.96,
+"b": 23.84,
+"decor": "telepherique",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 23.84,
+"b": 30.6,
+"decor": "telepherique",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 30.6,
+"b": 36.64,
+"decor": "telepherique",
+"fx": [
+"chaud"
+],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 36.64,
+"b": 39.44,
+"decor": "montagne",
+"fx": [],
+"d": {
+"cable": 1,
+"cabineX": 560
+}
+},
+{
+"a": 39.44,
+"b": 41.94,
+"decor": "telepherique",
+"fx": [
+"chaud"
+],
+"d": {
+"tempete": 0
+}
+},
+{
+"a": 41.94,
+"b": 49.06,
+"decor": "telepherique",
+"fx": [
+"chaud"
+],
+"d": {
+"tempete": 0
+}
+},
+{
+"a": 49.06,
+"b": 52.06,
+"decor": "telepherique",
+"fx": [
+"chaud",
+"fondFin"
+],
+"d": {
+"tempete": 0
+}
+}
+]
+}

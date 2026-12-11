@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>Le perroquet témoin</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#ffd23a;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #ffd23a}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#ffd23a;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="48.96">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 48.96;
+window.EP_S = [[3.15, 6.78, "Un perroquet est le <b>seul témoin</b> d'un cambriolage."], [7.03, 9.28, "La police l'interroge."], [9.53, 15.32, "Il répète tout… dans le désordre, avec la voix de tous ceux qu'il connaît."], [15.57, 21.0, "<i>« Où sont les clés ? »</i> avec la voix de la boulangère.", "voix"], [21.25, 26.68, "<i>« Chérie, tu as éteint le four ? »</i> avec celle du voisin.", "voix"], [26.93, 29.18, "Le commissaire veut abandonner."], [29.43, 34.14, "Puis le perroquet siffle une sonnerie. Une vieille chanson très particulière."], [34.39, 38.38, "Le jeune policier pâlit. C'est la sonnerie… <b>du commissaire</b>."], [38.63, 45.86, "Le perroquet ajoute, avec sa voix : <i>« Le butin est dans le coffre de ma voiture. »</i>", "voix"]];
+window.EP_T = [["Le perroquet témoin", 0.35, 2.9, "titreH"], ["COMÉDIE", 0.25, 2.9, "genreH"], ["FIN", 46.26, 48.91, "finH"]];
+window.HIST = {"cast": {"comm": {"peau": "rosee", "cheveux": "chatain", "coiffure": "court", "haut": {"type": "costume", "c1": "#3a3a3a", "c2": "#f2efe8", "c3": "#5a2a2a"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "age": 1, "moustache": true}, "jp": {"peau": "foncee", "cheveux": "noir", "coiffure": "court", "haut": {"type": "uniforme", "c1": "#1a2a5a", "c2": "#d8d2c4"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "casquette": "#1a2a5a"}}, "plans": [{"a": 0, "b": 3.0, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "oiseau", "x": 540, "y": 1600, "s": 1.4}], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 6.88, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "oiseau", "x": 540, "y": 1600, "s": 1.4}], "fx": []}, {"a": 6.88, "b": 9.38, "decor": "bureau", "d": {}, "el": [{"k": "por", "p": "comm", "x": 330, "y": 1250, "s": 1.0, "expr": "severe", "parle": true}, {"k": "oiseau", "x": 800, "y": 1750, "s": 0.9}], "fx": []}, {"a": 9.38, "b": 15.42, "decor": "bureau", "d": {}, "el": [{"k": "oiseau", "x": 540, "y": 1700, "s": 1.4, "parle": true}], "fx": []}, {"a": 15.42, "b": 21.1, "decor": "bureau", "d": {}, "el": [{"k": "oiseau", "x": 540, "y": 1700, "s": 1.4, "parle": true}], "fx": []}, {"a": 21.1, "b": 26.78, "decor": "bureau", "d": {}, "el": [{"k": "oiseau", "x": 540, "y": 1700, "s": 1.4, "parle": true}], "fx": []}, {"a": 26.78, "b": 29.28, "decor": "bureau", "d": {}, "el": [{"k": "por", "p": "comm", "x": 540, "y": 1150, "s": 1.45, "expr": "triste"}], "fx": []}, {"a": 29.28, "b": 34.24, "decor": "bureau", "d": {}, "el": [{"k": "oiseau", "x": 540, "y": 1700, "s": 1.4, "parle": true}], "fx": []}, {"a": 34.24, "b": 38.48, "decor": "bureau", "d": {}, "el": [{"k": "por", "p": "jp", "x": 540, "y": 1150, "s": 1.45, "expr": "surpris"}], "fx": []}, {"a": 38.48, "b": 45.96, "decor": "bureau", "d": {}, "el": [{"k": "por", "p": "comm", "x": 330, "y": 1250, "s": 1.0, "expr": "terreur"}, {"k": "oiseau", "x": 800, "y": 1750, "s": 0.9, "parle": true}], "fx": []}, {"a": 45.96, "b": 48.96, "decor": "bureau", "d": {}, "el": [{"k": "por", "p": "comm", "x": 330, "y": 1250, "s": 1.0, "expr": "terreur"}, {"k": "oiseau", "x": 800, "y": 1750, "s": 0.9, "parle": true}], "fx": ["fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

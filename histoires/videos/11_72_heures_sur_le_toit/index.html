@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>72 heures sur le toit</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#ffb020;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #ffb020}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#ffb020;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="54.5">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 54.5;
+window.EP_S = [[3.15, 6.06, "Une inondation éclair recouvre la ville."], [6.31, 13.18, "Samir, 15 ans, se réfugie sur le toit avec sa petite sœur… et le chien du voisin."], [13.43, 17.42, "Jour 1 : l'eau monte d'un étage par heure."], [17.67, 20.58, "Il récupère des bouteilles qui flottent."], [20.83, 26.62, "Jour 2 : la batterie est presque vide. Il écrit <b>SOS</b> avec des draps."], [26.87, 30.86, "Jour 3 : un hélicoptère passe… sans les voir."], [31.11, 33.36, "Sa sœur pleure."], [33.61, 38.32, "Le chien aboie vers l'eau. Une <b>barque vide</b> dérive vers eux."], [38.57, 43.28, "Samir saute à l'eau, l'attrape, ramène tout le monde à bord."], [43.53, 48.6, "Ils pagaient vers la seule lumière de la ville : le <b>clocher</b>."], [48.85, 51.4, "Le chien saute le premier."]];
+window.EP_T = [["72 heures sur le toit", 0.35, 2.9, "titreH"], ["SURVIE", 0.25, 2.9, "genreH"], ["JOUR 1", 13.38, 15.68, "date"], ["JOUR 2", 20.78, 23.08, "date"], ["JOUR 3", 26.82, 29.12, "date"], ["FIN", 51.8, 54.45, "finH"]];
+window.HIST = {"cast": {"samir": {"peau": "brune", "cheveux": "noir", "coiffure": "court", "haut": {"type": "sweat", "c1": "#c83a2a", "c2": "#f2efe8"}, "pied": {"haut": "#c83a2a", "bas": "#2a3a5a", "chaussures": "#e8e2d8"}}, "soeur": {"peau": "brune", "cheveux": "noir", "coiffure": "tresses", "haut": {"type": "pull", "c1": "#e8b030"}, "pied": {"haut": "#e8b030", "bas": "#3a3a6a", "chaussures": "#e8e2d8", "robe": 1}, "age": 2}}, "plans": [{"a": 0, "b": 3.0, "decor": "ville", "d": {"inonde": 0.3, "pluie": 1}, "el": [], "cam": [1.12, 1.02, 540, 960], "fx": ["pluie", "eclair"]}, {"a": 3.0, "b": 6.16, "decor": "ville", "d": {"inonde": 0.3, "pluie": 1}, "el": [], "fx": ["pluie", "eclair"]}, {"a": 6.16, "b": 13.28, "decor": "ville", "d": {"inonde": 0.55, "toit": 1}, "el": [{"k": "pied", "p": "samir", "x": 330, "y": 1720, "s": 0.75, "expr": "peur"}, {"k": "pied", "p": "soeur", "x": 560, "y": 1720, "s": 0.75, "expr": "peur"}, {"k": "chien", "x": 800, "y": 1720, "s": 0.5}], "fx": ["pluie"]}, {"a": 13.28, "b": 17.52, "decor": "ville", "d": {"inonde": 0.75, "toit": 1}, "el": [], "fx": ["pluie"], "cam": [1, 1.1, 540, 1300]}, {"a": 17.52, "b": 20.68, "decor": "ville", "d": {"inonde": 0.55, "toit": 1}, "el": [{"k": "pied", "p": "samir", "x": 540, "y": 1720, "s": 0.85, "expr": "severe", "bras": "avant"}], "fx": []}, {"a": 20.68, "b": 26.72, "decor": "ville", "d": {"inonde": 0.55, "toit": 1, "sos": 1}, "el": [], "fx": [], "cam": [1, 1.2, 540, 1600]}, {"a": 26.72, "b": 30.96, "decor": "ville", "d": {"inonde": 0.55, "toit": 1, "sos": 1}, "el": [], "fx": [], "cam": [1.2, 1, 540, 600]}, {"a": 30.96, "b": 33.46, "decor": "ville", "d": {"inonde": 0.55, "toit": 1}, "el": [{"k": "por", "p": "soeur", "x": 540, "y": 1150, "s": 1.4, "expr": "pleure"}], "fx": []}, {"a": 33.46, "b": 38.42, "decor": "ville", "d": {"inonde": 0.55, "toit": 1}, "el": [{"k": "chien", "x": 400, "y": 1720, "s": 0.7, "miroir": 1}], "fx": []}, {"a": 38.42, "b": 43.38, "decor": "ville", "d": {"inonde": 0.6}, "el": [{"k": "por", "p": "samir", "x": 540, "y": 1150, "s": 1.45, "expr": "severe"}], "fx": ["pluie"], "secoue": 4}, {"a": 43.38, "b": 48.7, "decor": "ville", "d": {"inonde": 0.6, "nuit": 1}, "el": [{"k": "glow", "x": 540, "y": 760, "s": 1, "r": 200, "col": "rgba(255,220,140,.9)", "a": 0.9}], "fx": []}, {"a": 48.7, "b": 51.5, "decor": "ville", "d": {"inonde": 0.6, "nuit": 1}, "el": [{"k": "chien", "x": 540, "y": 1700, "s": 0.9, "saute": 2}], "fx": ["chaud"]}, {"a": 51.5, "b": 54.5, "decor": "ville", "d": {"inonde": 0.6, "nuit": 1}, "el": [{"k": "chien", "x": 540, "y": 1700, "s": 0.9, "saute": 2}], "fx": ["chaud", "fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

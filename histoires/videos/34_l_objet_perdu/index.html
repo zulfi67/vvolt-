@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>L'objet perdu</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#9ad0ff;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #9ad0ff}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#9ad0ff;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="52.72">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 52.72;
+window.EP_S = [[3.15, 7.5, "Il existe un endroit où vont tous les <b>objets perdus</b>."], [7.75, 12.82, "Une petite fille y tombe en cherchant son doudou sous son lit."], [13.07, 17.78, "Une ville immense, faite de chaussettes, de clés et de parapluies."], [18.03, 21.66, "Des montagnes de stylos. Des rivières de boutons."], [21.91, 25.18, "Un vieux parapluie lui sert de guide."], [25.43, 30.5, "Son doudou est là. Il est devenu le <b>maire</b> de la ville."], [30.75, 35.46, "Il hésite. Ici, il est important. Là-bas, il n'est qu'un doudou."], [35.71, 41.14, "<i>« Là-bas, tu n'es pas juste un doudou. Tu es <b>mon</b> doudou. »</i>", "dlg"], [41.39, 44.3, "Le lendemain matin, Zoé se réveille."], [44.55, 49.62, "Le doudou est sous son bras. Avec une petite <b>écharpe de maire</b>."]];
+window.EP_T = [["L'objet perdu", 0.35, 2.9, "titreH"], ["FANTASTIQUE", 0.25, 2.9, "genreH"], ["FIN", 50.02, 52.67, "finH"]];
+window.HIST = {"cast": {"zoe": {"peau": "claire", "cheveux": "chatain", "coiffure": "tresses", "haut": {"type": "pull", "c1": "#c83a5a"}, "pied": {"haut": "#c83a5a", "bas": "#3a3a6a", "chaussures": "#e8e2d8", "robe": 1}, "age": 2}}, "plans": [{"a": 0, "b": 3.0, "decor": "fond", "d": {"couleur": "#1a1430"}, "el": [{"k": "obj", "n": "bague", "x": 300, "y": 700, "s": 0.5}, {"k": "obj", "n": "montre", "x": 760, "y": 900, "s": 0.5}, {"k": "obj", "n": "boussole", "x": 400, "y": 1200, "s": 0.45}, {"k": "obj", "n": "photo", "x": 760, "y": 1350, "s": 0.35}], "cam": [1.12, 1.02, 540, 960], "fx": ["poussiere"]}, {"a": 3.0, "b": 7.6, "decor": "fond", "d": {"couleur": "#1a1430"}, "el": [{"k": "obj", "n": "bague", "x": 300, "y": 700, "s": 0.5}, {"k": "obj", "n": "montre", "x": 760, "y": 900, "s": 0.5}, {"k": "obj", "n": "boussole", "x": 400, "y": 1200, "s": 0.45}, {"k": "obj", "n": "photo", "x": 760, "y": 1350, "s": 0.35}], "fx": ["poussiere"]}, {"a": 7.6, "b": 12.92, "decor": "chambreEnfant", "d": {"nuit": 1}, "el": [{"k": "pied", "p": "zoe", "x": 360, "y": 1800, "s": 0.8, "expr": "surpris"}], "fx": []}, {"a": 12.92, "b": 17.88, "decor": "ville", "d": {"couchant": 1}, "el": [], "fx": ["poussiere"]}, {"a": 17.88, "b": 21.76, "decor": "desert", "d": {}, "el": [], "fx": ["poussiere"]}, {"a": 21.76, "b": 25.28, "decor": "rueJour", "d": {}, "el": [{"k": "pied", "p": "zoe", "x": 540, "y": 1750, "s": 0.85, "expr": "sourire", "marche": 1}], "fx": []}, {"a": 25.28, "b": 30.6, "decor": "mairie", "d": {}, "el": [{"k": "chien", "x": 540, "y": 1700, "s": 0.9, "couleur": "#c8a070", "langue": false}], "fx": ["confettis"]}, {"a": 30.6, "b": 35.56, "decor": "mairie", "d": {}, "el": [{"k": "chien", "x": 540, "y": 1700, "s": 1.1, "couleur": "#c8a070", "langue": false, "expr": "dort"}], "fx": []}, {"a": 35.56, "b": 41.24, "decor": "mairie", "d": {}, "el": [{"k": "por", "p": "zoe", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire", "parle": true}], "fx": ["coeurs"]}, {"a": 41.24, "b": 44.4, "decor": "chambreEnfant", "d": {"nuit": 0}, "el": [], "fx": []}, {"a": 44.4, "b": 49.72, "decor": "chambreEnfant", "d": {"nuit": 0}, "el": [{"k": "por", "p": "zoe", "x": 400, "y": 1200, "s": 1.1, "expr": "dort"}, {"k": "chien", "x": 760, "y": 1700, "s": 0.6, "couleur": "#c8a070", "langue": false}], "fx": ["chaud"]}, {"a": 49.72, "b": 52.72, "decor": "chambreEnfant", "d": {"nuit": 0}, "el": [{"k": "por", "p": "zoe", "x": 400, "y": 1200, "s": 1.1, "expr": "dort"}, {"k": "chien", "x": 760, "y": 1700, "s": 0.6, "couleur": "#c8a070", "langue": false}], "fx": ["chaud", "fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

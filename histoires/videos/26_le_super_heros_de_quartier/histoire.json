@@ -1,0 +1,171 @@
+{
+"id": "26",
+"titre": "Le super-héros de quartier",
+"genre": "drole",
+"duree": 56.38,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"whoosh",
+3.05
+],
+[
+"bip",
+8.37
+],
+[
+"bip",
+9.32
+],
+[
+"bip",
+10.32
+],
+[
+"boing",
+10.87
+],
+[
+"verre",
+16.91
+],
+[
+"fouleRire",
+23.31
+],
+[
+"klaxon",
+29.35
+],
+[
+"whoosh",
+35.39
+],
+[
+"whoosh",
+36.34
+],
+[
+"klaxon",
+41.07
+],
+[
+"whoosh",
+41.42
+],
+[
+"fanfare",
+49.55
+],
+[
+"fin",
+53.68
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "rueJour",
+"fx": [
+"flash"
+],
+"d": {}
+},
+{
+"a": 3.0,
+"b": 8.32,
+"decor": "rueJour",
+"fx": [
+"flash"
+],
+"d": {}
+},
+{
+"a": 8.32,
+"b": 10.82,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#0a1020"
+}
+},
+{
+"a": 10.82,
+"b": 16.86,
+"decor": "rueJour",
+"fx": [],
+"d": {}
+},
+{
+"a": 16.86,
+"b": 23.26,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 23.26,
+"b": 29.3,
+"decor": "rueJour",
+"fx": [],
+"d": {}
+},
+{
+"a": 29.3,
+"b": 35.34,
+"decor": "rueJour",
+"fx": [],
+"d": {}
+},
+{
+"a": 35.34,
+"b": 41.02,
+"decor": "rueJour",
+"fx": [
+"froid"
+],
+"d": {}
+},
+{
+"a": 41.02,
+"b": 44.18,
+"decor": "rueJour",
+"fx": [
+"flash"
+],
+"d": {}
+},
+{
+"a": 44.18,
+"b": 49.5,
+"decor": "rueJour",
+"fx": [],
+"d": {}
+},
+{
+"a": 49.5,
+"b": 53.38,
+"decor": "rueJour",
+"fx": [
+"chaud"
+],
+"d": {}
+},
+{
+"a": 53.38,
+"b": 56.38,
+"decor": "rueJour",
+"fx": [
+"chaud",
+"fondFin"
+],
+"d": {}
+}
+]
+}

@@ -1,0 +1,214 @@
+{
+"id": "11",
+"titre": "72 heures sur le toit",
+"genre": "survie",
+"duree": 54.5,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"tonnerre",
+3.05
+],
+[
+"splash",
+13.33
+],
+[
+"splash",
+17.57
+],
+[
+"bourdon",
+26.77
+],
+[
+"whoosh",
+27.72
+],
+[
+"aboie",
+33.51
+],
+[
+"splash",
+34.96
+],
+[
+"splash",
+38.47
+],
+[
+"whoosh",
+39.02
+],
+[
+"cloche",
+43.43
+],
+[
+"aboie",
+48.75
+],
+[
+"lumiere",
+48.75
+],
+[
+"fin",
+51.8
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "ville",
+"fx": [
+"pluie",
+"eclair"
+],
+"d": {
+"inonde": 0.3,
+"pluie": 1
+}
+},
+{
+"a": 3.0,
+"b": 6.16,
+"decor": "ville",
+"fx": [
+"pluie",
+"eclair"
+],
+"d": {
+"inonde": 0.3,
+"pluie": 1
+}
+},
+{
+"a": 6.16,
+"b": 13.28,
+"decor": "ville",
+"fx": [
+"pluie"
+],
+"d": {
+"inonde": 0.55,
+"toit": 1
+}
+},
+{
+"a": 13.28,
+"b": 17.52,
+"decor": "ville",
+"fx": [
+"pluie"
+],
+"d": {
+"inonde": 0.75,
+"toit": 1
+}
+},
+{
+"a": 17.52,
+"b": 20.68,
+"decor": "ville",
+"fx": [],
+"d": {
+"inonde": 0.55,
+"toit": 1
+}
+},
+{
+"a": 20.68,
+"b": 26.72,
+"decor": "ville",
+"fx": [],
+"d": {
+"inonde": 0.55,
+"toit": 1,
+"sos": 1
+}
+},
+{
+"a": 26.72,
+"b": 30.96,
+"decor": "ville",
+"fx": [],
+"d": {
+"inonde": 0.55,
+"toit": 1,
+"sos": 1
+}
+},
+{
+"a": 30.96,
+"b": 33.46,
+"decor": "ville",
+"fx": [],
+"d": {
+"inonde": 0.55,
+"toit": 1
+}
+},
+{
+"a": 33.46,
+"b": 38.42,
+"decor": "ville",
+"fx": [],
+"d": {
+"inonde": 0.55,
+"toit": 1
+}
+},
+{
+"a": 38.42,
+"b": 43.38,
+"decor": "ville",
+"fx": [
+"pluie"
+],
+"d": {
+"inonde": 0.6
+}
+},
+{
+"a": 43.38,
+"b": 48.7,
+"decor": "ville",
+"fx": [],
+"d": {
+"inonde": 0.6,
+"nuit": 1
+}
+},
+{
+"a": 48.7,
+"b": 51.5,
+"decor": "ville",
+"fx": [
+"chaud"
+],
+"d": {
+"inonde": 0.6,
+"nuit": 1
+}
+},
+{
+"a": 51.5,
+"b": 54.5,
+"decor": "ville",
+"fx": [
+"chaud",
+"fondFin"
+],
+"d": {
+"inonde": 0.6,
+"nuit": 1
+}
+}
+]
+}

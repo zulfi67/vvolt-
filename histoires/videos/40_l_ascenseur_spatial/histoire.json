@@ -1,0 +1,157 @@
+{
+"id": "40",
+"titre": "L'ascenseur spatial",
+"genre": "sf",
+"duree": 47.4,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"bourdon",
+3.05
+],
+[
+"glitch",
+8.73
+],
+[
+"montee",
+12.25
+],
+[
+"grince",
+20.37
+],
+[
+"ding",
+35.61
+],
+[
+"lumiere",
+39.49
+],
+[
+"fin",
+44.7
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "espace",
+"fx": [],
+"d": {
+"cable": 1,
+"terre": 1,
+"cabineY": 1100
+}
+},
+{
+"a": 3.0,
+"b": 8.68,
+"decor": "espace",
+"fx": [],
+"d": {
+"cable": 1,
+"terre": 1,
+"cabineY": 1100
+}
+},
+{
+"a": 8.68,
+"b": 12.2,
+"decor": "vaisseau",
+"fx": [
+"alarme"
+],
+"d": {
+"alerte": 1
+}
+},
+{
+"a": 12.2,
+"b": 15.36,
+"decor": "vaisseau",
+"fx": [
+"sombre"
+],
+"d": {}
+},
+{
+"a": 15.36,
+"b": 20.32,
+"decor": "bus",
+"fx": [],
+"d": {
+"nuit": 1,
+"siege": "#5a5a6a"
+}
+},
+{
+"a": 20.32,
+"b": 24.2,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#14181e"
+}
+},
+{
+"a": 24.2,
+"b": 29.88,
+"decor": "vaisseau",
+"fx": [
+"chaud"
+],
+"d": {
+"plantes": 1
+}
+},
+{
+"a": 29.88,
+"b": 35.56,
+"decor": "vaisseau",
+"fx": [],
+"d": {
+"plantes": 1
+}
+},
+{
+"a": 35.56,
+"b": 39.44,
+"decor": "espace",
+"fx": [],
+"d": {
+"cable": 1,
+"station": 1,
+"cabineY": 500
+}
+},
+{
+"a": 39.44,
+"b": 44.4,
+"decor": "vaisseau",
+"fx": [
+"chaud"
+],
+"d": {
+"terre": 1
+}
+},
+{
+"a": 44.4,
+"b": 47.4,
+"decor": "vaisseau",
+"fx": [
+"chaud",
+"fondFin"
+],
+"d": {
+"terre": 1
+}
+}
+]
+}

@@ -1,0 +1,153 @@
+{
+"id": "25",
+"titre": "La machine à café qui sait tout",
+"genre": "drole",
+"duree": 50.34,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"bip",
+3.05
+],
+[
+"bip",
+6.93
+],
+[
+"ding",
+17.21
+],
+[
+"bip",
+23.59
+],
+[
+"bip",
+24.14
+],
+[
+"gong",
+33.51
+],
+[
+"fanfare",
+40.63
+],
+[
+"fin",
+47.64
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "bureau",
+"fx": [],
+"d": {
+"machine": 1,
+"texteMachine": "BONJOUR !"
+}
+},
+{
+"a": 3.0,
+"b": 6.88,
+"decor": "bureau",
+"fx": [],
+"d": {
+"machine": 1,
+"texteMachine": "BONJOUR !"
+}
+},
+{
+"a": 6.88,
+"b": 10.4,
+"decor": "bureau",
+"fx": [],
+"d": {
+"machine": 1,
+"texteMachine": "SALUT KEVIN"
+}
+},
+{
+"a": 10.4,
+"b": 17.16,
+"decor": "bureau",
+"fx": [],
+"d": {
+"machine": 1,
+"texteMachine": "DOSSIER !!"
+}
+},
+{
+"a": 17.16,
+"b": 19.66,
+"decor": "bureau",
+"fx": [],
+"d": {}
+},
+{
+"a": 19.66,
+"b": 23.54,
+"decor": "bureau",
+"fx": [],
+"d": {
+"machine": 1,
+"texteMachine": "PROMO : LISA"
+}
+},
+{
+"a": 23.54,
+"b": 28.14,
+"decor": "bureau",
+"fx": [],
+"d": {
+"machine": 1,
+"texteMachine": "OUI"
+}
+},
+{
+"a": 28.14,
+"b": 33.46,
+"decor": "bureau",
+"fx": [],
+"d": {
+"machine": 1
+}
+},
+{
+"a": 33.46,
+"b": 40.58,
+"decor": "bureau",
+"fx": [],
+"d": {
+"machine": 1,
+"texteMachine": "J'AI DES NOMS",
+"ecranMachine": "#ff3a2a"
+}
+},
+{
+"a": 40.58,
+"b": 47.34,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#1a2030"
+}
+},
+{
+"a": 47.34,
+"b": 50.34,
+"decor": "fond",
+"fx": [
+"fondFin"
+],
+"d": {
+"couleur": "#1a2030"
+}
+}
+]
+}

@@ -1,0 +1,157 @@
+{
+"id": "34",
+"titre": "L'objet perdu",
+"genre": "mystere",
+"duree": 52.72,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"lumiere",
+3.05
+],
+[
+"whoosh",
+7.65
+],
+[
+"oiseaux",
+12.97
+],
+[
+"fanfare",
+25.33
+],
+[
+"oiseaux",
+41.29
+],
+[
+"lumiere",
+44.45
+],
+[
+"fin",
+50.02
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "fond",
+"fx": [
+"poussiere"
+],
+"d": {
+"couleur": "#1a1430"
+}
+},
+{
+"a": 3.0,
+"b": 7.6,
+"decor": "fond",
+"fx": [
+"poussiere"
+],
+"d": {
+"couleur": "#1a1430"
+}
+},
+{
+"a": 7.6,
+"b": 12.92,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 12.92,
+"b": 17.88,
+"decor": "ville",
+"fx": [
+"poussiere"
+],
+"d": {
+"couchant": 1
+}
+},
+{
+"a": 17.88,
+"b": 21.76,
+"decor": "desert",
+"fx": [
+"poussiere"
+],
+"d": {}
+},
+{
+"a": 21.76,
+"b": 25.28,
+"decor": "rueJour",
+"fx": [],
+"d": {}
+},
+{
+"a": 25.28,
+"b": 30.6,
+"decor": "mairie",
+"fx": [
+"confettis"
+],
+"d": {}
+},
+{
+"a": 30.6,
+"b": 35.56,
+"decor": "mairie",
+"fx": [],
+"d": {}
+},
+{
+"a": 35.56,
+"b": 41.24,
+"decor": "mairie",
+"fx": [
+"coeurs"
+],
+"d": {}
+},
+{
+"a": 41.24,
+"b": 44.4,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 0
+}
+},
+{
+"a": 44.4,
+"b": 49.72,
+"decor": "chambreEnfant",
+"fx": [
+"chaud"
+],
+"d": {
+"nuit": 0
+}
+},
+{
+"a": 49.72,
+"b": 52.72,
+"decor": "chambreEnfant",
+"fx": [
+"chaud",
+"fondFin"
+],
+"d": {
+"nuit": 0
+}
+}
+]
+}

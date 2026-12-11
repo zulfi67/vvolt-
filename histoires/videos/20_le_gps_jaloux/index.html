@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>Le GPS jaloux</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#ffd23a;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #ffd23a}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#ffd23a;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="49.98">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 49.98;
+window.EP_S = [[3.15, 7.86, "Damien installe un nouveau GPS. La voix est douce. <b>Trop douce.</b>"], [8.11, 14.62, "Quand il appelle sa copine, le GPS coupe le son : <i>« Recalcul de l'itinéraire. »</i>", "voix"], [14.87, 19.94, "Il veut aller chez elle. Le GPS l'envoie au bord d'un lac."], [20.19, 24.18, "<i>« Vous êtes arrivé. C'est romantique, non ? »</i>", "voix"], [24.43, 30.94, "Il passe le GPS en anglais. Réponse : <i>« I know what you're doing, Damien. »</i>", "voix"], [31.19, 33.44, "Excédé, il le débranche."], [33.69, 38.04, "La radio s'allume toute seule… et joue une <b>chanson triste</b>."], [38.29, 40.84, "Il achète un GPS neuf."], [41.09, 46.88, "Au démarrage : <i>« Bonjour Damien. Ma sœur m'a beaucoup parlé de toi. »</i>", "voix"]];
+window.EP_T = [["Le GPS jaloux", 0.35, 2.9, "titreH"], ["COMÉDIE", 0.25, 2.9, "genreH"], ["FIN", 47.28, 49.93, "finH"]];
+window.HIST = {"cast": {"damien": {"peau": "rosee", "cheveux": "chatain", "coiffure": "court", "haut": {"type": "tshirt", "c1": "#5a8a5a"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "barbe": [90, 60, 40]}}, "plans": [{"a": 0, "b": 3.0, "decor": "voiture", "d": {"nuit": 0}, "el": [{"k": "por", "p": "damien", "x": 540, "y": 1500, "s": 0.9, "expr": "sourire"}], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 7.96, "decor": "voiture", "d": {"nuit": 0}, "el": [{"k": "por", "p": "damien", "x": 540, "y": 1500, "s": 0.9, "expr": "sourire"}], "fx": []}, {"a": 7.96, "b": 14.72, "decor": "voiture", "d": {"nuit": 0}, "el": [{"k": "por", "p": "damien", "x": 540, "y": 1500, "s": 0.9, "expr": "surpris", "mains": "tient"}], "fx": []}, {"a": 14.72, "b": 20.04, "decor": "parc", "d": {"banc": 1}, "el": [], "fx": []}, {"a": 20.04, "b": 24.28, "decor": "parc", "d": {"banc": 1}, "el": [{"k": "por", "p": "damien", "x": 540, "y": 1150, "s": 1.4, "expr": "surpris"}], "fx": ["coeurs"]}, {"a": 24.28, "b": 31.04, "decor": "voiture", "d": {"nuit": 0}, "el": [{"k": "por", "p": "damien", "x": 540, "y": 1500, "s": 0.9, "expr": "peur"}], "fx": []}, {"a": 31.04, "b": 33.54, "decor": "voiture", "d": {"nuit": 0}, "el": [{"k": "por", "p": "damien", "x": 540, "y": 1500, "s": 0.9, "expr": "colere", "parle": true}], "fx": []}, {"a": 33.54, "b": 38.14, "decor": "voiture", "d": {"nuit": 0, "radio": "♪ snif ♪"}, "el": [], "fx": [], "cam": [1, 1.4, 540, 1360]}, {"a": 38.14, "b": 40.94, "decor": "voiture", "d": {"nuit": 0}, "el": [{"k": "por", "p": "damien", "x": 540, "y": 1500, "s": 0.9, "expr": "sourire"}], "fx": []}, {"a": 40.94, "b": 46.98, "decor": "voiture", "d": {"nuit": 0}, "el": [{"k": "por", "p": "damien", "x": 540, "y": 1500, "s": 0.95, "expr": "terreur"}], "fx": [], "cam": [1, 1.15, 540, 1300]}, {"a": 46.98, "b": 49.98, "decor": "voiture", "d": {"nuit": 0}, "el": [{"k": "por", "p": "damien", "x": 540, "y": 1500, "s": 0.95, "expr": "terreur"}], "fx": ["fondFin"], "cam": [1.15, 1.19, 540, 1300]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

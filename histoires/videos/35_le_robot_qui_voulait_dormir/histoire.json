@@ -1,0 +1,176 @@
+{
+"id": "35",
+"titre": "Le robot qui voulait dormir",
+"genre": "sf",
+"duree": 54.16,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"bip",
+3.05
+],
+[
+"bip",
+11.89
+],
+[
+"bip",
+17.21
+],
+[
+"bip",
+17.36
+],
+[
+"bip",
+17.56
+],
+[
+"ding",
+18.16
+],
+[
+"rire",
+37.05
+],
+[
+"aboie",
+37.05
+],
+[
+"bip",
+42.01
+],
+[
+"lumiere",
+47.33
+],
+[
+"fin",
+51.46
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 0.5
+}
+},
+{
+"a": 3.0,
+"b": 7.96,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 0.5
+}
+},
+{
+"a": 7.96,
+"b": 11.84,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 0.5
+}
+},
+{
+"a": 11.84,
+"b": 17.16,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 0.3
+}
+},
+{
+"a": 17.16,
+"b": 22.48,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#0a1420"
+}
+},
+{
+"a": 22.48,
+"b": 25.64,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 25.64,
+"b": 32.76,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 32.76,
+"b": 37.0,
+"decor": "salonG",
+"fx": [
+"zzz"
+],
+"d": {
+"lampe": 0.3
+}
+},
+{
+"a": 37.0,
+"b": 41.96,
+"decor": "jardin",
+"fx": [
+"chaud",
+"sepia"
+],
+"d": {}
+},
+{
+"a": 41.96,
+"b": 47.28,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#0a1420"
+}
+},
+{
+"a": 47.28,
+"b": 51.16,
+"decor": "salonG",
+"fx": [
+"chaud",
+"coeurs"
+],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 51.16,
+"b": 54.16,
+"decor": "salonG",
+"fx": [
+"chaud",
+"coeurs",
+"fondFin"
+],
+"d": {
+"lampe": 1
+}
+}
+]
+}

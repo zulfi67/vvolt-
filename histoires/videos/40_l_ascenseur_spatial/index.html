@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>L'ascenseur spatial</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#5ae0ff;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #5ae0ff}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#5ae0ff;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="47.4">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 47.4;
+window.EP_S = [[3.15, 8.58, "Le premier ascenseur spatial s'élève vers l'orbite. 50 passagers. <b>7 jours</b> de trajet."], [8.83, 12.1, "Jour 2 : la communication est coupée."], [12.35, 15.26, "Jour 3 : un passager <b>disparaît</b>."], [15.51, 20.22, "Personne ne peut sortir. Tout le monde soupçonne tout le monde."], [20.47, 24.1, "Une ingénieure enquête. Elle découvre une <b>trappe secrète</b>."], [24.35, 29.78, "Derrière : le passager disparu… et une serre, faite avec ses graines volées."], [30.03, 35.46, "<i>« Je voulais juste qu'on arrive là-haut avec quelque chose de vivant. »</i>", "dlg"], [35.71, 39.34, "Jour 7 : l'ascenseur arrive à la station."], [39.59, 44.3, "Les passagers sortent. Chacun tient une petite <b>plante</b> dans ses mains."]];
+window.EP_T = [["L'ascenseur spatial", 0.35, 2.9, "titreH"], ["SCIENCE-FICTION", 0.25, 2.9, "genreH"], ["JOUR 2", 8.78, 11.08, "date"], ["JOUR 3", 12.3, 14.6, "date"], ["JOUR 7", 35.66, 37.96, "date"], ["FIN", 44.7, 47.35, "finH"]];
+window.HIST = {"cast": {"inge": {"peau": "brune", "cheveux": "noir", "coiffure": "chignon", "haut": {"type": "combi", "c1": "#fff"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}}, "voy": {"peau": "claire", "cheveux": "roux", "coiffure": "meche", "haut": {"type": "pull", "c1": "#5a7a3a"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "barbe": [150, 70, 30]}}, "plans": [{"a": 0, "b": 3.0, "decor": "espace", "d": {"cable": 1, "terre": 1, "cabineY": 1100}, "el": [], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 8.68, "decor": "espace", "d": {"cable": 1, "terre": 1, "cabineY": 1100}, "el": [], "fx": []}, {"a": 8.68, "b": 12.2, "decor": "vaisseau", "d": {"alerte": 1}, "el": [], "fx": ["alarme"]}, {"a": 12.2, "b": 15.36, "decor": "vaisseau", "d": {}, "el": [], "fx": ["sombre"]}, {"a": 15.36, "b": 20.32, "decor": "bus", "d": {"nuit": 1, "siege": "#5a5a6a"}, "el": [{"k": "por", "p": "inge", "x": 330, "y": 1250, "s": 1.0, "expr": "severe"}, {"k": "por", "p": "voy", "x": 770, "y": 1250, "s": 1.0, "expr": "peur"}], "fx": []}, {"a": 20.32, "b": 24.2, "decor": "fond", "d": {"couleur": "#14181e"}, "el": [{"k": "obj", "n": "trappe", "x": 540, "y": 950, "s": 1.4}], "fx": []}, {"a": 24.2, "b": 29.88, "decor": "vaisseau", "d": {"plantes": 1}, "el": [{"k": "por", "p": "voy", "x": 540, "y": 1150, "s": 1.45, "expr": "triste"}], "fx": ["chaud"]}, {"a": 29.88, "b": 35.56, "decor": "vaisseau", "d": {"plantes": 1}, "el": [{"k": "por", "p": "voy", "x": 540, "y": 1150, "s": 1.45, "expr": "pleure", "parle": true}], "fx": []}, {"a": 35.56, "b": 39.44, "decor": "espace", "d": {"cable": 1, "station": 1, "cabineY": 500}, "el": [], "fx": []}, {"a": 39.44, "b": 44.4, "decor": "vaisseau", "d": {"terre": 1}, "el": [{"k": "obj", "n": "plante", "x": 300, "y": 1500, "s": 1}, {"k": "obj", "n": "plante", "x": 540, "y": 1450, "s": 1}, {"k": "obj", "n": "plante", "x": 780, "y": 1500, "s": 1}], "fx": ["chaud"]}, {"a": 44.4, "b": 47.4, "decor": "vaisseau", "d": {"terre": 1}, "el": [{"k": "obj", "n": "plante", "x": 300, "y": 1500, "s": 1}, {"k": "obj", "n": "plante", "x": 540, "y": 1450, "s": 1}, {"k": "obj", "n": "plante", "x": 780, "y": 1500, "s": 1}], "fx": ["chaud", "fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

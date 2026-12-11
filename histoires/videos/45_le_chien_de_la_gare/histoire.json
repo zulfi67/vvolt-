@@ -1,0 +1,212 @@
+{
+"id": "45",
+"titre": "Le chien de la gare",
+"genre": "emotion",
+"duree": 54.88,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"sifflet",
+3.05
+],
+[
+"sifflet",
+35.61
+],
+[
+"grince",
+36.56
+],
+[
+"applaudir",
+38.77
+],
+[
+"lumiere",
+44.09
+],
+[
+"fin",
+52.18
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "gare",
+"fx": [],
+"d": {
+"heure": [
+18,
+12
+],
+"soir": 1
+}
+},
+{
+"a": 3.0,
+"b": 9.4,
+"decor": "gare",
+"fx": [],
+"d": {
+"heure": [
+18,
+12
+],
+"soir": 1
+}
+},
+{
+"a": 9.4,
+"b": 13.64,
+"decor": "gare",
+"fx": [
+"sombre"
+],
+"d": {
+"heure": [
+18,
+12
+],
+"soir": 0,
+"nuit": 1
+}
+},
+{
+"a": 13.64,
+"b": 18.96,
+"decor": "gare",
+"fx": [],
+"d": {
+"heure": [
+18,
+12
+],
+"soir": 1
+}
+},
+{
+"a": 18.96,
+"b": 22.12,
+"decor": "gare",
+"fx": [],
+"d": {
+"heure": [
+18,
+12
+],
+"soir": 1
+}
+},
+{
+"a": 22.12,
+"b": 25.28,
+"decor": "gare",
+"fx": [
+"neige",
+"froid"
+],
+"d": {
+"heure": [
+18,
+12
+],
+"soir": 0
+}
+},
+{
+"a": 25.28,
+"b": 29.16,
+"decor": "gare",
+"fx": [
+"neige"
+],
+"d": {
+"heure": [
+18,
+12
+],
+"soir": 0
+}
+},
+{
+"a": 29.16,
+"b": 35.56,
+"decor": "gare",
+"fx": [],
+"d": {
+"heure": [
+18,
+12
+],
+"soir": 1
+}
+},
+{
+"a": 35.56,
+"b": 38.72,
+"decor": "gare",
+"fx": [],
+"d": {
+"heure": [
+18,
+12
+],
+"soir": 1,
+"train": 1
+}
+},
+{
+"a": 38.72,
+"b": 44.04,
+"decor": "gare",
+"fx": [
+"chaud"
+],
+"d": {
+"heure": [
+18,
+12
+],
+"soir": 1
+}
+},
+{
+"a": 44.04,
+"b": 51.88,
+"decor": "gare",
+"fx": [
+"chaud",
+"coeurs"
+],
+"d": {
+"heure": [
+18,
+12
+],
+"soir": 1
+}
+},
+{
+"a": 51.88,
+"b": 54.88,
+"decor": "gare",
+"fx": [
+"chaud",
+"coeurs",
+"fondFin"
+],
+"d": {
+"heure": [
+18,
+12
+],
+"soir": 1
+}
+}
+]
+}

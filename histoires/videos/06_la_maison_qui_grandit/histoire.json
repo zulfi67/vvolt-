@@ -1,0 +1,183 @@
+{
+"id": "06",
+"titre": "La maison qui grandit",
+"genre": "horreur",
+"duree": 48.64,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"oiseaux",
+3.05
+],
+[
+"montee",
+7.29
+],
+[
+"grince",
+10.81
+],
+[
+"grince",
+15.05
+],
+[
+"chuchote",
+16.5
+],
+[
+"bourdon",
+23.17
+],
+[
+"montee",
+30.21
+],
+[
+"souffle",
+39.41
+],
+[
+"frappe",
+41.81
+],
+[
+"souffle",
+42.96
+],
+[
+"fin",
+45.94
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "jardin",
+"fx": [],
+"d": {}
+},
+{
+"a": 3.0,
+"b": 7.24,
+"decor": "jardin",
+"fx": [],
+"d": {}
+},
+{
+"a": 7.24,
+"b": 10.76,
+"decor": "couloir",
+"fx": [],
+"d": {
+"style": "vieux"
+}
+},
+{
+"a": 10.76,
+"b": 15.0,
+"decor": "couloir",
+"fx": [],
+"d": {
+"style": "vieux"
+}
+},
+{
+"a": 15.0,
+"b": 19.96,
+"decor": "chambreEnfant",
+"fx": [
+"sombre"
+],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 19.96,
+"b": 23.12,
+"decor": "couloir",
+"fx": [
+"sombre"
+],
+"d": {
+"style": "vieux",
+"bougies": 1
+}
+},
+{
+"a": 23.12,
+"b": 26.64,
+"decor": "escalierG",
+"fx": [],
+"d": {
+"lum": 0.2
+}
+},
+{
+"a": 26.64,
+"b": 30.16,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#1a1410"
+}
+},
+{
+"a": 30.16,
+"b": 33.68,
+"decor": "fond",
+"fx": [
+"sepia"
+],
+"d": {
+"couleur": "#0a0806"
+}
+},
+{
+"a": 33.68,
+"b": 39.36,
+"decor": "couloir",
+"fx": [
+"sombre"
+],
+"d": {
+"style": "vieux"
+}
+},
+{
+"a": 39.36,
+"b": 41.76,
+"decor": "noir",
+"fx": [],
+"d": {}
+},
+{
+"a": 41.76,
+"b": 45.64,
+"decor": "fond",
+"fx": [
+"rouge"
+],
+"d": {
+"couleur": "#000"
+}
+},
+{
+"a": 45.64,
+"b": 48.64,
+"decor": "fond",
+"fx": [
+"rouge",
+"fondFin"
+],
+"d": {
+"couleur": "#000"
+}
+}
+]
+}

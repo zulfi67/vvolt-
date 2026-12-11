@@ -1,0 +1,197 @@
+{
+"id": "03",
+"titre": "L'appel de 3 h 33",
+"genre": "horreur",
+"duree": 49.8,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"sonnerie",
+3.05
+],
+[
+"radio",
+6.57
+],
+[
+"chuchote",
+10.09
+],
+[
+"pas",
+18.72,
+5
+],
+[
+"grince",
+18.57
+],
+[
+"bourdon",
+21.07
+],
+[
+"chuchote",
+31.99
+],
+[
+"frappe",
+36.95
+],
+[
+"chuchote",
+39.45
+],
+[
+"sonnerie",
+43.69
+],
+[
+"frappe",
+45.14
+],
+[
+"fin",
+47.1
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#06060c"
+}
+},
+{
+"a": 3.0,
+"b": 6.52,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#06060c"
+}
+},
+{
+"a": 6.52,
+"b": 10.04,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 1,
+"drap": "#6a5a90"
+}
+},
+{
+"a": 10.04,
+"b": 13.92,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#06060c"
+}
+},
+{
+"a": 13.92,
+"b": 18.52,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 1,
+"drap": "#6a5a90"
+}
+},
+{
+"a": 18.52,
+"b": 21.02,
+"decor": "escalierG",
+"fx": [],
+"d": {
+"lum": 0.35
+}
+},
+{
+"a": 21.02,
+"b": 24.54,
+"decor": "cuisineG",
+"fx": [
+"sombre"
+],
+"d": {}
+},
+{
+"a": 24.54,
+"b": 28.78,
+"decor": "cuisineG",
+"fx": [
+"sombre"
+],
+"d": {}
+},
+{
+"a": 28.78,
+"b": 31.94,
+"decor": "cuisineG",
+"fx": [
+"sombre"
+],
+"d": {}
+},
+{
+"a": 31.94,
+"b": 36.9,
+"decor": "cuisineG",
+"fx": [
+"sombre"
+],
+"d": {}
+},
+{
+"a": 36.9,
+"b": 39.4,
+"decor": "cuisineG",
+"fx": [
+"sombre",
+"rouge"
+],
+"d": {}
+},
+{
+"a": 39.4,
+"b": 43.64,
+"decor": "cuisineG",
+"fx": [
+"rouge"
+],
+"d": {}
+},
+{
+"a": 43.64,
+"b": 46.8,
+"decor": "escalierG",
+"fx": [
+"sombre"
+],
+"d": {
+"lum": 0.2
+}
+},
+{
+"a": 46.8,
+"b": 49.8,
+"decor": "escalierG",
+"fx": [
+"sombre",
+"fondFin"
+],
+"d": {
+"lum": 0.2
+}
+}
+]
+}

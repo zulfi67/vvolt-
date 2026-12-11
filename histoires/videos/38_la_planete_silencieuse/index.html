@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>La planète silencieuse</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#5ae0ff;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #5ae0ff}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#5ae0ff;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="46.32">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 46.32;
+window.EP_S = [[3.15, 7.86, "Des astronautes se posent sur une planète où <b>aucun son</b> n'existe."], [8.11, 11.74, "Ils communiquent par gestes. Par écrit. Par regards."], [11.99, 15.62, "Peu à peu, ils se comprennent <b>mieux qu'avant</b>."], [15.87, 20.58, "Mais des créatures vivent ici. Elles réagissent à la moindre vibration."], [20.83, 24.46, "Même celle d'un cœur qui bat trop vite."], [24.71, 28.34, "Pour survivre, ils doivent rester calmes. Respirer lentement."], [28.59, 33.3, "De retour sur Terre, le bruit les assomme. Klaxons, cris, télés."], [33.55, 37.9, "Le commandant sort dans son jardin. Il ferme les yeux."], [38.15, 43.22, "Et pour la première fois, il <b>écoute vraiment</b> le chant d'un merle."]];
+window.EP_T = [["La planète silencieuse", 0.35, 2.9, "titreH"], ["SCIENCE-FICTION", 0.25, 2.9, "genreH"], ["FIN", 43.62, 46.27, "finH"]];
+window.HIST = {"cast": {"comd": {"peau": "foncee", "cheveux": "noir", "coiffure": "rase", "haut": {"type": "combi", "c1": "#fff"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "casque": true}, "astro": {"peau": "claire", "cheveux": "blond", "coiffure": "queue", "haut": {"type": "combi", "c1": "#fff"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "casque": true}, "cs": {"peau": "foncee", "cheveux": "noir", "coiffure": "rase", "haut": {"type": "pull", "c1": "#3a4a3a"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}}}, "plans": [{"a": 0, "b": 3.0, "decor": "espace", "d": {"planete": "#7a5ac8"}, "el": [], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 7.96, "decor": "espace", "d": {"planete": "#7a5ac8"}, "el": [], "fx": []}, {"a": 7.96, "b": 11.84, "decor": "desert", "d": {"nuit": 1}, "el": [{"k": "pied", "p": "comd", "x": 330, "y": 1720, "s": 0.8, "expr": "neutre", "bras": "salut"}, {"k": "pied", "p": "astro", "x": 750, "y": 1720, "s": 0.8, "expr": "sourire"}], "fx": []}, {"a": 11.84, "b": 15.72, "decor": "desert", "d": {"nuit": 1}, "el": [{"k": "por", "p": "astro", "x": 540, "y": 1150, "s": 1.4, "expr": "sourire"}], "fx": []}, {"a": 15.72, "b": 20.68, "decor": "desert", "d": {"nuit": 1}, "el": [{"k": "creature", "x": 540, "y": 1500, "s": 0.5, "mode": "ombre", "yeux": 1, "marche": 1}], "fx": ["brume"]}, {"a": 20.68, "b": 24.56, "decor": "desert", "d": {"nuit": 1}, "el": [{"k": "por", "p": "comd", "x": 540, "y": 1150, "s": 1.45, "expr": "peur"}], "fx": []}, {"a": 24.56, "b": 28.44, "decor": "desert", "d": {"nuit": 1}, "el": [{"k": "por", "p": "comd", "x": 540, "y": 1150, "s": 1.45, "expr": "dort"}], "fx": ["froid"]}, {"a": 28.44, "b": 33.4, "decor": "ville", "d": {}, "el": [], "fx": [], "secoue": 5}, {"a": 33.4, "b": 38.0, "decor": "jardin", "d": {}, "el": [{"k": "por", "p": "cs", "x": 540, "y": 1150, "s": 1.45, "expr": "dort"}], "fx": []}, {"a": 38.0, "b": 43.32, "decor": "jardin", "d": {}, "el": [{"k": "por", "p": "cs", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire"}, {"k": "oiseau", "x": 860, "y": 1350, "s": 0.5, "couleur": "#1a1a1a"}], "fx": ["chaud"]}, {"a": 43.32, "b": 46.32, "decor": "jardin", "d": {}, "el": [{"k": "por", "p": "cs", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire"}, {"k": "oiseau", "x": 860, "y": 1350, "s": 0.5, "couleur": "#1a1a1a"}], "fx": ["chaud", "fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

@@ -1,0 +1,175 @@
+{
+"id": "04",
+"titre": "La poupée de la brocante",
+"genre": "horreur",
+"duree": 50.54,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"cloche",
+3.05
+],
+[
+"souffle",
+16.85
+],
+[
+"souffle",
+21.45
+],
+[
+"coeur",
+23.95
+],
+[
+"frappe",
+27.83
+],
+[
+"porte",
+32.07
+],
+[
+"coups3",
+35.95
+],
+[
+"montee",
+40.55
+],
+[
+"frappe",
+43.35
+],
+[
+"fin",
+47.84
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "boutique",
+"fx": [],
+"d": {
+"type": "brocante"
+}
+},
+{
+"a": 3.0,
+"b": 7.6,
+"decor": "boutique",
+"fx": [],
+"d": {
+"type": "brocante"
+}
+},
+{
+"a": 7.6,
+"b": 12.92,
+"decor": "boutique",
+"fx": [],
+"d": {
+"type": "brocante"
+}
+},
+{
+"a": 12.92,
+"b": 16.8,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 0,
+"drap": "#e07a9a"
+}
+},
+{
+"a": 16.8,
+"b": 21.4,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 0,
+"drap": "#e07a9a"
+}
+},
+{
+"a": 21.4,
+"b": 23.9,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 0,
+"drap": "#e07a9a"
+}
+},
+{
+"a": 23.9,
+"b": 27.78,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 0,
+"drap": "#e07a9a"
+}
+},
+{
+"a": 27.78,
+"b": 32.02,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 0,
+"drap": "#e07a9a"
+}
+},
+{
+"a": 32.02,
+"b": 35.9,
+"decor": "jardin",
+"fx": [],
+"d": {}
+},
+{
+"a": 35.9,
+"b": 40.5,
+"decor": "maisonNuit",
+"fx": [],
+"d": {}
+},
+{
+"a": 40.5,
+"b": 43.3,
+"decor": "maisonNuit",
+"fx": [],
+"d": {}
+},
+{
+"a": 43.3,
+"b": 47.54,
+"decor": "fond",
+"fx": [
+"rouge"
+],
+"d": {
+"couleur": "#0a0608"
+}
+},
+{
+"a": 47.54,
+"b": 50.54,
+"decor": "fond",
+"fx": [
+"rouge",
+"fondFin"
+],
+"d": {
+"couleur": "#0a0608"
+}
+}
+]
+}

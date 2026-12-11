@@ -1,0 +1,143 @@
+{
+"id": "49",
+"titre": "Le tatouage",
+"genre": "emotion",
+"duree": 50.62,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"cloche",
+3.05
+],
+[
+"bourdon",
+28.91
+],
+[
+"lumiere",
+41.27
+],
+[
+"fin",
+47.92
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "boutique",
+"fx": [],
+"d": {
+"type": "tatoueur"
+}
+},
+{
+"a": 3.0,
+"b": 6.52,
+"decor": "boutique",
+"fx": [],
+"d": {
+"type": "tatoueur"
+}
+},
+{
+"a": 6.52,
+"b": 12.56,
+"decor": "boutique",
+"fx": [],
+"d": {
+"type": "tatoueur"
+}
+},
+{
+"a": 12.56,
+"b": 15.06,
+"decor": "boutique",
+"fx": [],
+"d": {
+"type": "tatoueur"
+}
+},
+{
+"a": 15.06,
+"b": 19.3,
+"decor": "boutique",
+"fx": [
+"sepia"
+],
+"d": {
+"type": "tatoueur"
+}
+},
+{
+"a": 19.3,
+"b": 24.98,
+"decor": "boutique",
+"fx": [
+"chaud"
+],
+"d": {
+"type": "tatoueur"
+}
+},
+{
+"a": 24.98,
+"b": 28.86,
+"decor": "boutique",
+"fx": [],
+"d": {
+"type": "tatoueur"
+}
+},
+{
+"a": 28.86,
+"b": 32.74,
+"decor": "boutique",
+"fx": [],
+"d": {
+"type": "tatoueur"
+}
+},
+{
+"a": 32.74,
+"b": 37.34,
+"decor": "boutique",
+"fx": [],
+"d": {
+"type": "tatoueur"
+}
+},
+{
+"a": 37.34,
+"b": 41.22,
+"decor": "boutique",
+"fx": [],
+"d": {
+"type": "tatoueur"
+}
+},
+{
+"a": 41.22,
+"b": 47.62,
+"decor": "rueJour",
+"fx": [
+"chaud"
+],
+"d": {}
+},
+{
+"a": 47.62,
+"b": 50.62,
+"decor": "rueJour",
+"fx": [
+"chaud",
+"fondFin"
+],
+"d": {}
+}
+]
+}

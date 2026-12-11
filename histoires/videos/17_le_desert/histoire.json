@@ -1,0 +1,150 @@
+{
+"id": "17",
+"titre": "Le désert",
+"genre": "survie",
+"duree": 50.56,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"explosion",
+3.05
+],
+[
+"coeur",
+22.89
+],
+[
+"pasLourd",
+26.46,
+5
+],
+[
+"klaxon",
+35.25
+],
+[
+"lumiere",
+43.37
+],
+[
+"fin",
+47.86
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "desert",
+"fx": [],
+"d": {
+"voiture": 1
+}
+},
+{
+"a": 3.0,
+"b": 6.88,
+"decor": "desert",
+"fx": [],
+"d": {
+"voiture": 1
+}
+},
+{
+"a": 6.88,
+"b": 12.56,
+"decor": "desert",
+"fx": [],
+"d": {
+"voiture": 1
+}
+},
+{
+"a": 12.56,
+"b": 17.52,
+"decor": "desert",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 17.52,
+"b": 22.84,
+"decor": "desert",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 22.84,
+"b": 26.36,
+"decor": "desert",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 26.36,
+"b": 30.6,
+"decor": "desert",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 30.6,
+"b": 35.2,
+"decor": "desert",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 35.2,
+"b": 38.72,
+"decor": "desert",
+"fx": [],
+"d": {
+"route": 1
+}
+},
+{
+"a": 38.72,
+"b": 43.32,
+"decor": "desert",
+"fx": [],
+"d": {}
+},
+{
+"a": 43.32,
+"b": 47.56,
+"decor": "desert",
+"fx": [
+"chaud"
+],
+"d": {
+"route": 1
+}
+},
+{
+"a": 47.56,
+"b": 50.56,
+"decor": "desert",
+"fx": [
+"chaud",
+"fondFin"
+],
+"d": {
+"route": 1
+}
+}
+]
+}

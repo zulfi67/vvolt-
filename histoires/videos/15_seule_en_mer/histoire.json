@@ -1,0 +1,206 @@
+{
+"id": "15",
+"titre": "Seule en mer",
+"genre": "survie",
+"duree": 53.04,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"oiseaux",
+3.05
+],
+[
+"explosion",
+7.29
+],
+[
+"craquement",
+10.09
+],
+[
+"splash",
+17.19
+],
+[
+"splash",
+18.34
+],
+[
+"tonnerre",
+27.75
+],
+[
+"bourdon",
+33.43
+],
+[
+"whoosh",
+38.39
+],
+[
+"explosion",
+39.14
+],
+[
+"klaxon",
+41.91
+],
+[
+"lumiere",
+41.91
+],
+[
+"fin",
+50.34
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "mer",
+"fx": [],
+"d": {
+"bateau": 1,
+"soleil": 1
+}
+},
+{
+"a": 3.0,
+"b": 7.24,
+"decor": "mer",
+"fx": [],
+"d": {
+"bateau": 1,
+"soleil": 1
+}
+},
+{
+"a": 7.24,
+"b": 10.04,
+"decor": "mer",
+"fx": [],
+"d": {
+"bateau": 1,
+"tempete": 0.3
+}
+},
+{
+"a": 10.04,
+"b": 12.54,
+"decor": "mer",
+"fx": [],
+"d": {
+"bateau": 1,
+"fissure": 1,
+"tempete": 0.4
+}
+},
+{
+"a": 12.54,
+"b": 17.14,
+"decor": "mer",
+"fx": [],
+"d": {
+"tempete": 0.4
+}
+},
+{
+"a": 17.14,
+"b": 19.94,
+"decor": "mer",
+"fx": [
+"pluie"
+],
+"d": {
+"tempete": 0.6
+}
+},
+{
+"a": 19.94,
+"b": 23.1,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#0a1a2a"
+}
+},
+{
+"a": 23.1,
+"b": 27.7,
+"decor": "mer",
+"fx": [],
+"d": {
+"soleil": 1
+}
+},
+{
+"a": 27.7,
+"b": 33.38,
+"decor": "mer",
+"fx": [
+"pluie"
+],
+"d": {
+"tempete": 0.6
+}
+},
+{
+"a": 33.38,
+"b": 38.34,
+"decor": "mer",
+"fx": [],
+"d": {
+"bateau": 1,
+"cargo": 200
+}
+},
+{
+"a": 38.34,
+"b": 41.86,
+"decor": "mer",
+"fx": [],
+"d": {
+"bateau": 1,
+"nuit": 1
+}
+},
+{
+"a": 41.86,
+"b": 44.36,
+"decor": "mer",
+"fx": [],
+"d": {
+"bateau": 1,
+"cargo": 600,
+"soleil": 1
+}
+},
+{
+"a": 44.36,
+"b": 50.04,
+"decor": "mer",
+"fx": [
+"chaud"
+],
+"d": {
+"soleil": 1
+}
+},
+{
+"a": 50.04,
+"b": 53.04,
+"decor": "mer",
+"fx": [
+"chaud",
+"fondFin"
+],
+"d": {
+"soleil": 1
+}
+}
+]
+}

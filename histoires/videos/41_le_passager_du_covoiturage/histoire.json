@@ -1,0 +1,150 @@
+{
+"id": "41",
+"titre": "Le passager du covoiturage",
+"genre": "thriller",
+"duree": 54.52,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"radio",
+7.65
+],
+[
+"montee",
+12.97
+],
+[
+"coeur",
+17.21
+],
+[
+"sonnerie",
+22.53
+],
+[
+"frappe",
+34.25
+],
+[
+"frappe",
+42.37
+],
+[
+"montee",
+45.53
+],
+[
+"fin",
+51.82
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "voiture",
+"fx": [],
+"d": {
+"radio": "FM 98.2"
+}
+},
+{
+"a": 3.0,
+"b": 7.6,
+"decor": "voiture",
+"fx": [],
+"d": {
+"radio": "FM 98.2"
+}
+},
+{
+"a": 7.6,
+"b": 12.92,
+"decor": "voiture",
+"fx": [],
+"d": {
+"radio": "FLASH INFO"
+}
+},
+{
+"a": 12.92,
+"b": 17.16,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#0a0a0e"
+}
+},
+{
+"a": 17.16,
+"b": 22.48,
+"decor": "voiture",
+"fx": [],
+"d": {}
+},
+{
+"a": 22.48,
+"b": 27.44,
+"decor": "gare",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 27.44,
+"b": 34.2,
+"decor": "voiture",
+"fx": [],
+"d": {}
+},
+{
+"a": 34.2,
+"b": 37.0,
+"decor": "voiture",
+"fx": [],
+"d": {
+"retro": 1
+}
+},
+{
+"a": 37.0,
+"b": 42.32,
+"decor": "voiture",
+"fx": [
+"sombre"
+],
+"d": {}
+},
+{
+"a": 42.32,
+"b": 45.48,
+"decor": "fond",
+"fx": [
+"rouge"
+],
+"d": {
+"couleur": "#0a0a0e"
+}
+},
+{
+"a": 45.48,
+"b": 51.52,
+"decor": "voiture",
+"fx": [],
+"d": {}
+},
+{
+"a": 51.52,
+"b": 54.52,
+"decor": "voiture",
+"fx": [
+"fondFin"
+],
+"d": {}
+}
+]
+}

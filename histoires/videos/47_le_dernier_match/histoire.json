@@ -1,0 +1,179 @@
+{
+"id": "47",
+"titre": "Le dernier match",
+"genre": "emotion",
+"duree": 51.16,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"sifflet",
+3.05
+],
+[
+"fouleRire",
+8.73
+],
+[
+"sifflet",
+14.41
+],
+[
+"whoosh",
+18.29
+],
+[
+"applaudir",
+20.79
+],
+[
+"craquement",
+23.29
+],
+[
+"applaudir",
+23.29
+],
+[
+"whoosh",
+36.45
+],
+[
+"applaudir",
+38.95
+],
+[
+"fanfare",
+38.95
+],
+[
+"fin",
+48.46
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "stade",
+"fx": [],
+"d": {
+"soir": 1
+}
+},
+{
+"a": 3.0,
+"b": 8.68,
+"decor": "stade",
+"fx": [],
+"d": {
+"soir": 1
+}
+},
+{
+"a": 8.68,
+"b": 14.36,
+"decor": "stade",
+"fx": [],
+"d": {
+"soir": 1
+}
+},
+{
+"a": 14.36,
+"b": 18.24,
+"decor": "stade",
+"fx": [],
+"d": {
+"soir": 1,
+"but": 1
+}
+},
+{
+"a": 18.24,
+"b": 20.74,
+"decor": "stade",
+"fx": [],
+"d": {
+"soir": 1,
+"but": 1
+}
+},
+{
+"a": 20.74,
+"b": 23.24,
+"decor": "stade",
+"fx": [
+"flash"
+],
+"d": {
+"soir": 1,
+"but": 1
+}
+},
+{
+"a": 23.24,
+"b": 28.92,
+"decor": "stade",
+"fx": [],
+"d": {
+"soir": 1
+}
+},
+{
+"a": 28.92,
+"b": 36.4,
+"decor": "stade",
+"fx": [],
+"d": {
+"soir": 1
+}
+},
+{
+"a": 36.4,
+"b": 38.9,
+"decor": "stade",
+"fx": [],
+"d": {
+"soir": 1,
+"but": 1
+}
+},
+{
+"a": 38.9,
+"b": 41.4,
+"decor": "stade",
+"fx": [
+"confettis"
+],
+"d": {
+"soir": 1
+}
+},
+{
+"a": 41.4,
+"b": 48.16,
+"decor": "stade",
+"fx": [
+"chaud"
+],
+"d": {
+"soir": 1
+}
+},
+{
+"a": 48.16,
+"b": 51.16,
+"decor": "stade",
+"fx": [
+"chaud",
+"fondFin"
+],
+"d": {
+"soir": 1
+}
+}
+]
+}

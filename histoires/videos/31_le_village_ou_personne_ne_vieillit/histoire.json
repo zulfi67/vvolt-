@@ -1,0 +1,142 @@
+{
+"id": "31",
+"titre": "Le village où personne ne vieillit",
+"genre": "mystere",
+"duree": 55.24,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"oiseaux",
+3.05
+],
+[
+"splash",
+13.33
+],
+[
+"lumiere",
+13.33
+],
+[
+"souffle",
+36.69
+],
+[
+"lumiere",
+46.25
+],
+[
+"fin",
+52.54
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "rueJour",
+"fx": [],
+"d": {}
+},
+{
+"a": 3.0,
+"b": 8.32,
+"decor": "rueJour",
+"fx": [],
+"d": {}
+},
+{
+"a": 8.32,
+"b": 13.28,
+"decor": "rueJour",
+"fx": [],
+"d": {}
+},
+{
+"a": 13.28,
+"b": 17.52,
+"decor": "grotte",
+"fx": [
+"poussiere"
+],
+"d": {
+"eau": 0.2,
+"lum": 1.2
+}
+},
+{
+"a": 17.52,
+"b": 22.12,
+"decor": "grotte",
+"fx": [],
+"d": {
+"eau": 0.2
+}
+},
+{
+"a": 22.12,
+"b": 26.36,
+"decor": "rueJour",
+"fx": [],
+"d": {}
+},
+{
+"a": 26.36,
+"b": 32.76,
+"decor": "chantier",
+"fx": [
+"brume"
+],
+"d": {
+"borne": 1
+}
+},
+{
+"a": 32.76,
+"b": 36.64,
+"decor": "rueJour",
+"fx": [],
+"d": {}
+},
+{
+"a": 36.64,
+"b": 43.4,
+"decor": "montagne",
+"fx": [],
+"d": {
+"neige": 1
+}
+},
+{
+"a": 43.4,
+"b": 46.2,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#14161a"
+}
+},
+{
+"a": 46.2,
+"b": 52.24,
+"decor": "rueJour",
+"fx": [
+"chaud"
+],
+"d": {}
+},
+{
+"a": 52.24,
+"b": 55.24,
+"decor": "rueJour",
+"fx": [
+"chaud",
+"fondFin"
+],
+"d": {}
+}
+]
+}

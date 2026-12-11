@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>Le babysitting</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#ff3b2f;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #ff3b2f}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#ff3b2f;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="53.36">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 53.36;
+window.EP_S = [[3.15, 6.78, "Chloé garde un bébé dans une grande maison."], [7.03, 11.02, "Les parents ont laissé une liste. Règle 4 :"], [11.27, 15.62, "Elle rit. Un bébé de six mois ne parle pas."], [15.87, 18.42, "À 23 h, l'écoute-bébé grésille."], [18.67, 23.38, "Une voix grave, adulte : <i>« Chloé… viens me voir. »</i>", "voix"], [23.63, 27.26, "Elle ne répond pas. Elle monte quand même."], [27.51, 31.14, "Le berceau est <b>vide</b>. La fenêtre est ouverte."], [31.39, 36.46, "Derrière elle, l'écoute-bébé parle encore : <i>« Je suis en bas. »</i>", "voix"], [36.71, 39.26, "Puis la porte d'entrée s'ouvre."], [39.51, 45.3, "Ce sont les parents. Ils rentrent en avance… avec le bébé dans les bras."], [45.55, 50.26, "<i>« On l'avait emmené avec nous. Qui t'a appelée ? »</i>", "dlg"]];
+window.EP_T = [["Le babysitting", 0.35, 2.9, "titreH"], ["HORREUR", 0.25, 2.9, "genreH"], ["FIN", 50.66, 53.31, "finH"]];
+window.HIST = {"cast": {"chloe": {"peau": "claire", "cheveux": "roux", "coiffure": "queue", "haut": {"type": "sweat", "c1": "#4a7a6a", "c2": "#f2efe8"}, "pied": {"haut": "#4a7a6a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}}, "mere": {"peau": "mate", "cheveux": "brun", "coiffure": "chignon", "haut": {"type": "robe", "c1": "#2a2a3a", "c2": "#f2efe8"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "levres": true}}, "plans": [{"a": 0, "b": 3.0, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "por", "p": "chloe", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire"}], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 6.88, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "por", "p": "chloe", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire"}], "fx": []}, {"a": 6.88, "b": 11.12, "decor": "fond", "d": {"couleur": "#1a1410"}, "el": [{"k": "obj", "n": "lettre", "x": 540, "y": 900, "s": 1.2, "lignes": ["1. Couche à 21 h", "2. Biberon tiède", "3. Pas de télé", "4. Si le bébé parle,", "    ne réponds pas."], "prog": 1}], "fx": [], "cam": [1, 1.2, 540, 1000]}, {"a": 11.12, "b": 15.72, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "por", "p": "chloe", "x": 540, "y": 1150, "s": 1.45, "expr": "rire"}], "fx": []}, {"a": 15.72, "b": 18.52, "decor": "salonG", "d": {"lampe": 0.6}, "el": [{"k": "obj", "n": "talkie", "x": 540, "y": 1050, "s": 1.1, "actif": 1, "canal": "BÉBÉ"}], "fx": []}, {"a": 18.52, "b": 23.48, "decor": "salonG", "d": {"lampe": 0.4}, "el": [{"k": "obj", "n": "talkie", "x": 540, "y": 1050, "s": 1.3, "actif": 1, "canal": "BÉBÉ"}], "fx": ["sombre"], "cam": [1, 1.2, 540, 1000]}, {"a": 23.48, "b": 27.36, "decor": "escalierG", "d": {"lum": 0.3}, "el": [], "fx": []}, {"a": 27.36, "b": 31.24, "decor": "chambreEnfant", "d": {"nuit": 1}, "el": [], "fx": ["froid"]}, {"a": 31.24, "b": 36.56, "decor": "chambreEnfant", "d": {"nuit": 1}, "el": [{"k": "por", "p": "chloe", "x": 540, "y": 1150, "s": 1.5, "expr": "terreur"}], "fx": []}, {"a": 36.56, "b": 39.36, "decor": "salonG", "d": {"lampe": 0.5}, "el": [], "fx": []}, {"a": 39.36, "b": 45.4, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "pied", "p": "mere", "x": 540, "y": 1700, "s": 0.85, "expr": "sourire", "bras": "porte"}], "fx": []}, {"a": 45.4, "b": 50.36, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "por", "p": "mere", "x": 540, "y": 1120, "s": 1.5, "expr": "peur", "parle": true}], "fx": []}, {"a": 50.36, "b": 53.36, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "por", "p": "mere", "x": 540, "y": 1120, "s": 1.5, "expr": "peur", "parle": true}], "fx": ["fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

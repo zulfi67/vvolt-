@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>L'horloger</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#9ad0ff;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #9ad0ff}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#9ad0ff;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="56.74">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 56.74;
+window.EP_S = [[3.15, 7.5, "Dans une petite ville, un horloger répare les montres <b>gratuitement</b>."], [7.75, 12.46, "Une seule condition : lui laisser <b>une minute de sa vie</b>."], [12.71, 16.34, "Personne n'y croit. Une minute, ce n'est rien."], [16.59, 22.02, "Un jeune homme revient chaque semaine. Une minute. Puis dix. Puis une heure."], [22.27, 27.34, "Un jour, il entre avec des <b>cheveux blancs</b>. Il a 25 ans."], [27.59, 33.02, "L'horloger lui montre un mur de bocaux. Dans chacun, une lumière qui pulse."], [33.27, 39.06, "<i>« Je ne vole personne. Je le garde pour ceux qui en manquent. »</i>", "dlg"], [39.31, 44.38, "Il ouvre un bocal et le donne à une petite fille malade."], [44.63, 46.88, "Elle reprend des couleurs."], [47.13, 53.64, "Le jeune homme regarde ses mains ridées. Et pour la première fois… il ne regrette rien."]];
+window.EP_T = [["L'horloger", 0.35, 2.9, "titreH"], ["FANTASTIQUE", 0.25, 2.9, "genreH"], ["FIN", 54.04, 56.69, "finH"]];
+window.HIST = {"cast": {"horl": {"peau": "rosee", "cheveux": "blanc", "coiffure": "court", "haut": {"type": "tablier", "c1": "#3a2a1a", "c2": "#d8d0c0"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "age": 1, "lunettes": true, "moustache": true}, "jh": {"peau": "claire", "cheveux": "brun", "coiffure": "meche", "haut": {"type": "veste", "c1": "#4a5a6a", "c2": "#e8e0d8"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}}, "jhv": {"peau": "claire", "cheveux": "blanc", "coiffure": "meche", "haut": {"type": "veste", "c1": "#4a5a6a", "c2": "#e8e0d8"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "age": 1}, "petite": {"peau": "brune", "cheveux": "noir", "coiffure": "tresses", "haut": {"type": "pull", "c1": "#e8b030"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "age": 2}}, "plans": [{"a": 0, "b": 3.0, "decor": "boutique", "d": {"type": "horloger"}, "el": [{"k": "por", "p": "horl", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire"}], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 7.6, "decor": "boutique", "d": {"type": "horloger"}, "el": [{"k": "por", "p": "horl", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire"}], "fx": []}, {"a": 7.6, "b": 12.56, "decor": "boutique", "d": {"type": "horloger"}, "el": [{"k": "por", "p": "horl", "x": 540, "y": 1120, "s": 1.5, "expr": "sourire", "parle": true}], "fx": [], "cam": [1, 1.2, 540, 1000]}, {"a": 12.56, "b": 16.44, "decor": "rueJour", "d": {}, "el": [{"k": "pied", "p": "jh", "x": 540, "y": 1700, "s": 0.85, "expr": "rire", "marche": 1}], "fx": []}, {"a": 16.44, "b": 22.12, "decor": "boutique", "d": {"type": "horloger"}, "el": [{"k": "por", "p": "jh", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire"}], "fx": []}, {"a": 22.12, "b": 27.44, "decor": "boutique", "d": {"type": "horloger"}, "el": [{"k": "por", "p": "jhv", "x": 540, "y": 1150, "s": 1.45, "expr": "peur"}], "fx": []}, {"a": 27.44, "b": 33.12, "decor": "boutique", "d": {"type": "bocaux"}, "el": [], "fx": [], "cam": [1, 1.2, 540, 700]}, {"a": 33.12, "b": 39.16, "decor": "boutique", "d": {"type": "bocaux"}, "el": [{"k": "por", "p": "horl", "x": 540, "y": 1150, "s": 1.45, "expr": "triste", "parle": true}], "fx": []}, {"a": 39.16, "b": 44.48, "decor": "boutique", "d": {"type": "bocaux"}, "el": [{"k": "por", "p": "petite", "x": 540, "y": 1200, "s": 1.3, "expr": "triste"}, {"k": "obj", "n": "bocal", "x": 820, "y": 1500, "s": 0.9}], "fx": []}, {"a": 44.48, "b": 46.98, "decor": "boutique", "d": {"type": "bocaux"}, "el": [{"k": "por", "p": "petite", "x": 540, "y": 1200, "s": 1.3, "expr": "sourire"}], "fx": ["chaud"]}, {"a": 46.98, "b": 53.74, "decor": "boutique", "d": {"type": "bocaux"}, "el": [{"k": "por", "p": "jhv", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire", "larmes": 1}], "fx": ["chaud"]}, {"a": 53.74, "b": 56.74, "decor": "boutique", "d": {"type": "bocaux"}, "el": [{"k": "por", "p": "jhv", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire", "larmes": 1}], "fx": ["chaud", "fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

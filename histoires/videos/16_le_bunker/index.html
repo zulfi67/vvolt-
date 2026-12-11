@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>Le bunker</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#ffb020;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #ffb020}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#ffb020;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="53.08">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 53.08;
+window.EP_S = [[3.15, 7.86, "Une alerte retentit. Une famille s'enferme dans le bunker du jardin."], [8.11, 12.46, "La porte se verrouille pour <b>30 jours</b>. C'est le protocole."], [12.71, 18.5, "Jour 5 : on frappe. <i>« Ouvrez ! Je suis votre voisin ! »</i>", "voix"], [18.75, 22.02, "Le père refuse. Le protocole est clair."], [22.27, 27.34, "Jour 12 : on frappe encore. La même voix… mais elle <b>rit</b>."], [27.59, 30.5, "Jour 30 : la porte s'ouvre."], [30.75, 34.74, "Dehors, tout est normal. Les voisins tondent leur pelouse."], [34.99, 38.62, "L'alerte était un exercice. Personne n'est venu frapper."], [38.87, 44.66, "Le voisin leur fait coucou : <i>« Vous étiez partis en vacances ? »</i>", "dlg"], [44.91, 49.98, "Sur la porte du bunker, à l'extérieur : des traces de <b>griffes</b>."]];
+window.EP_T = [["Le bunker", 0.35, 2.9, "titreH"], ["SURVIE", 0.25, 2.9, "genreH"], ["FIN", 50.38, 53.03, "finH"]];
+window.HIST = {"cast": {"pere": {"peau": "rosee", "cheveux": "chatain", "coiffure": "court", "haut": {"type": "pull", "c1": "#4a5a3a"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "barbe": [90, 60, 40]}, "mere": {"peau": "claire", "cheveux": "brun", "coiffure": "queue", "haut": {"type": "pull", "c1": "#7a4a5a"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}}, "voisin": {"peau": "rosee", "cheveux": "gris", "coiffure": "chauve", "haut": {"type": "tshirt", "c1": "#e8e0d0"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "age": 1, "moustache": true}}, "plans": [{"a": 0, "b": 3.0, "decor": "jardin", "d": {"bunker": 1}, "el": [], "cam": [1.12, 1.02, 540, 960], "fx": ["alarme"]}, {"a": 3.0, "b": 7.96, "decor": "jardin", "d": {"bunker": 1}, "el": [], "fx": ["alarme"]}, {"a": 7.96, "b": 12.56, "decor": "bunker", "d": {"compteur": "30 J"}, "el": [], "fx": []}, {"a": 12.56, "b": 18.6, "decor": "bunker", "d": {"compteur": "25 J"}, "el": [], "fx": [], "secoue": 3}, {"a": 18.6, "b": 22.12, "decor": "bunker", "d": {"compteur": "25 J"}, "el": [{"k": "por", "p": "pere", "x": 540, "y": 1150, "s": 1.45, "expr": "severe"}], "fx": []}, {"a": 22.12, "b": 27.44, "decor": "bunker", "d": {"compteur": "18 J"}, "el": [], "fx": ["sombre"]}, {"a": 27.44, "b": 30.6, "decor": "bunker", "d": {"compteur": "0 J", "volant": 1.2}, "el": [], "fx": ["flash"]}, {"a": 30.6, "b": 34.84, "decor": "jardin", "d": {"bunker": 1}, "el": [{"k": "pied", "p": "pere", "x": 330, "y": 1720, "s": 0.75, "expr": "surpris"}, {"k": "pied", "p": "mere", "x": 600, "y": 1720, "s": 0.75, "expr": "surpris"}], "fx": []}, {"a": 34.84, "b": 38.72, "decor": "jardin", "d": {}, "el": [{"k": "por", "p": "mere", "x": 540, "y": 1150, "s": 1.45, "expr": "surpris"}], "fx": []}, {"a": 38.72, "b": 44.76, "decor": "jardin", "d": {}, "el": [{"k": "por", "p": "voisin", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire", "parle": true, "mains": "leve"}], "fx": []}, {"a": 44.76, "b": 50.08, "decor": "bunker", "d": {"griffes": 1}, "el": [], "fx": ["rouge"], "cam": [1.3, 1.7, 450, 650]}, {"a": 50.08, "b": 53.08, "decor": "bunker", "d": {"griffes": 1}, "el": [], "fx": ["rouge", "fondFin"], "cam": [1.7, 1.74, 450, 650]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

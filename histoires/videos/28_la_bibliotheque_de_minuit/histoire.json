@@ -1,0 +1,170 @@
+{
+"id": "28",
+"titre": "La bibliothèque de minuit",
+"genre": "mystere",
+"duree": 53.42,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"cloche",
+6.21
+],
+[
+"chuchote",
+9.37
+],
+[
+"lumiere",
+9.37
+],
+[
+"whoosh",
+20.01
+],
+[
+"plume",
+35.59
+],
+[
+"oiseaux",
+38.75
+],
+[
+"lumiere",
+45.51
+],
+[
+"fin",
+50.72
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "bibliotheque",
+"fx": [
+"zzz"
+],
+"d": {}
+},
+{
+"a": 3.0,
+"b": 6.16,
+"decor": "bibliotheque",
+"fx": [
+"zzz"
+],
+"d": {}
+},
+{
+"a": 6.16,
+"b": 9.32,
+"decor": "bibliotheque",
+"fx": [
+"sombre"
+],
+"d": {}
+},
+{
+"a": 9.32,
+"b": 13.92,
+"decor": "bibliotheque",
+"fx": [],
+"d": {
+"allee": 1
+}
+},
+{
+"a": 13.92,
+"b": 19.96,
+"decor": "bibliotheque",
+"fx": [
+"poussiere"
+],
+"d": {
+"allee": 1
+}
+},
+{
+"a": 19.96,
+"b": 24.56,
+"decor": "fond",
+"fx": [
+"chaud"
+],
+"d": {
+"couleur": "#1a0e06"
+}
+},
+{
+"a": 24.56,
+"b": 27.06,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#1a0e06"
+}
+},
+{
+"a": 27.06,
+"b": 30.58,
+"decor": "bibliotheque",
+"fx": [],
+"d": {
+"allee": 1
+}
+},
+{
+"a": 30.58,
+"b": 35.54,
+"decor": "bibliotheque",
+"fx": [],
+"d": {
+"allee": 1
+}
+},
+{
+"a": 35.54,
+"b": 38.7,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#1a0e06"
+}
+},
+{
+"a": 38.7,
+"b": 45.46,
+"decor": "bibliotheque",
+"fx": [
+"chaud"
+],
+"d": {}
+},
+{
+"a": 45.46,
+"b": 50.42,
+"decor": "bibliotheque",
+"fx": [
+"chaud",
+"poussiere"
+],
+"d": {}
+},
+{
+"a": 50.42,
+"b": 53.42,
+"decor": "bibliotheque",
+"fx": [
+"chaud",
+"poussiere",
+"fondFin"
+],
+"d": {}
+}
+]
+}

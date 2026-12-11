@@ -1,0 +1,150 @@
+{
+"id": "24",
+"titre": "L'ado et le fantôme ringard",
+"genre": "drole",
+"duree": 48.84,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"chuchote",
+3.05
+],
+[
+"glitch",
+6.21
+],
+[
+"chuchote",
+17.93
+],
+[
+"fanfare",
+22.17
+],
+[
+"fouleRire",
+31.37
+],
+[
+"pop",
+41.65
+],
+[
+"trombone",
+41.65
+],
+[
+"fin",
+46.14
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "maisonNuit",
+"fx": [],
+"d": {}
+},
+{
+"a": 3.0,
+"b": 6.16,
+"decor": "maisonNuit",
+"fx": [],
+"d": {}
+},
+{
+"a": 6.16,
+"b": 11.48,
+"decor": "salonG",
+"fx": [
+"froid"
+],
+"d": {
+"lampe": 0.4
+}
+},
+{
+"a": 11.48,
+"b": 17.88,
+"decor": "salonG",
+"fx": [
+"glitch"
+],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 17.88,
+"b": 22.12,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 0.4
+}
+},
+{
+"a": 22.12,
+"b": 26.36,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#2a1040"
+}
+},
+{
+"a": 26.36,
+"b": 31.32,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 31.32,
+"b": 37.36,
+"decor": "studio",
+"fx": [],
+"d": {}
+},
+{
+"a": 37.36,
+"b": 41.6,
+"decor": "chambreEnfant",
+"fx": [
+"zzz"
+],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 41.6,
+"b": 45.84,
+"decor": "salonG",
+"fx": [
+"flash"
+],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 45.84,
+"b": 48.84,
+"decor": "salonG",
+"fx": [
+"flash",
+"fondFin"
+],
+"d": {
+"lampe": 1
+}
+}
+]
+}

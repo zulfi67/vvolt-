@@ -1,0 +1,182 @@
+{
+"id": "08",
+"titre": "Le babysitting",
+"genre": "horreur",
+"duree": 53.36,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"rire",
+11.17
+],
+[
+"radio",
+15.77
+],
+[
+"chuchote",
+18.57
+],
+[
+"pas",
+23.58,
+5
+],
+[
+"souffle",
+27.41
+],
+[
+"montee",
+27.41
+],
+[
+"chuchote",
+31.29
+],
+[
+"grince",
+36.61
+],
+[
+"porte",
+37.56
+],
+[
+"frappe",
+45.45
+],
+[
+"fin",
+50.66
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 3.0,
+"b": 6.88,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 6.88,
+"b": 11.12,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#1a1410"
+}
+},
+{
+"a": 11.12,
+"b": 15.72,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 15.72,
+"b": 18.52,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 0.6
+}
+},
+{
+"a": 18.52,
+"b": 23.48,
+"decor": "salonG",
+"fx": [
+"sombre"
+],
+"d": {
+"lampe": 0.4
+}
+},
+{
+"a": 23.48,
+"b": 27.36,
+"decor": "escalierG",
+"fx": [],
+"d": {
+"lum": 0.3
+}
+},
+{
+"a": 27.36,
+"b": 31.24,
+"decor": "chambreEnfant",
+"fx": [
+"froid"
+],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 31.24,
+"b": 36.56,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 36.56,
+"b": 39.36,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 0.5
+}
+},
+{
+"a": 39.36,
+"b": 45.4,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 45.4,
+"b": 50.36,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 50.36,
+"b": 53.36,
+"decor": "salonG",
+"fx": [
+"fondFin"
+],
+"d": {
+"lampe": 1
+}
+}
+]
+}

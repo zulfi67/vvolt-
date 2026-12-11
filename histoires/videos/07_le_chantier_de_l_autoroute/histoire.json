@@ -1,0 +1,188 @@
+{
+"id": "07",
+"titre": "Le chantier de l'autoroute",
+"genre": "horreur",
+"duree": 53.42,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"craquement",
+3.05
+],
+[
+"radio",
+15.41
+],
+[
+"chuchote",
+16.36
+],
+[
+"bourdon",
+21.09
+],
+[
+"coeur",
+26.05
+],
+[
+"pasLourd",
+28.85
+],
+[
+"frappe",
+33.81
+],
+[
+"chuchote",
+40.19
+],
+[
+"frappe",
+42.64
+],
+[
+"souffle",
+44.79
+],
+[
+"fin",
+50.72
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "chantier",
+"fx": [],
+"d": {
+"borne": 1
+}
+},
+{
+"a": 3.0,
+"b": 8.32,
+"decor": "chantier",
+"fx": [],
+"d": {
+"borne": 1
+}
+},
+{
+"a": 8.32,
+"b": 11.12,
+"decor": "chantier",
+"fx": [],
+"d": {
+"borne": 1
+}
+},
+{
+"a": 11.12,
+"b": 15.36,
+"decor": "chantier",
+"fx": [],
+"d": {
+"borne": 1
+}
+},
+{
+"a": 15.36,
+"b": 21.04,
+"decor": "chantier",
+"fx": [
+"sombre"
+],
+"d": {}
+},
+{
+"a": 21.04,
+"b": 26.0,
+"decor": "chantier",
+"fx": [],
+"d": {
+"borne": 1,
+"lanternes": 3
+}
+},
+{
+"a": 26.0,
+"b": 28.8,
+"decor": "chantier",
+"fx": [],
+"d": {
+"borne": 1,
+"lanternes": 8
+}
+},
+{
+"a": 28.8,
+"b": 33.76,
+"decor": "chantier",
+"fx": [
+"brume"
+],
+"d": {}
+},
+{
+"a": 33.76,
+"b": 36.26,
+"decor": "chantier",
+"fx": [
+"sombre"
+],
+"d": {
+"borne": 1
+}
+},
+{
+"a": 36.26,
+"b": 40.14,
+"decor": "chantier",
+"fx": [],
+"d": {
+"borne": 1
+}
+},
+{
+"a": 40.14,
+"b": 44.74,
+"decor": "chantier",
+"fx": [
+"rouge"
+],
+"d": {}
+},
+{
+"a": 44.74,
+"b": 50.42,
+"decor": "chantier",
+"fx": [
+"brume",
+"froid"
+],
+"d": {
+"borne": 1,
+"lanternes": 2
+}
+},
+{
+"a": 50.42,
+"b": 53.42,
+"decor": "chantier",
+"fx": [
+"brume",
+"froid",
+"fondFin"
+],
+"d": {
+"borne": 1,
+"lanternes": 2
+}
+}
+]
+}

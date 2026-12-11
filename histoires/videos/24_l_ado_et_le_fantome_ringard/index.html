@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>L'ado et le fantôme ringard</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#ffd23a;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #ffd23a}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#ffd23a;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="48.84">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 48.84;
+window.EP_S = [[3.15, 6.06, "Lucas emménage dans une maison hantée."], [6.31, 11.38, "Le fantôme : un homme des années 80, en blouson à épaulettes."], [11.63, 17.78, "Il fait clignoter les lumières. Lucas le filme : <i>« Trop bien, refais-le ! »</i>", "dlg"], [18.03, 22.02, "Le fantôme se vexe. Il hurle dans les murs."], [22.27, 26.26, "Lucas met le cri en musique. La vidéo <b>cartonne</b>."], [26.51, 31.22, "Le fantôme découvre le smartphone. Il veut un compte, lui aussi."], [31.47, 37.26, "Trois semaines plus tard : <b>5 millions</b> d'abonnés. Il passe ses nuits à danser."], [37.51, 41.5, "Lucas n'arrive plus à dormir. Il appelle un exorciste."], [41.75, 45.74, "L'exorciste arrive, voit le fantôme… et demande un <b>selfie</b>."]];
+window.EP_T = [["L'ado et le fantôme ringard", 0.35, 2.9, "titreH"], ["COMÉDIE", 0.25, 2.9, "genreH"], ["FIN", 46.14, 48.79, "finH"]];
+window.HIST = {"cast": {"lucas": {"peau": "rosee", "cheveux": "blond", "coiffure": "meche", "haut": {"type": "sweat", "c1": "#6a3a8a", "c2": "#f2efe8"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}}, "fant": {"peau": "grise", "cheveux": "brun", "coiffure": "meche", "haut": {"type": "veste", "c1": "#c83a8a", "c2": "#5ae0ff"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "alpha": 0.75, "moustache": true}}, "plans": [{"a": 0, "b": 3.0, "decor": "maisonNuit", "d": {}, "el": [], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 6.16, "decor": "maisonNuit", "d": {}, "el": [], "fx": []}, {"a": 6.16, "b": 11.48, "decor": "salonG", "d": {"lampe": 0.4}, "el": [{"k": "por", "p": "fant", "x": 540, "y": 1150, "s": 1.45, "expr": "mechant"}], "fx": ["froid"]}, {"a": 11.48, "b": 17.88, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "por", "p": "lucas", "x": 540, "y": 1150, "s": 1.45, "expr": "rire", "parle": true, "mains": "tient"}], "fx": ["glitch"]}, {"a": 17.88, "b": 22.12, "decor": "salonG", "d": {"lampe": 0.4}, "el": [{"k": "por", "p": "fant", "x": 540, "y": 1150, "s": 1.5, "expr": "colere", "parle": true, "tremble": 4}], "fx": [], "secoue": 4}, {"a": 22.12, "b": 26.36, "decor": "fond", "d": {"couleur": "#2a1040"}, "el": [{"k": "obj", "n": "telephone", "x": 540, "y": 900, "s": 1.5, "heure": "♪", "msgs": ["❤ 1 200 000"]}], "fx": []}, {"a": 26.36, "b": 31.32, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "por", "p": "fant", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire", "mains": "tient"}], "fx": []}, {"a": 31.32, "b": 37.36, "decor": "studio", "d": {}, "el": [{"k": "por", "p": "fant", "x": 540, "y": 1150, "s": 1.45, "expr": "rire", "saute": 2}], "fx": []}, {"a": 37.36, "b": 41.6, "decor": "chambreEnfant", "d": {"nuit": 1}, "el": [{"k": "por", "p": "lucas", "x": 540, "y": 1150, "s": 1.45, "expr": "triste", "mains": "tient"}], "fx": ["zzz"]}, {"a": 41.6, "b": 45.84, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "por", "p": "fant", "x": 330, "y": 1250, "s": 1.0, "expr": "rire"}, {"k": "por", "p": "lucas", "x": 780, "y": 1250, "s": 1.0, "expr": "triste"}], "fx": ["flash"]}, {"a": 45.84, "b": 48.84, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "por", "p": "fant", "x": 330, "y": 1250, "s": 1.0, "expr": "rire"}, {"k": "por", "p": "lucas", "x": 780, "y": 1250, "s": 1.0, "expr": "triste"}], "fx": ["flash", "fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

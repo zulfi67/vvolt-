@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>Le village où personne ne vieillit</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#9ad0ff;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #9ad0ff}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#9ad0ff;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="55.24">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 55.24;
+window.EP_S = [[3.15, 8.22, "Un journaliste découvre un village de montagne où personne ne semble vieillir."], [8.47, 13.18, "La doyenne a l'air d'avoir 40 ans. Elle en a <b>112</b>."], [13.43, 17.42, "Le secret : une source, au fond d'une grotte."], [17.67, 22.02, "Le journaliste en boit. Puis il s'apprête à tout révéler."], [22.27, 26.26, "La doyenne l'arrête : <i>« Regarde le cimetière. »</i>", "dlg"], [26.51, 32.66, "Pas une seule tombe. Seulement des pierres, avec des noms… et des <b>dates de départ</b>."], [32.91, 36.54, "<i>« On ne meurt pas. On s'ennuie. »</i>", "dlg"], [36.79, 43.3, "<i>« Au bout de deux siècles, on monte au sommet. Et on ne redescend pas. »</i>", "dlg"], [43.55, 46.1, "Le journaliste efface son article."], [46.35, 52.14, "Mais chaque année, il revient boire à la source. Il hésite encore à <b>rester</b>."]];
+window.EP_T = [["Le village où personne ne vieillit", 0.35, 2.9, "titreH"], ["FANTASTIQUE", 0.25, 2.9, "genreH"], ["112 ANS", 8.72, 11.12, "date"], ["FIN", 52.54, 55.19, "finH"]];
+window.HIST = {"cast": {"jour": {"peau": "claire", "cheveux": "brun", "coiffure": "court", "haut": {"type": "veste", "c1": "#5a4a3a", "c2": "#e8e0d8"}, "pied": {"haut": "#5a4a3a", "bas": "#2a2a2a", "chaussures": "#e8e2d8", "sac": "#3a3a3a"}, "lunettes": true}, "doy": {"peau": "rosee", "cheveux": "roux", "coiffure": "longlisse", "haut": {"type": "robe", "c1": "#4a6a3a", "c2": "#e8e0d8"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}}}, "plans": [{"a": 0, "b": 3.0, "decor": "rueJour", "d": {}, "el": [{"k": "pied", "p": "jour", "x": 540, "y": 1700, "s": 0.85, "expr": "surpris", "marche": 1}], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 8.32, "decor": "rueJour", "d": {}, "el": [{"k": "pied", "p": "jour", "x": 540, "y": 1700, "s": 0.85, "expr": "surpris", "marche": 1}], "fx": []}, {"a": 8.32, "b": 13.28, "decor": "rueJour", "d": {}, "el": [{"k": "por", "p": "doy", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire"}], "fx": []}, {"a": 13.28, "b": 17.52, "decor": "grotte", "d": {"eau": 0.2, "lum": 1.2}, "el": [], "fx": ["poussiere"]}, {"a": 17.52, "b": 22.12, "decor": "grotte", "d": {"eau": 0.2}, "el": [{"k": "por", "p": "jour", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire"}], "fx": []}, {"a": 22.12, "b": 26.36, "decor": "rueJour", "d": {}, "el": [{"k": "por", "p": "doy", "x": 540, "y": 1150, "s": 1.45, "expr": "severe", "parle": true}], "fx": []}, {"a": 26.36, "b": 32.76, "decor": "chantier", "d": {"borne": 1}, "el": [], "fx": ["brume"], "cam": [1.2, 1.5, 720, 1350]}, {"a": 32.76, "b": 36.64, "decor": "rueJour", "d": {}, "el": [{"k": "por", "p": "doy", "x": 540, "y": 1150, "s": 1.45, "expr": "triste", "parle": true}], "fx": []}, {"a": 36.64, "b": 43.4, "decor": "montagne", "d": {"neige": 1}, "el": [], "fx": []}, {"a": 43.4, "b": 46.2, "decor": "fond", "d": {"couleur": "#14161a"}, "el": [{"k": "obj", "n": "contrat", "x": 540, "y": 900, "s": 1.1, "titre": "ARTICLE", "lignes": ["Le village", "éternel…", "[supprimé]"]}], "fx": []}, {"a": 46.2, "b": 52.24, "decor": "rueJour", "d": {}, "el": [{"k": "por", "p": "jour", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire"}], "fx": ["chaud"]}, {"a": 52.24, "b": 55.24, "decor": "rueJour", "d": {}, "el": [{"k": "por", "p": "jour", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire"}], "fx": ["chaud", "fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

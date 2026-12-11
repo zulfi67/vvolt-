@@ -1,0 +1,154 @@
+{
+"id": "38",
+"titre": "La planète silencieuse",
+"genre": "sf",
+"duree": 46.32,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"souffle",
+3.05
+],
+[
+"montee",
+15.77
+],
+[
+"coeur",
+20.73
+],
+[
+"klaxon",
+28.49
+],
+[
+"klaxon",
+28.84
+],
+[
+"sonnerie",
+29.24
+],
+[
+"aboie",
+29.64
+],
+[
+"oiseaux",
+38.05
+],
+[
+"lumiere",
+38.05
+],
+[
+"fin",
+43.62
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "espace",
+"fx": [],
+"d": {
+"planete": "#7a5ac8"
+}
+},
+{
+"a": 3.0,
+"b": 7.96,
+"decor": "espace",
+"fx": [],
+"d": {
+"planete": "#7a5ac8"
+}
+},
+{
+"a": 7.96,
+"b": 11.84,
+"decor": "desert",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 11.84,
+"b": 15.72,
+"decor": "desert",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 15.72,
+"b": 20.68,
+"decor": "desert",
+"fx": [
+"brume"
+],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 20.68,
+"b": 24.56,
+"decor": "desert",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 24.56,
+"b": 28.44,
+"decor": "desert",
+"fx": [
+"froid"
+],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 28.44,
+"b": 33.4,
+"decor": "ville",
+"fx": [],
+"d": {}
+},
+{
+"a": 33.4,
+"b": 38.0,
+"decor": "jardin",
+"fx": [],
+"d": {}
+},
+{
+"a": 38.0,
+"b": 43.32,
+"decor": "jardin",
+"fx": [
+"chaud"
+],
+"d": {}
+},
+{
+"a": 43.32,
+"b": 46.32,
+"decor": "jardin",
+"fx": [
+"chaud",
+"fondFin"
+],
+"d": {}
+}
+]
+}

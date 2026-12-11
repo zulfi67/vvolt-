@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>Coincés dans le téléphérique</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#ffb020;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #ffb020}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#ffb020;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="52.06">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 52.06;
+window.EP_S = [[3.15, 7.14, "Le téléphérique s'arrête au-dessus du vide. En pleine tempête."], [7.39, 12.46, "À bord : un grand-père, une influenceuse, un ado et un cuisinier."], [12.71, 17.06, "La température chute. Les secours ne viendront pas avant l'aube."], [17.31, 19.86, "Le cuisinier partage ses sandwichs."], [20.11, 23.74, "L'influenceuse sacrifie sa batterie pour faire une lampe."], [23.99, 30.5, "L'ado se souvient d'une vidéo : on se colle dos à dos pour garder la chaleur."], [30.75, 36.54, "Toute la nuit, le grand-père raconte sa jeunesse en montagne. Pour qu'ils restent éveillés."], [36.79, 39.34, "À l'aube, un <b>hélicoptère</b> approche."], [39.59, 41.84, "Ils sont tous vivants."], [42.09, 48.96, "L'influenceuse n'a pas filmé une seule seconde. Pour la première fois, elle n'en a pas eu envie."]];
+window.EP_T = [["Coincés dans le téléphérique", 0.35, 2.9, "titreH"], ["SURVIE", 0.25, 2.9, "genreH"], ["FIN", 49.36, 52.01, "finH"]];
+window.HIST = {"cast": {"papy": {"peau": "rosee", "cheveux": "blanc", "coiffure": "court", "haut": {"type": "pull", "c1": "#8a2a2a"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "age": 1, "barbe": true}, "influ": {"peau": "claire", "cheveux": "blond", "coiffure": "longlisse", "haut": {"type": "veste", "c1": "#e8e0f0", "c2": "#e07ab0"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "levres": true, "lunettes": "#e07ab0"}, "ado": {"peau": "mate", "cheveux": "noir", "coiffure": "boucles", "haut": {"type": "sweat", "c1": "#2a6a6a", "c2": "#f2efe8"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}}, "cuis": {"peau": "brune", "cheveux": "noir", "coiffure": "rase", "haut": {"type": "tablier", "c1": "#2a2a2a", "c2": "#f2efe8"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "moustache": true}}, "plans": [{"a": 0, "b": 3.0, "decor": "montagne", "d": {"cable": 1, "tempete": 1, "cabineX": 560}, "el": [], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 7.24, "decor": "montagne", "d": {"cable": 1, "tempete": 1, "cabineX": 560}, "el": [], "fx": [], "secoue": 3}, {"a": 7.24, "b": 12.56, "decor": "telepherique", "d": {}, "el": [{"k": "por", "p": "papy", "x": 230, "y": 1300, "s": 0.75, "expr": "peur"}, {"k": "por", "p": "influ", "x": 450, "y": 1300, "s": 0.75, "expr": "peur"}, {"k": "por", "p": "ado", "x": 660, "y": 1300, "s": 0.75, "expr": "surpris"}, {"k": "por", "p": "cuis", "x": 870, "y": 1300, "s": 0.75, "expr": "severe"}], "fx": []}, {"a": 12.56, "b": 17.16, "decor": "telepherique", "d": {"givre": 1}, "el": [{"k": "por", "p": "influ", "x": 540, "y": 1150, "s": 1.4, "expr": "peur"}], "fx": ["froid"]}, {"a": 17.16, "b": 19.96, "decor": "telepherique", "d": {}, "el": [{"k": "por", "p": "cuis", "x": 540, "y": 1150, "s": 1.4, "expr": "sourire", "parle": true}], "fx": []}, {"a": 19.96, "b": 23.84, "decor": "telepherique", "d": {"lampe": 1}, "el": [{"k": "por", "p": "influ", "x": 540, "y": 1150, "s": 1.4, "expr": "sourire"}], "fx": []}, {"a": 23.84, "b": 30.6, "decor": "telepherique", "d": {"lampe": 1}, "el": [{"k": "por", "p": "ado", "x": 380, "y": 1250, "s": 1.0, "expr": "sourire", "parle": true}, {"k": "por", "p": "papy", "x": 720, "y": 1250, "s": 1.0, "expr": "sourire"}], "fx": []}, {"a": 30.6, "b": 36.64, "decor": "telepherique", "d": {"lampe": 1}, "el": [{"k": "por", "p": "papy", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire", "parle": true}], "fx": ["chaud"]}, {"a": 36.64, "b": 39.44, "decor": "montagne", "d": {"cable": 1, "cabineX": 560}, "el": [], "fx": [], "cam": [1, 1.2, 560, 700]}, {"a": 39.44, "b": 41.94, "decor": "telepherique", "d": {"tempete": 0}, "el": [{"k": "por", "p": "papy", "x": 230, "y": 1300, "s": 0.75, "expr": "rire"}, {"k": "por", "p": "influ", "x": 450, "y": 1300, "s": 0.75, "expr": "rire"}, {"k": "por", "p": "ado", "x": 660, "y": 1300, "s": 0.75, "expr": "rire"}, {"k": "por", "p": "cuis", "x": 870, "y": 1300, "s": 0.75, "expr": "rire"}], "fx": ["chaud"]}, {"a": 41.94, "b": 49.06, "decor": "telepherique", "d": {"tempete": 0}, "el": [{"k": "por", "p": "influ", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire"}], "fx": ["chaud"]}, {"a": 49.06, "b": 52.06, "decor": "telepherique", "d": {"tempete": 0}, "el": [{"k": "por", "p": "influ", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire"}], "fx": ["chaud", "fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

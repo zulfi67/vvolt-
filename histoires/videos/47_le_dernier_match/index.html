@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>Le dernier match</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#ffb0c8;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #ffb0c8}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#ffb0c8;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="51.16">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 51.16;
+window.EP_S = [[3.15, 8.58, "Un vieux gardien, à la retraite depuis 20 ans, rejoue une dernière fois."], [8.83, 14.26, "Tout le monde se moque de ses genoux et de son vieux maillot."], [14.51, 18.14, "Dernière minute. 2 à 1 pour l'adversaire. <b>Penalty.</b>"], [18.39, 20.64, "Le vieux gardien plonge…"], [20.89, 23.14, "…et <b>arrête</b> le ballon."], [23.39, 28.82, "Mais au lieu de dégager, il court. Ses genoux craquent. Le public hurle."], [29.07, 36.3, "Il passe le ballon au gamin de 12 ans. Celui qui ne l'avait jamais touché de la saison."], [36.55, 38.8, "Le gamin tire."], [39.05, 41.3, "<b>BUT !</b>"], [41.55, 48.06, "Le vieux gardien s'allonge dans l'herbe : <i>« Maintenant, je peux vraiment prendre ma retraite. »</i>", "dlg"]];
+window.EP_T = [["Le dernier match", 0.35, 2.9, "titreH"], ["ÉMOTION", 0.25, 2.9, "genreH"], ["2 - 1", 14.46, 16.96, "date"], ["BUT !", 39.0, 41.4, "grand"], ["FIN", 48.46, 51.11, "finH"]];
+window.HIST = {"cast": {"vieux": {"peau": "rosee", "cheveux": "gris", "coiffure": "court", "haut": {"type": "tshirt", "c1": "#c83a2a", "c2": "#f2efe8", "motif": "1"}, "pied": {"haut": "#c83a2a", "bas": "#f2efe8", "chaussures": "#e8e2d8"}, "age": 1, "moustache": true}, "gamin": {"peau": "brune", "cheveux": "noir", "coiffure": "boucles", "haut": {"type": "tshirt", "c1": "#c83a2a", "c2": "#f2efe8", "motif": "14"}, "pied": {"haut": "#c83a2a", "bas": "#f2efe8", "chaussures": "#e8e2d8"}, "age": 2}}, "plans": [{"a": 0, "b": 3.0, "decor": "stade", "d": {"soir": 1}, "el": [{"k": "pied", "p": "vieux", "x": 540, "y": 1700, "s": 0.85, "expr": "sourire"}], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 8.68, "decor": "stade", "d": {"soir": 1}, "el": [{"k": "pied", "p": "vieux", "x": 540, "y": 1700, "s": 0.85, "expr": "sourire"}], "fx": []}, {"a": 8.68, "b": 14.36, "decor": "stade", "d": {"soir": 1}, "el": [{"k": "por", "p": "vieux", "x": 540, "y": 1150, "s": 1.45, "expr": "triste"}], "fx": []}, {"a": 14.36, "b": 18.24, "decor": "stade", "d": {"soir": 1, "but": 1}, "el": [], "fx": []}, {"a": 18.24, "b": 20.74, "decor": "stade", "d": {"soir": 1, "but": 1}, "el": [{"k": "pied", "p": "vieux", "x": 400, "y": 1150, "s": 0.7, "expr": "severe", "bras": "haut", "dx": -180, "dy": -60}], "fx": []}, {"a": 20.74, "b": 23.24, "decor": "stade", "d": {"soir": 1, "but": 1}, "el": [{"k": "obj", "n": "ballon", "x": 540, "y": 900, "s": 0.8}], "fx": ["flash"]}, {"a": 23.24, "b": 28.92, "decor": "stade", "d": {"soir": 1}, "el": [{"k": "pied", "p": "vieux", "x": 200, "y": 1700, "s": 0.8, "expr": "colere", "marche": 2, "dx": 500}], "fx": []}, {"a": 28.92, "b": 36.4, "decor": "stade", "d": {"soir": 1}, "el": [{"k": "pied", "p": "gamin", "x": 540, "y": 1750, "s": 0.9, "expr": "surpris"}, {"k": "obj", "n": "ballon", "x": 700, "y": 1720, "s": 0.5}], "fx": []}, {"a": 36.4, "b": 38.9, "decor": "stade", "d": {"soir": 1, "but": 1}, "el": [{"k": "obj", "n": "ballon", "x": 540, "y": 1500, "s": 0.9, "dy": -600, "ds": -0.6}], "fx": []}, {"a": 38.9, "b": 41.4, "decor": "stade", "d": {"soir": 1}, "el": [{"k": "pied", "p": "gamin", "x": 540, "y": 1750, "s": 0.9, "expr": "rire", "bras": "haut", "saute": 2}], "fx": ["confettis"]}, {"a": 41.4, "b": 48.16, "decor": "stade", "d": {"soir": 1}, "el": [{"k": "por", "p": "vieux", "x": 540, "y": 1150, "s": 1.45, "expr": "rire"}], "fx": ["chaud"]}, {"a": 48.16, "b": 51.16, "decor": "stade", "d": {"soir": 1}, "el": [{"k": "por", "p": "vieux", "x": 540, "y": 1150, "s": 1.45, "expr": "rire"}], "fx": ["chaud", "fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

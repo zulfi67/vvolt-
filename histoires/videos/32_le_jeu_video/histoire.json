@@ -1,0 +1,174 @@
+{
+"id": "32",
+"titre": "Le jeu vidéo",
+"genre": "mystere",
+"duree": 56.66,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"bip",
+3.05
+],
+[
+"glitch",
+7.65
+],
+[
+"fanfare",
+20.37
+],
+[
+"montee",
+26.41
+],
+[
+"glitch",
+32.09
+],
+[
+"gong",
+32.54
+],
+[
+"klaxon",
+39.85
+],
+[
+"whoosh",
+45.53
+],
+[
+"fanfare",
+48.03
+],
+[
+"fin",
+53.96
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 3.0,
+"b": 7.6,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 7.6,
+"b": 11.12,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#0a0e14"
+}
+},
+{
+"a": 11.12,
+"b": 15.36,
+"decor": "chambreEnfant",
+"fx": [
+"glitch"
+],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 15.36,
+"b": 20.32,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#0a0e14"
+}
+},
+{
+"a": 20.32,
+"b": 26.36,
+"decor": "ecole",
+"fx": [],
+"d": {
+"cour": 1
+}
+},
+{
+"a": 26.36,
+"b": 32.04,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#0a0e14"
+}
+},
+{
+"a": 32.04,
+"b": 36.64,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#000"
+}
+},
+{
+"a": 36.64,
+"b": 39.8,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 0
+}
+},
+{
+"a": 39.8,
+"b": 45.48,
+"decor": "rueJour",
+"fx": [],
+"d": {}
+},
+{
+"a": 45.48,
+"b": 47.98,
+"decor": "rueJour",
+"fx": [],
+"d": {}
+},
+{
+"a": 47.98,
+"b": 53.66,
+"decor": "fond",
+"fx": [
+"chaud"
+],
+"d": {
+"couleur": "#0a0e14"
+}
+},
+{
+"a": 53.66,
+"b": 56.66,
+"decor": "fond",
+"fx": [
+"chaud",
+"fondFin"
+],
+"d": {
+"couleur": "#0a0e14"
+}
+}
+]
+}

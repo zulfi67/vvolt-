@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>Le chien de la gare</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#ffb0c8;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #ffb0c8}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#ffb0c8;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="54.88">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 54.88;
+window.EP_S = [[3.15, 9.3, "Chaque soir à 18 h 12, un vieux chien attend son maître devant la gare."], [9.55, 13.54, "Son maître est mort il y a deux ans."], [13.79, 18.86, "Les voyageurs s'habituent à lui. Une petite fille lui apporte des biscuits."], [19.11, 22.02, "Un contrôleur lui garde un coussin."], [22.27, 25.18, "Un hiver, le chien tombe malade."], [25.43, 29.06, "Toute la gare se mobilise. Collecte, vétérinaire, couvertures."], [29.31, 35.46, "Le jour où il va mieux, il retourne à la gare. À <b>18 h 12</b>."], [35.71, 38.62, "Le train arrive. Les portes s'ouvrent."], [38.87, 43.94, "Des dizaines de voyageurs descendent… et s'accroupissent tous pour lui dire bonjour."], [44.19, 51.78, "Pour la première fois depuis deux ans, il ne regarde plus les portes. Il regarde ceux qui sont là."]];
+window.EP_T = [["Le chien de la gare", 0.35, 2.9, "titreH"], ["ÉMOTION", 0.25, 2.9, "genreH"], ["18:12", 29.36, 31.86, "date"], ["FIN", 52.18, 54.83, "finH"]];
+window.HIST = {"cast": {"fille": {"peau": "rosee", "cheveux": "roux", "coiffure": "tresses", "haut": {"type": "pull", "c1": "#5a8ac0"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "age": 2}, "contr": {"peau": "brune", "cheveux": "noir", "coiffure": "court", "haut": {"type": "uniforme", "c1": "#2a3a5a", "c2": "#d8d2c4"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "casquette": "#2a3a5a", "moustache": true}}, "plans": [{"a": 0, "b": 3.0, "decor": "gare", "d": {"heure": [18, 12], "soir": 1}, "el": [{"k": "chien", "x": 540, "y": 1700, "s": 1.0, "couleur": "#8a6a4a", "queue": 0.3}], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 9.4, "decor": "gare", "d": {"heure": [18, 12], "soir": 1}, "el": [{"k": "chien", "x": 540, "y": 1700, "s": 1.0, "couleur": "#8a6a4a", "queue": 0.3}], "fx": []}, {"a": 9.4, "b": 13.64, "decor": "gare", "d": {"heure": [18, 12], "soir": 0, "nuit": 1}, "el": [{"k": "chien", "x": 540, "y": 1700, "s": 1.1, "couleur": "#8a6a4a", "queue": 0, "langue": false}], "fx": ["sombre"]}, {"a": 13.64, "b": 18.96, "decor": "gare", "d": {"heure": [18, 12], "soir": 1}, "el": [{"k": "pied", "p": "fille", "x": 360, "y": 1750, "s": 0.85, "expr": "sourire", "bras": "avant"}, {"k": "chien", "x": 740, "y": 1750, "s": 0.8, "couleur": "#8a6a4a"}], "fx": []}, {"a": 18.96, "b": 22.12, "decor": "gare", "d": {"heure": [18, 12], "soir": 1}, "el": [{"k": "por", "p": "contr", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire"}], "fx": []}, {"a": 22.12, "b": 25.28, "decor": "gare", "d": {"heure": [18, 12], "soir": 0}, "el": [{"k": "chien", "x": 540, "y": 1700, "s": 1.0, "couleur": "#8a6a4a", "expr": "dort", "queue": 0, "langue": false}], "fx": ["neige", "froid"]}, {"a": 25.28, "b": 29.16, "decor": "gare", "d": {"heure": [18, 12], "soir": 0}, "el": [{"k": "pied", "p": "fille", "x": 300, "y": 1750, "s": 0.8, "expr": "triste"}, {"k": "pied", "p": "contr", "x": 760, "y": 1750, "s": 0.8, "expr": "severe"}], "fx": ["neige"]}, {"a": 29.16, "b": 35.56, "decor": "gare", "d": {"heure": [18, 12], "soir": 1}, "el": [{"k": "chien", "x": 540, "y": 1700, "s": 1.0, "couleur": "#8a6a4a", "queue": 0.5}], "fx": []}, {"a": 35.56, "b": 38.72, "decor": "gare", "d": {"heure": [18, 12], "soir": 1, "train": 1}, "el": [], "fx": []}, {"a": 38.72, "b": 44.04, "decor": "gare", "d": {"heure": [18, 12], "soir": 1}, "el": [{"k": "chien", "x": 540, "y": 1750, "s": 0.9, "couleur": "#8a6a4a"}, {"k": "pied", "p": "fille", "x": 220, "y": 1780, "s": 0.7, "expr": "sourire"}, {"k": "pied", "p": "contr", "x": 860, "y": 1780, "s": 0.7, "expr": "sourire"}], "fx": ["chaud"]}, {"a": 44.04, "b": 51.88, "decor": "gare", "d": {"heure": [18, 12], "soir": 1}, "el": [{"k": "chien", "x": 540, "y": 1700, "s": 1.15, "couleur": "#8a6a4a", "queue": 1.5}], "fx": ["chaud", "coeurs"]}, {"a": 51.88, "b": 54.88, "decor": "gare", "d": {"heure": [18, 12], "soir": 1}, "el": [{"k": "chien", "x": 540, "y": 1700, "s": 1.15, "couleur": "#8a6a4a", "queue": 1.5}], "fx": ["chaud", "coeurs", "fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

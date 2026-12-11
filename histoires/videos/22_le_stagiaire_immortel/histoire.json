@@ -1,0 +1,129 @@
+{
+"id": "22",
+"titre": "Le stagiaire immortel",
+"genre": "drole",
+"duree": 51.42,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"boing",
+8.01
+],
+[
+"boing",
+12.97
+],
+[
+"gong",
+30.37
+],
+[
+"tic",
+33.53
+],
+[
+"trombone",
+43.51
+],
+[
+"fin",
+48.72
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "bureau",
+"fx": [],
+"d": {
+"machine": 1
+}
+},
+{
+"a": 3.0,
+"b": 7.96,
+"decor": "bureau",
+"fx": [],
+"d": {
+"machine": 1
+}
+},
+{
+"a": 7.96,
+"b": 12.92,
+"decor": "fond",
+"fx": [
+"sepia"
+],
+"d": {
+"couleur": "#1a1a20"
+}
+},
+{
+"a": 12.92,
+"b": 17.88,
+"decor": "fond",
+"fx": [
+"sepia"
+],
+"d": {
+"couleur": "#1a1a20"
+}
+},
+{
+"a": 17.88,
+"b": 22.48,
+"decor": "bureau",
+"fx": [],
+"d": {}
+},
+{
+"a": 22.48,
+"b": 30.32,
+"decor": "bureau",
+"fx": [],
+"d": {}
+},
+{
+"a": 30.32,
+"b": 33.48,
+"decor": "bureau",
+"fx": [],
+"d": {}
+},
+{
+"a": 33.48,
+"b": 35.98,
+"decor": "bureau",
+"fx": [],
+"d": {}
+},
+{
+"a": 35.98,
+"b": 43.46,
+"decor": "bureau",
+"fx": [],
+"d": {}
+},
+{
+"a": 43.46,
+"b": 48.42,
+"decor": "bureau",
+"fx": [],
+"d": {}
+},
+{
+"a": 48.42,
+"b": 51.42,
+"decor": "bureau",
+"fx": [
+"fondFin"
+],
+"d": {}
+}
+]
+}

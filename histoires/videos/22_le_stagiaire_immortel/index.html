@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>Le stagiaire immortel</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#ffd23a;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #ffd23a}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#ffd23a;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="51.42">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 51.42;
+window.EP_S = [[3.15, 7.86, "Une entreprise embauche un stagiaire. Poli, efficace, il apporte des croissants."], [8.11, 12.82, "Mais sur la photo de l'entreprise de <b>1974</b>… le même stagiaire."], [13.07, 17.78, "Et sur celle de 1952. Et sur une gravure de <b>1803</b>."], [18.03, 22.38, "Le patron le convoque : <i>« Qui êtes-vous ? »</i>", "dlg"], [22.63, 30.22, "<i>« Je suis maudit. Je ne peux pas mourir tant que je ne suis pas embauché en CDI. »</i>", "dlg"], [30.47, 33.38, "<i>« Ça fait trois siècles. »</i>", "dlg"], [33.63, 35.88, "Silence dans le bureau."], [36.13, 43.36, "Le patron tend une feuille : <i>« On peut vous proposer… un nouveau stage de six mois. »</i>", "dlg"], [43.61, 48.32, "Le stagiaire hoche la tête, épuisé : <i>« Comme d'habitude. »</i>", "dlg"]];
+window.EP_T = [["Le stagiaire immortel", 0.35, 2.9, "titreH"], ["COMÉDIE", 0.25, 2.9, "genreH"], ["FIN", 48.72, 51.37, "finH"]];
+window.HIST = {"cast": {"stag": {"peau": "claire", "cheveux": "brun", "coiffure": "meche", "haut": {"type": "costume", "c1": "#3a3a4a", "c2": "#f2efe8", "c3": "#2a5aa0"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}}, "patron": {"peau": "rosee", "cheveux": "gris", "coiffure": "chauve", "haut": {"type": "costume", "c1": "#1a1a22", "c2": "#f2efe8", "c3": "#a01a1a"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "age": 1, "moustache": true}}, "plans": [{"a": 0, "b": 3.0, "decor": "bureau", "d": {"machine": 1}, "el": [{"k": "por", "p": "stag", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire"}], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 7.96, "decor": "bureau", "d": {"machine": 1}, "el": [{"k": "por", "p": "stag", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire"}], "fx": []}, {"a": 7.96, "b": 12.92, "decor": "fond", "d": {"couleur": "#1a1a20"}, "el": [{"k": "obj", "n": "photo", "x": 540, "y": 900, "s": 1.3, "classe": 12, "legende": "Entreprise — 1974", "fond": "#8a7a5a"}], "fx": ["sepia"]}, {"a": 12.92, "b": 17.88, "decor": "fond", "d": {"couleur": "#1a1a20"}, "el": [{"k": "obj", "n": "photo", "x": 540, "y": 900, "s": 1.3, "classe": 8, "legende": "Gravure — 1803", "fond": "#c8b890"}], "fx": ["sepia"]}, {"a": 17.88, "b": 22.48, "decor": "bureau", "d": {}, "el": [{"k": "por", "p": "patron", "x": 540, "y": 1150, "s": 1.45, "expr": "colere", "parle": true}], "fx": []}, {"a": 22.48, "b": 30.32, "decor": "bureau", "d": {}, "el": [{"k": "por", "p": "stag", "x": 540, "y": 1150, "s": 1.45, "expr": "triste", "parle": true}], "fx": []}, {"a": 30.32, "b": 33.48, "decor": "bureau", "d": {}, "el": [{"k": "por", "p": "stag", "x": 540, "y": 1100, "s": 1.6, "expr": "triste"}], "fx": [], "cam": [1, 1.2, 540, 1000]}, {"a": 33.48, "b": 35.98, "decor": "bureau", "d": {}, "el": [{"k": "por", "p": "patron", "x": 540, "y": 1150, "s": 1.45, "expr": "surpris"}], "fx": []}, {"a": 35.98, "b": 43.46, "decor": "bureau", "d": {}, "el": [{"k": "por", "p": "patron", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire", "parle": true}], "fx": []}, {"a": 43.46, "b": 48.42, "decor": "bureau", "d": {}, "el": [{"k": "por", "p": "stag", "x": 540, "y": 1150, "s": 1.45, "expr": "triste"}], "fx": []}, {"a": 48.42, "b": 51.42, "decor": "bureau", "d": {}, "el": [{"k": "por", "p": "stag", "x": 540, "y": 1150, "s": 1.45, "expr": "triste"}], "fx": ["fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

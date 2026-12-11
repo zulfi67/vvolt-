@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>La maison qui grandit</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#ff3b2f;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #ff3b2f}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#ff3b2f;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="48.64">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 48.64;
+window.EP_S = [[3.15, 7.14, "Les Morel emménagent dans une maison de <b>trois pièces</b>."], [7.39, 10.66, "Le premier matin, ils en comptent <b>quatre</b>."], [10.91, 14.9, "Une porte qui n'existait pas, au bout du couloir."], [15.15, 19.86, "Derrière : une chambre d'enfant. Un berceau se balance <b>tout seul</b>."], [20.11, 23.02, "Chaque nuit, une nouvelle pièce apparaît."], [23.27, 26.54, "Une cave sans fond. Un couloir <b>infini</b>."], [26.79, 30.06, "Le père dessine le plan pour comprendre."], [30.31, 33.58, "Les pièces forment une silhouette. Un <b>visage</b>."], [33.83, 39.26, "La septième nuit, la dernière porte apparaît… à la place de la bouche."], [39.51, 41.66, "Derrière, il n'y a pas de pièce."], [41.91, 45.54, "Juste une gorge sombre et humide… qui <b>respire</b>."]];
+window.EP_T = [["La maison qui grandit", 0.35, 2.9, "titreH"], ["HORREUR", 0.25, 2.9, "genreH"], ["4", 7.54, 9.74, "grand"], ["FIN", 45.94, 48.59, "finH"]];
+window.HIST = {"cast": {"pere": {"peau": "claire", "cheveux": "brun", "coiffure": "court", "haut": {"type": "pull", "c1": "#6a4a3a"}, "pied": {"haut": "#6a4a3a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "lunettes": true}, "mere": {"peau": "brune", "cheveux": "noir", "coiffure": "queue", "haut": {"type": "veste", "c1": "#5a7a8a", "c2": "#f2efe8"}, "pied": {"haut": "#5a7a8a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}}}, "plans": [{"a": 0, "b": 3.0, "decor": "jardin", "d": {}, "el": [{"k": "pied", "p": "pere", "x": 380, "y": 1700, "s": 0.8, "expr": "sourire"}, {"k": "pied", "p": "mere", "x": 700, "y": 1700, "s": 0.8, "expr": "sourire"}], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 7.24, "decor": "jardin", "d": {}, "el": [{"k": "pied", "p": "pere", "x": 380, "y": 1700, "s": 0.8, "expr": "sourire"}, {"k": "pied", "p": "mere", "x": 700, "y": 1700, "s": 0.8, "expr": "sourire"}], "fx": []}, {"a": 7.24, "b": 10.76, "decor": "couloir", "d": {"style": "vieux"}, "el": [], "fx": []}, {"a": 10.76, "b": 15.0, "decor": "couloir", "d": {"style": "vieux"}, "el": [], "fx": [], "cam": [1, 1.5, 540, 880]}, {"a": 15.0, "b": 19.96, "decor": "chambreEnfant", "d": {"nuit": 1}, "el": [], "fx": ["sombre"]}, {"a": 19.96, "b": 23.12, "decor": "couloir", "d": {"style": "vieux", "bougies": 1}, "el": [], "fx": ["sombre"], "cam": [1, 1.3, 540, 880]}, {"a": 23.12, "b": 26.64, "decor": "escalierG", "d": {"lum": 0.2}, "el": [], "fx": [], "cam": [1, 1.4, 540, 800]}, {"a": 26.64, "b": 30.16, "decor": "fond", "d": {"couleur": "#1a1410"}, "el": [{"k": "por", "p": "pere", "x": 540, "y": 1150, "s": 1.4, "expr": "severe", "regard": [0, 1]}, {"k": "obj", "n": "contrat", "x": 540, "y": 1550, "s": 0.6, "titre": "PLAN", "lignes": ["salon", "cuisine", "chambre", "?", "?", "?", "?"]}], "fx": []}, {"a": 30.16, "b": 33.68, "decor": "fond", "d": {"couleur": "#0a0806"}, "el": [{"k": "creatureVisage", "x": 540, "y": 900, "s": 1.2, "yeux": 0, "bouche": 0.1, "alpha": 0.5}], "fx": ["sepia"]}, {"a": 33.68, "b": 39.36, "decor": "couloir", "d": {"style": "vieux"}, "el": [], "fx": ["sombre"], "cam": [1.2, 1.7, 540, 880]}, {"a": 39.36, "b": 41.76, "decor": "noir", "d": {}, "el": [], "fx": []}, {"a": 41.76, "b": 45.64, "decor": "fond", "d": {"couleur": "#000"}, "el": [{"k": "creatureVisage", "x": 540, "y": 900, "s": 1.6, "yeux": 1, "bouche": 0.9}], "fx": ["rouge"], "cam": [1, 1.3, 540, 1000]}, {"a": 45.64, "b": 48.64, "decor": "fond", "d": {"couleur": "#000"}, "el": [{"k": "creatureVisage", "x": 540, "y": 900, "s": 1.6, "yeux": 1, "bouche": 0.9}], "fx": ["rouge", "fondFin"], "cam": [1.3, 1.34, 540, 1000]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

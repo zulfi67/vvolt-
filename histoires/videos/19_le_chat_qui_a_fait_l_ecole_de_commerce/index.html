@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>Le chat qui a fait l'école de commerce</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#ffd23a;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #ffd23a}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#ffd23a;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="46.08">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 46.08;
+window.EP_S = [[3.15, 6.42, "Le chat de Paul refuse ses croquettes."], [6.67, 12.82, "Le lendemain, Paul trouve un tableau sur la table : <b>« Nouveau contrat alimentaire »</b>."], [13.07, 15.32, "Paul refuse."], [15.57, 21.0, "Le chat lance une <b>grève</b>. Il s'assoit devant la télé pendant le match."], [21.25, 23.5, "Paul fait une contre-proposition."], [23.75, 29.18, "Le chat la fait tomber du bureau. En le regardant dans les yeux."], [29.43, 32.7, "Après trois jours de tensions… <b>accord trouvé</b>."], [32.95, 36.58, "Le chat tamponne avec sa patte pleine d'encre."], [36.83, 42.98, "Sur la fiche de paie de Paul, une nouvelle ligne : <b>« Cotisation chat »</b>."]];
+window.EP_T = [["Le chat qui a fait l'école de commerce", 0.35, 2.9, "titreH"], ["COMÉDIE", 0.25, 2.9, "genreH"], ["FIN", 43.38, 46.03, "finH"]];
+window.HIST = {"cast": {"paul": {"peau": "claire", "cheveux": "brun", "coiffure": "meche", "haut": {"type": "pull", "c1": "#3a6a8a"}, "pied": {"haut": "#3a6a8a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "lunettes": true}}, "plans": [{"a": 0, "b": 3.0, "decor": "cuisineG", "d": {}, "el": [{"k": "chat", "x": 540, "y": 1700, "s": 1.1, "expr": "severe"}], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 6.52, "decor": "cuisineG", "d": {}, "el": [{"k": "chat", "x": 540, "y": 1700, "s": 1.1, "expr": "severe"}], "fx": []}, {"a": 6.52, "b": 12.92, "decor": "fond", "d": {"couleur": "#1a2a1a"}, "el": [{"k": "obj", "n": "contrat", "x": 540, "y": 920, "s": 1.25, "titre": "CONTRAT CHAT v2", "lignes": ["Art. 1 : pâtée au saumon", "Art. 2 : sieste canapé", "Art. 3 : pas d'aspirateur", "         le dimanche", "Signé : le Chat"]}], "fx": []}, {"a": 12.92, "b": 15.42, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "por", "p": "paul", "x": 540, "y": 1150, "s": 1.45, "expr": "colere", "parle": true}], "fx": []}, {"a": 15.42, "b": 21.1, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "chat", "x": 540, "y": 1700, "s": 1.2, "expr": "mechant", "lunettes": 1}], "fx": []}, {"a": 21.1, "b": 23.6, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "por", "p": "paul", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire", "parle": true}], "fx": []}, {"a": 23.6, "b": 29.28, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "chat", "x": 540, "y": 1700, "s": 1.2, "expr": "severe", "regard": 1}, {"k": "obj", "n": "contrat", "x": 700, "y": 1500, "s": 0.4, "rot": 0.8, "dy": 300}], "fx": [], "cam": [1, 1.2, 540, 1300]}, {"a": 29.28, "b": 32.8, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "chat", "x": 330, "y": 1750, "s": 1, "expr": "content", "cravate": "#c83a2a"}, {"k": "por", "p": "paul", "x": 770, "y": 1300, "s": 1.0, "expr": "sourire"}], "fx": []}, {"a": 32.8, "b": 36.68, "decor": "fond", "d": {"couleur": "#1a2a1a"}, "el": [{"k": "obj", "n": "contrat", "x": 540, "y": 920, "s": 1.25, "titre": "CONTRAT CHAT v2", "lignes": ["Art. 1 : pâtée au saumon", "Art. 2 : sieste canapé", "Art. 3 : pas d'aspirateur"], "tampon": 1}], "fx": []}, {"a": 36.68, "b": 43.08, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "por", "p": "paul", "x": 540, "y": 1150, "s": 1.45, "expr": "triste"}, {"k": "chat", "x": 880, "y": 1800, "s": 0.6, "expr": "content", "cravate": "#c83a2a"}], "fx": []}, {"a": 43.08, "b": 46.08, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "por", "p": "paul", "x": 540, "y": 1150, "s": 1.45, "expr": "triste"}, {"k": "chat", "x": 880, "y": 1800, "s": 0.6, "expr": "content", "cravate": "#c83a2a"}], "fx": ["fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

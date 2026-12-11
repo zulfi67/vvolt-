@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>Le jeu télévisé</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#ff7a3a;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #ff7a3a}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#ff7a3a;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="50.26">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 50.26;
+window.EP_S = [[3.15, 8.94, "Un candidat doit répondre à 10 questions sur sa propre vie. Pour <b>un million</b>."], [9.19, 11.74, "Les premières questions sont faciles."], [11.99, 16.7, "Puis : <i>« Qu'avez-vous fait le 3 août 2009 ? »</i>", "dlg"], [16.95, 20.58, "Il pâlit. <i>« Vous avez 10 secondes. »</i>", "dlg"], [20.83, 26.98, "Il avoue en direct : ce jour-là, il a laissé tomber son meilleur ami. Yanis."], [27.23, 29.48, "Le public se tait."], [29.73, 33.36, "Le rideau s'ouvre. Yanis apparaît sur le plateau."], [33.61, 39.4, "<i>« Je ne voulais pas l'argent. Je voulais juste que tu le dises. »</i>", "dlg"], [39.65, 42.2, "Le candidat perd le million."], [42.45, 47.16, "Ils sortent du studio ensemble. Comme quand ils avaient <b>15 ans</b>."]];
+window.EP_T = [["Le jeu télévisé", 0.35, 2.9, "titreH"], ["THRILLER", 0.25, 2.9, "genreH"], ["FIN", 47.56, 50.21, "finH"]];
+window.HIST = {"cast": {"cand": {"peau": "rosee", "cheveux": "brun", "coiffure": "court", "haut": {"type": "veste", "c1": "#2a4a6a", "c2": "#f2efe8"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "lunettes": true}, "pres": {"peau": "claire", "cheveux": "blond", "coiffure": "meche", "haut": {"type": "costume", "c1": "#6a1a5a", "c2": "#f2efe8", "c3": "#ffd23a"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}}, "yanis": {"peau": "foncee", "cheveux": "noir", "coiffure": "rase", "haut": {"type": "pull", "c1": "#c8702a"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "barbe": [30, 24, 20]}}, "plans": [{"a": 0, "b": 3.0, "decor": "studio", "d": {"ecran": "1 000 000 €"}, "el": [{"k": "por", "p": "cand", "x": 540, "y": 1150, "s": 1.4, "expr": "sourire"}], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 9.04, "decor": "studio", "d": {"ecran": "1 000 000 €"}, "el": [{"k": "por", "p": "cand", "x": 540, "y": 1150, "s": 1.4, "expr": "sourire"}], "fx": []}, {"a": 9.04, "b": 11.84, "decor": "studio", "d": {"ecran": "QUESTION 3"}, "el": [{"k": "por", "p": "pres", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire", "parle": true}], "fx": []}, {"a": 11.84, "b": 16.8, "decor": "studio", "d": {"ecran": "03/08/2009"}, "el": [{"k": "por", "p": "pres", "x": 540, "y": 1150, "s": 1.45, "expr": "moque", "parle": true}], "fx": []}, {"a": 16.8, "b": 20.68, "decor": "studio", "d": {"ecran": "10"}, "el": [{"k": "por", "p": "cand", "x": 540, "y": 1150, "s": 1.5, "expr": "peur"}], "fx": []}, {"a": 20.68, "b": 27.08, "decor": "studio", "d": {"ecran": "…"}, "el": [{"k": "por", "p": "cand", "x": 540, "y": 1150, "s": 1.5, "expr": "pleure", "parle": true}], "fx": ["sombre"]}, {"a": 27.08, "b": 29.58, "decor": "studio", "d": {}, "el": [], "fx": ["sombre"], "cam": [1, 1.2, 540, 1600]}, {"a": 29.58, "b": 33.46, "decor": "studio", "d": {}, "el": [{"k": "pied", "p": "yanis", "x": 540, "y": 1300, "s": 0.7, "expr": "neutre", "ap": [0, 0.5]}], "fx": ["flash"]}, {"a": 33.46, "b": 39.5, "decor": "studio", "d": {}, "el": [{"k": "por", "p": "yanis", "x": 540, "y": 1150, "s": 1.45, "expr": "triste", "parle": true}], "fx": []}, {"a": 39.5, "b": 42.3, "decor": "studio", "d": {"ecran": "0 €"}, "el": [], "fx": []}, {"a": 42.3, "b": 47.26, "decor": "rueNuit", "d": {}, "el": [{"k": "pied", "p": "cand", "x": 400, "y": 1700, "s": 0.8, "expr": "sourire", "marche": 1}, {"k": "pied", "p": "yanis", "x": 680, "y": 1700, "s": 0.8, "expr": "rire", "marche": 1}], "fx": ["chaud"]}, {"a": 47.26, "b": 50.26, "decor": "rueNuit", "d": {}, "el": [{"k": "pied", "p": "cand", "x": 400, "y": 1700, "s": 0.8, "expr": "sourire", "marche": 1}, {"k": "pied", "p": "yanis", "x": 680, "y": 1700, "s": 0.8, "expr": "rire", "marche": 1}], "fx": ["chaud", "fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

@@ -1,0 +1,168 @@
+{
+"id": "50",
+"titre": "Le dernier jour de l'école",
+"genre": "emotion",
+"duree": 56.24,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"tic",
+11.53
+],
+[
+"applaudir",
+19.65
+],
+[
+"cloche",
+43.01
+],
+[
+"lumiere",
+46.53
+],
+[
+"fin",
+53.54
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "ecole",
+"fx": [],
+"d": {
+"tableau": [
+"Dernier jour"
+]
+}
+},
+{
+"a": 3.0,
+"b": 8.68,
+"decor": "ecole",
+"fx": [],
+"d": {
+"tableau": [
+"Dernier jour"
+]
+}
+},
+{
+"a": 8.68,
+"b": 11.48,
+"decor": "ecole",
+"fx": [],
+"d": {
+"tableau": [
+"Dernier jour"
+]
+}
+},
+{
+"a": 11.48,
+"b": 15.0,
+"decor": "ecole",
+"fx": [],
+"d": {
+"tableau": [
+"Dernier jour"
+]
+}
+},
+{
+"a": 15.0,
+"b": 19.6,
+"decor": "ecole",
+"fx": [],
+"d": {
+"tableau": [
+"Dernier jour"
+]
+}
+},
+{
+"a": 19.6,
+"b": 24.92,
+"decor": "ecole",
+"fx": [],
+"d": {
+"cour": 1
+}
+},
+{
+"a": 24.92,
+"b": 32.04,
+"decor": "ecole",
+"fx": [],
+"d": {
+"cour": 1
+}
+},
+{
+"a": 32.04,
+"b": 36.64,
+"decor": "ecole",
+"fx": [],
+"d": {
+"cour": 1
+}
+},
+{
+"a": 36.64,
+"b": 40.16,
+"decor": "ecole",
+"fx": [
+"chaud"
+],
+"d": {
+"cour": 1
+}
+},
+{
+"a": 40.16,
+"b": 42.96,
+"decor": "ecole",
+"fx": [],
+"d": {
+"cour": 1
+}
+},
+{
+"a": 42.96,
+"b": 46.48,
+"decor": "ecole",
+"fx": [],
+"d": {
+"cour": 1
+}
+},
+{
+"a": 46.48,
+"b": 53.24,
+"decor": "ecole",
+"fx": [
+"chaud"
+],
+"d": {
+"cour": 1
+}
+},
+{
+"a": 53.24,
+"b": 56.24,
+"decor": "ecole",
+"fx": [
+"chaud",
+"fondFin"
+],
+"d": {
+"cour": 1
+}
+}
+]
+}

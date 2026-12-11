@@ -1,0 +1,256 @@
+{
+"id": "01",
+"titre": "Le dernier passager",
+"genre": "horreur",
+"duree": 53.56,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"souffle",
+3.05
+],
+[
+"grince",
+10.45
+],
+[
+"grince",
+12.6
+],
+[
+"bip",
+15.05
+],
+[
+"bip",
+15.8
+],
+[
+"bip",
+16.6
+],
+[
+"souffle",
+18.21
+],
+[
+"coeur",
+18.21
+],
+[
+"chuchote",
+22.09
+],
+[
+"whoosh",
+25.61
+],
+[
+"frappe",
+28.77
+],
+[
+"chuchote",
+33.37
+],
+[
+"montee",
+36.89
+],
+[
+"chuchote",
+40.05
+],
+[
+"montee",
+44.29
+],
+[
+"frappe",
+45.84
+],
+[
+"glitch",
+47.45
+],
+[
+"frappe",
+48.0
+],
+[
+"fin",
+50.86
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "bus",
+"fx": [],
+"d": {
+"nuit": 1,
+"compteur": "1 / 40"
+}
+},
+{
+"a": 3.0,
+"b": 6.52,
+"decor": "bus",
+"fx": [],
+"d": {
+"nuit": 1,
+"compteur": "1 / 40"
+}
+},
+{
+"a": 6.52,
+"b": 10.4,
+"decor": "bus",
+"fx": [],
+"d": {
+"nuit": 1,
+"compteur": "1 / 40"
+}
+},
+{
+"a": 10.4,
+"b": 15.0,
+"decor": "bus",
+"fx": [],
+"d": {
+"nuit": 1,
+"compteur": "3 / 40",
+"vacille": 1
+}
+},
+{
+"a": 15.0,
+"b": 18.16,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#05060a"
+}
+},
+{
+"a": 18.16,
+"b": 22.04,
+"decor": "bus",
+"fx": [
+"sombre"
+],
+"d": {
+"nuit": 1,
+"compteur": "27 / 40",
+"vacille": 1
+}
+},
+{
+"a": 22.04,
+"b": 25.56,
+"decor": "bus",
+"fx": [
+"froid"
+],
+"d": {
+"nuit": 1,
+"compteur": "33 / 40"
+}
+},
+{
+"a": 25.56,
+"b": 28.72,
+"decor": "bus",
+"fx": [],
+"d": {
+"nuit": 1,
+"compteur": "38 / 40"
+}
+},
+{
+"a": 28.72,
+"b": 33.32,
+"decor": "bus",
+"fx": [
+"sombre"
+],
+"d": {
+"nuit": 1,
+"vacille": 1
+}
+},
+{
+"a": 33.32,
+"b": 36.84,
+"decor": "bus",
+"fx": [
+"rouge"
+],
+"d": {
+"nuit": 1,
+"vacille": 1
+}
+},
+{
+"a": 36.84,
+"b": 40.0,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#0a0204"
+}
+},
+{
+"a": 40.0,
+"b": 44.24,
+"decor": "bus",
+"fx": [
+"froid",
+"sombre"
+],
+"d": {
+"nuit": 1,
+"vacille": 1
+}
+},
+{
+"a": 44.24,
+"b": 47.4,
+"decor": "bus",
+"fx": [
+"pluie",
+"froid"
+],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 47.4,
+"b": 50.56,
+"decor": "fond",
+"fx": [
+"glitch"
+],
+"d": {
+"couleur": "#0a0204"
+}
+},
+{
+"a": 50.56,
+"b": 53.56,
+"decor": "fond",
+"fx": [
+"glitch",
+"fondFin"
+],
+"d": {
+"couleur": "#0a0204"
+}
+}
+]
+}

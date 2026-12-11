@@ -1,0 +1,138 @@
+{
+"id": "37",
+"titre": "Le clone du lundi",
+"genre": "sf",
+"duree": 50.7,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"glitch",
+3.05
+],
+[
+"ding",
+3.05
+],
+[
+"fanfare",
+11.17
+],
+[
+"pas",
+20.42,
+5
+],
+[
+"boing",
+29.21
+],
+[
+"trombone",
+40.27
+],
+[
+"fin",
+48.0
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "vaisseau",
+"fx": [
+"flash"
+],
+"d": {}
+},
+{
+"a": 3.0,
+"b": 6.88,
+"decor": "vaisseau",
+"fx": [
+"flash"
+],
+"d": {}
+},
+{
+"a": 6.88,
+"b": 11.12,
+"decor": "chambreG",
+"fx": [
+"zzz"
+],
+"d": {}
+},
+{
+"a": 11.12,
+"b": 13.92,
+"decor": "bureau",
+"fx": [
+"confettis"
+],
+"d": {
+"machine": 1
+}
+},
+{
+"a": 13.92,
+"b": 20.32,
+"decor": "bureau",
+"fx": [
+"coeurs"
+],
+"d": {}
+},
+{
+"a": 20.32,
+"b": 23.12,
+"decor": "bureau",
+"fx": [],
+"d": {}
+},
+{
+"a": 23.12,
+"b": 29.16,
+"decor": "bureau",
+"fx": [],
+"d": {}
+},
+{
+"a": 29.16,
+"b": 37.72,
+"decor": "bureau",
+"fx": [],
+"d": {}
+},
+{
+"a": 37.72,
+"b": 40.22,
+"decor": "rueJour",
+"fx": [],
+"d": {}
+},
+{
+"a": 40.22,
+"b": 47.7,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 47.7,
+"b": 50.7,
+"decor": "salonG",
+"fx": [
+"fondFin"
+],
+"d": {
+"lampe": 1
+}
+}
+]
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>Le mariage et le pigeon</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#ffd23a;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #ffd23a}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#ffd23a;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="44.52">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 44.52;
+window.EP_S = [[3.15, 8.22, "Le jour de son mariage, au moment de dire « oui »…"], [8.47, 11.02, "…un pigeon lui <b>vole l'alliance</b>."], [11.27, 14.9, "Toute la noce se lance à sa poursuite."], [15.15, 19.5, "Le maire, les témoins… et la grand-mère en fauteuil électrique."], [19.75, 23.74, "Le pigeon se pose sur la statue du parc."], [23.99, 28.34, "La mariée enlève ses talons. Et grimpe sur la statue."], [28.59, 31.86, "Elle récupère la bague. Les passants <b>applaudissent</b>."], [32.11, 35.74, "Le maire, essoufflé, improvise la cérémonie sur place."], [35.99, 41.42, "Le pigeon se pose sur son épaule. Il est sur <b>toutes les photos</b>."]];
+window.EP_T = [["Le mariage et le pigeon", 0.35, 2.9, "titreH"], ["COMÉDIE", 0.25, 2.9, "genreH"], ["FIN", 41.82, 44.47, "finH"]];
+window.HIST = {"cast": {"thomas": {"peau": "claire", "cheveux": "brun", "coiffure": "court", "haut": {"type": "costume", "c1": "#1a1a22", "c2": "#f2efe8", "c3": "#1a1a1a"}, "pied": {"haut": "#1a1a22", "bas": "#1a1a22", "chaussures": "#e8e2d8"}}, "mariee": {"peau": "mate", "cheveux": "noir", "coiffure": "chignon", "haut": {"type": "robe", "c1": "#f6f4f0", "c2": "#f6f4f0", "collier": 1}, "pied": {"haut": "#f6f4f0", "bas": "#f6f4f0", "chaussures": "#e8e2d8", "robe": 1}, "levres": true}, "maire": {"peau": "rosee", "cheveux": "gris", "coiffure": "chauve", "haut": {"type": "costume", "c1": "#2a2a3a", "c2": "#f2efe8"}, "pied": {"haut": "#2a2a3a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "age": 1, "lunettes": true}}, "plans": [{"a": 0, "b": 3.0, "decor": "mairie", "d": {}, "el": [{"k": "pied", "p": "thomas", "x": 380, "y": 1720, "s": 0.78, "expr": "sourire"}, {"k": "pied", "p": "mariee", "x": 700, "y": 1720, "s": 0.78, "expr": "sourire"}], "cam": [1.12, 1.02, 540, 960], "fx": ["coeurs"]}, {"a": 3.0, "b": 8.32, "decor": "mairie", "d": {}, "el": [{"k": "pied", "p": "thomas", "x": 380, "y": 1720, "s": 0.78, "expr": "sourire"}, {"k": "pied", "p": "mariee", "x": 700, "y": 1720, "s": 0.78, "expr": "sourire"}], "fx": ["coeurs"]}, {"a": 8.32, "b": 11.12, "decor": "mairie", "d": {}, "el": [{"k": "oiseau", "x": 540, "y": 900, "s": 0.9, "type": "pigeon", "vol": 1, "dx": 500, "dy": -500}, {"k": "obj", "n": "bague", "x": 560, "y": 870, "s": 0.3, "dx": 500, "dy": -500}], "fx": []}, {"a": 11.12, "b": 15.0, "decor": "rueJour", "d": {}, "el": [{"k": "pied", "p": "thomas", "x": 330, "y": 1700, "s": 0.7, "expr": "colere", "marche": 1.5, "bras": "haut"}, {"k": "pied", "p": "mariee", "x": 560, "y": 1700, "s": 0.7, "expr": "colere", "marche": 1.5}, {"k": "pied", "p": "maire", "x": 800, "y": 1700, "s": 0.7, "expr": "peur", "marche": 1.5}], "fx": []}, {"a": 15.0, "b": 19.6, "decor": "rueJour", "d": {}, "el": [{"k": "pied", "p": "maire", "x": 540, "y": 1700, "s": 0.8, "expr": "terreur", "marche": 2, "bras": "haut", "dx": -400}], "fx": []}, {"a": 19.6, "b": 23.84, "decor": "parc", "d": {"statue": 1}, "el": [{"k": "oiseau", "x": 590, "y": 790, "s": 0.35, "type": "pigeon"}], "fx": [], "cam": [1, 1.4, 560, 850]}, {"a": 23.84, "b": 28.44, "decor": "parc", "d": {"statue": 1}, "el": [{"k": "pied", "p": "mariee", "x": 540, "y": 1500, "s": 0.6, "expr": "colere", "bras": "haut", "dy": -400}], "fx": []}, {"a": 28.44, "b": 31.96, "decor": "parc", "d": {"statue": 1}, "el": [{"k": "por", "p": "mariee", "x": 540, "y": 1150, "s": 1.45, "expr": "rire"}, {"k": "obj", "n": "bague", "x": 800, "y": 1300, "s": 0.4}], "fx": []}, {"a": 31.96, "b": 35.84, "decor": "parc", "d": {"statue": 1}, "el": [{"k": "por", "p": "maire", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire", "parle": true}], "fx": []}, {"a": 35.84, "b": 41.52, "decor": "parc", "d": {"statue": 1}, "el": [{"k": "pied", "p": "thomas", "x": 330, "y": 1720, "s": 0.78, "expr": "rire"}, {"k": "pied", "p": "mariee", "x": 620, "y": 1720, "s": 0.78, "expr": "rire"}, {"k": "oiseau", "x": 860, "y": 1600, "s": 0.35, "type": "pigeon"}], "fx": ["confettis", "flash"]}, {"a": 41.52, "b": 44.52, "decor": "parc", "d": {"statue": 1}, "el": [{"k": "pied", "p": "thomas", "x": 330, "y": 1720, "s": 0.78, "expr": "rire"}, {"k": "pied", "p": "mariee", "x": 620, "y": 1720, "s": 0.78, "expr": "rire"}, {"k": "oiseau", "x": 860, "y": 1600, "s": 0.35, "type": "pigeon"}], "fx": ["confettis", "flash", "fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

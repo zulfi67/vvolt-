@@ -1,0 +1,151 @@
+{
+"id": "19",
+"titre": "Le chat qui a fait l'école de commerce",
+"genre": "drole",
+"duree": 46.08,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"miaou",
+3.05
+],
+[
+"pop",
+6.57
+],
+[
+"boing",
+12.97
+],
+[
+"sifflet",
+15.47
+],
+[
+"whoosh",
+23.65
+],
+[
+"pop",
+24.6
+],
+[
+"fanfare",
+29.33
+],
+[
+"pop",
+32.85
+],
+[
+"trombone",
+36.73
+],
+[
+"fin",
+43.38
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "cuisineG",
+"fx": [],
+"d": {}
+},
+{
+"a": 3.0,
+"b": 6.52,
+"decor": "cuisineG",
+"fx": [],
+"d": {}
+},
+{
+"a": 6.52,
+"b": 12.92,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#1a2a1a"
+}
+},
+{
+"a": 12.92,
+"b": 15.42,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 15.42,
+"b": 21.1,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 21.1,
+"b": 23.6,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 23.6,
+"b": 29.28,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 29.28,
+"b": 32.8,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 32.8,
+"b": 36.68,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#1a2a1a"
+}
+},
+{
+"a": 36.68,
+"b": 43.08,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 43.08,
+"b": 46.08,
+"decor": "salonG",
+"fx": [
+"fondFin"
+],
+"d": {
+"lampe": 1
+}
+}
+]
+}

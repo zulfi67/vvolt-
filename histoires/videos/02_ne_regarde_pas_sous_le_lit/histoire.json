@@ -1,0 +1,212 @@
+{
+"id": "02",
+"titre": "Ne regarde pas sous le lit",
+"genre": "horreur",
+"duree": 55.08,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"craquement",
+6.93
+],
+[
+"craquement",
+8.28
+],
+[
+"souffle",
+10.09
+],
+[
+"chuchote",
+13.97
+],
+[
+"chuchote",
+22.09
+],
+[
+"coeur",
+26.69
+],
+[
+"chuchote",
+31.65
+],
+[
+"grince",
+40.85
+],
+[
+"montee",
+41.8
+],
+[
+"coeur",
+44.37
+],
+[
+"frappe",
+47.89
+],
+[
+"fin",
+52.38
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 3.0,
+"b": 6.88,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 6.88,
+"b": 10.04,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 10.04,
+"b": 13.92,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 13.92,
+"b": 18.88,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 1,
+"mainSousLit": 0
+}
+},
+{
+"a": 18.88,
+"b": 22.04,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 22.04,
+"b": 26.64,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 1,
+"mainSousLit": 0.6
+}
+},
+{
+"a": 26.64,
+"b": 31.6,
+"decor": "chambreEnfant",
+"fx": [
+"froid"
+],
+"d": {
+"nuit": 1,
+"mainSousLit": 1.3
+}
+},
+{
+"a": 31.6,
+"b": 36.2,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 1,
+"placard": 0.05
+}
+},
+{
+"a": 36.2,
+"b": 40.8,
+"decor": "chambreEnfant",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 40.8,
+"b": 44.32,
+"decor": "chambreEnfant",
+"fx": [
+"sombre"
+],
+"d": {
+"nuit": 1,
+"placard": 0.75,
+"yeuxPlacard": 1
+}
+},
+{
+"a": 44.32,
+"b": 47.84,
+"decor": "chambreEnfant",
+"fx": [
+"sombre"
+],
+"d": {
+"nuit": 1,
+"mainSousLit": 1.3,
+"placard": 1,
+"yeuxPlacard": 1
+}
+},
+{
+"a": 47.84,
+"b": 52.08,
+"decor": "chambreEnfant",
+"fx": [
+"rouge"
+],
+"d": {
+"nuit": 1,
+"placard": 1,
+"yeuxPlacard": 1
+}
+},
+{
+"a": 52.08,
+"b": 55.08,
+"decor": "chambreEnfant",
+"fx": [
+"rouge",
+"fondFin"
+],
+"d": {
+"nuit": 1,
+"placard": 1,
+"yeuxPlacard": 1
+}
+}
+]
+}

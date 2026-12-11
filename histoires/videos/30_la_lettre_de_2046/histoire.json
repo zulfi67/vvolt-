@@ -1,0 +1,169 @@
+{
+"id": "30",
+"titre": "La lettre de 2046",
+"genre": "mystere",
+"duree": 55.46,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"whoosh",
+3.05
+],
+[
+"plume",
+8.73
+],
+[
+"sifflet",
+15.85
+],
+[
+"rire",
+24.39
+],
+[
+"gong",
+28.27
+],
+[
+"whoosh",
+33.95
+],
+[
+"plume",
+36.55
+],
+[
+"lumiere",
+47.55
+],
+[
+"fin",
+52.76
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#14101a"
+}
+},
+{
+"a": 3.0,
+"b": 8.68,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#14101a"
+}
+},
+{
+"a": 8.68,
+"b": 15.8,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#14101a"
+}
+},
+{
+"a": 15.8,
+"b": 18.3,
+"decor": "gare",
+"fx": [],
+"d": {
+"heure": [
+8,
+14
+],
+"train": 1
+}
+},
+{
+"a": 18.3,
+"b": 24.34,
+"decor": "bus",
+"fx": [],
+"d": {
+"nuit": 0,
+"siege": "#5a3a2a"
+}
+},
+{
+"a": 24.34,
+"b": 28.22,
+"decor": "bus",
+"fx": [],
+"d": {
+"nuit": 0,
+"siege": "#5a3a2a"
+}
+},
+{
+"a": 28.22,
+"b": 33.9,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 0.5
+}
+},
+{
+"a": 33.9,
+"b": 36.5,
+"decor": "noir",
+"fx": [],
+"d": {}
+},
+{
+"a": 36.5,
+"b": 40.74,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 40.74,
+"b": 47.5,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 47.5,
+"b": 52.46,
+"decor": "salonG",
+"fx": [
+"chaud",
+"coeurs"
+],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 52.46,
+"b": 55.46,
+"decor": "salonG",
+"fx": [
+"chaud",
+"coeurs",
+"fondFin"
+],
+"d": {
+"lampe": 1
+}
+}
+]
+}

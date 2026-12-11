@@ -1,0 +1,151 @@
+{
+"id": "39",
+"titre": "Les souvenirs en vente",
+"genre": "sf",
+"duree": 56.74,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"lumiere",
+3.05
+],
+[
+"whoosh",
+13.33
+],
+[
+"gong",
+17.57
+],
+[
+"ding",
+22.17
+],
+[
+"lumiere",
+43.87
+],
+[
+"fin",
+54.04
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "vaisseau",
+"fx": [],
+"d": {}
+},
+{
+"a": 3.0,
+"b": 6.88,
+"decor": "vaisseau",
+"fx": [],
+"d": {}
+},
+{
+"a": 6.88,
+"b": 13.28,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 0.5
+}
+},
+{
+"a": 13.28,
+"b": 17.52,
+"decor": "fond",
+"fx": [
+"sepia"
+],
+"d": {
+"couleur": "#14101a"
+}
+},
+{
+"a": 17.52,
+"b": 22.12,
+"decor": "studio",
+"fx": [],
+"d": {
+"ecran": "VENDU"
+}
+},
+{
+"a": 22.12,
+"b": 27.44,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 27.44,
+"b": 32.76,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 32.76,
+"b": 35.26,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 35.26,
+"b": 43.82,
+"decor": "rueJour",
+"fx": [
+"sepia"
+],
+"d": {}
+},
+{
+"a": 43.82,
+"b": 47.34,
+"decor": "salonG",
+"fx": [
+"poussiere"
+],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 47.34,
+"b": 53.74,
+"decor": "salonG",
+"fx": [
+"chaud"
+],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 53.74,
+"b": 56.74,
+"decor": "salonG",
+"fx": [
+"chaud",
+"fondFin"
+],
+"d": {
+"lampe": 1
+}
+}
+]
+}

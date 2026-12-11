@@ -1,0 +1,171 @@
+{
+"id": "14",
+"titre": "Le dernier humain du centre commercial",
+"genre": "survie",
+"duree": 51.34,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"bourdon",
+3.05
+],
+[
+"montee",
+10.81
+],
+[
+"pas",
+14.74,
+6
+],
+[
+"radio",
+20.01
+],
+[
+"coeur",
+35.97
+],
+[
+"pas",
+41.7,
+6
+],
+[
+"lumiere",
+45.89
+],
+[
+"fin",
+48.64
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "centreCommercial",
+"fx": [],
+"d": {
+"vide": 1
+}
+},
+{
+"a": 3.0,
+"b": 6.88,
+"decor": "centreCommercial",
+"fx": [],
+"d": {
+"vide": 1
+}
+},
+{
+"a": 6.88,
+"b": 10.76,
+"decor": "centreCommercial",
+"fx": [],
+"d": {
+"vide": 1
+}
+},
+{
+"a": 10.76,
+"b": 14.64,
+"decor": "centreCommercial",
+"fx": [],
+"d": {
+"vide": 1,
+"brouillard": 1
+}
+},
+{
+"a": 14.64,
+"b": 19.96,
+"decor": "centreCommercial",
+"fx": [],
+"d": {
+"vide": 1
+}
+},
+{
+"a": 19.96,
+"b": 25.64,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#0e1018"
+}
+},
+{
+"a": 25.64,
+"b": 32.04,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#14161e"
+}
+},
+{
+"a": 32.04,
+"b": 35.92,
+"decor": "centreCommercial",
+"fx": [
+"chaud"
+],
+"d": {
+"vide": 1
+}
+},
+{
+"a": 35.92,
+"b": 41.6,
+"decor": "ville",
+"fx": [
+"brume",
+"brume"
+],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 41.6,
+"b": 45.84,
+"decor": "ville",
+"fx": [
+"brume"
+],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 45.84,
+"b": 48.34,
+"decor": "ville",
+"fx": [
+"brume",
+"chaud"
+],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 48.34,
+"b": 51.34,
+"decor": "ville",
+"fx": [
+"brume",
+"chaud",
+"fondFin"
+],
+"d": {
+"nuit": 1
+}
+}
+]
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>La photo de classe</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#ff3b2f;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #ff3b2f}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#ff3b2f;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="47.46">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 47.46;
+window.EP_S = [[3.15, 8.58, "Pour les 20 ans de sa promo, Hugo ressort la photo de classe."], [8.83, 11.74, "25 élèves. Il en compte <b>26</b>."], [11.99, 15.62, "Au dernier rang, une fille au visage <b>flou</b>."], [15.87, 21.66, "Il poste la photo sur le groupe de la classe. Personne ne la connaît."], [21.91, 29.14, "Puis tout le monde répond : <i>« Elle est sur ma photo aussi. Mais elle a bougé. »</i>"], [29.39, 33.38, "Sur chaque version, elle est un peu plus <b>devant</b>."], [33.63, 37.98, "Hugo regarde sa photo. Elle est au premier rang. Nette."], [38.23, 40.48, "Et elle fixe l'objectif."], [40.73, 44.36, "Son téléphone vibre. <b>Nouveau membre</b> dans le groupe."]];
+window.EP_T = [["La photo de classe", 0.35, 2.9, "titreH"], ["HORREUR", 0.25, 2.9, "genreH"], ["FIN", 44.76, 47.41, "finH"]];
+window.HIST = {"cast": {"hugo": {"peau": "claire", "cheveux": "chatain", "coiffure": "meche", "haut": {"type": "pull", "c1": "#5a6a8a"}, "pied": {"haut": "#5a6a8a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "barbe": [90, 60, 40]}}, "plans": [{"a": 0, "b": 3.0, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "por", "p": "hugo", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire", "regard": [0, 0.8]}], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 8.68, "decor": "salonG", "d": {"lampe": 1}, "el": [{"k": "por", "p": "hugo", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire", "regard": [0, 0.8]}], "fx": []}, {"a": 8.68, "b": 11.84, "decor": "fond", "d": {"couleur": "#1a1410"}, "el": [{"k": "obj", "n": "photo", "x": 540, "y": 900, "s": 1.35, "classe": 25, "intrus": [200, -150, 0], "legende": "Promo 2006"}], "fx": [], "cam": [1, 1.2, 540, 900]}, {"a": 11.84, "b": 15.72, "decor": "fond", "d": {"couleur": "#1a1410"}, "el": [{"k": "obj", "n": "photo", "x": 540, "y": 900, "s": 1.35, "classe": 25, "intrus": [200, -150, 0], "legende": "Promo 2006"}], "fx": [], "cam": [1.6, 2.2, 810, 700]}, {"a": 15.72, "b": 21.76, "decor": "fond", "d": {"couleur": "#0e0e14"}, "el": [{"k": "obj", "n": "telephone", "x": 540, "y": 900, "s": 1.5, "groupe": "Promo 2006", "msgs": ["C'est qui ?", "Aucune idée", "Bizarre…"]}], "fx": []}, {"a": 21.76, "b": 29.24, "decor": "fond", "d": {"couleur": "#0e0e14"}, "el": [{"k": "obj", "n": "telephone", "x": 540, "y": 900, "s": 1.5, "groupe": "Promo 2006", "msgs": ["Elle est sur", "ma photo aussi", "Elle a BOUGÉ"]}], "fx": ["sombre"]}, {"a": 29.24, "b": 33.48, "decor": "fond", "d": {"couleur": "#1a1410"}, "el": [{"k": "obj", "n": "photo", "x": 540, "y": 900, "s": 1.35, "classe": 25, "intrus": [0, -60, 0], "legende": "Promo 2006"}], "fx": ["sepia"], "cam": [1, 1.3, 540, 860]}, {"a": 33.48, "b": 38.08, "decor": "fond", "d": {"couleur": "#1a1410"}, "el": [{"k": "obj", "n": "photo", "x": 540, "y": 900, "s": 1.35, "classe": 25, "intrus": [0, 30, 1], "legende": "Promo 2006"}], "fx": [], "cam": [1.5, 2.1, 540, 940]}, {"a": 38.08, "b": 40.58, "decor": "salonG", "d": {"lampe": 0.6}, "el": [{"k": "por", "p": "hugo", "x": 540, "y": 1150, "s": 1.5, "expr": "terreur", "regard": [0, 0.8]}], "fx": ["froid"]}, {"a": 40.58, "b": 44.46, "decor": "fond", "d": {"couleur": "#0a0606"}, "el": [{"k": "obj", "n": "telephone", "x": 540, "y": 900, "s": 1.5, "groupe": "Promo 2006", "msgs": ["« Je suis là,", "moi aussi.", "On se voit ce soir ? »"]}], "fx": ["rouge"], "cam": [1, 1.2, 540, 900]}, {"a": 44.46, "b": 47.46, "decor": "fond", "d": {"couleur": "#0a0606"}, "el": [{"k": "obj", "n": "telephone", "x": 540, "y": 900, "s": 1.5, "groupe": "Promo 2006", "msgs": ["« Je suis là,", "moi aussi.", "On se voit ce soir ? »"]}], "fx": ["rouge", "fondFin"], "cam": [1.2, 1.24, 540, 900]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

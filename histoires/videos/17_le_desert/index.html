@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>Le désert</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#ffb020;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #ffb020}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#ffb020;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="50.56">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 50.56;
+window.EP_S = [[3.15, 6.78, "Un 4x4 tombe en panne en plein désert."], [7.03, 12.46, "À bord : deux frères qui ne se parlent plus depuis <b>cinq ans</b>."], [12.71, 17.42, "Ils doivent marcher 60 km, de nuit. Ils n'ont qu'une gourde."], [17.67, 22.74, "Ils se disputent. Sur la route, sur leur père, sur le passé."], [22.99, 26.26, "La deuxième nuit, le plus jeune <b>s'effondre</b>."], [26.51, 30.5, "L'aîné le porte sur son dos. Pendant des kilomètres."], [30.75, 35.1, "Il lui raconte leurs souvenirs d'enfance, pour le garder éveillé."], [35.35, 38.62, "À l'aube, une route. Un camion s'arrête."], [38.87, 43.22, "Dans la cabine, l'aîné tend la gourde à son frère."], [43.47, 47.46, "Il reste une gorgée. Il n'y avait <b>jamais touché</b>."]];
+window.EP_T = [["Le désert", 0.35, 2.9, "titreH"], ["SURVIE", 0.25, 2.9, "genreH"], ["FIN", 47.86, 50.51, "finH"]];
+window.HIST = {"cast": {"aine": {"peau": "mate", "cheveux": "noir", "coiffure": "court", "haut": {"type": "tshirt", "c1": "#c8b080"}, "pied": {"haut": "#c8b080", "bas": "#5a4a3a", "chaussures": "#e8e2d8"}, "barbe": [30, 24, 20]}, "cadet": {"peau": "mate", "cheveux": "noir", "coiffure": "boucles", "haut": {"type": "tshirt", "c1": "#6a8aa0"}, "pied": {"haut": "#6a8aa0", "bas": "#4a3a2a", "chaussures": "#e8e2d8"}}}, "plans": [{"a": 0, "b": 3.0, "decor": "desert", "d": {"voiture": 1}, "el": [], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 6.88, "decor": "desert", "d": {"voiture": 1}, "el": [], "fx": []}, {"a": 6.88, "b": 12.56, "decor": "desert", "d": {"voiture": 1}, "el": [{"k": "por", "p": "aine", "x": 300, "y": 1250, "s": 1.0, "expr": "severe"}, {"k": "por", "p": "cadet", "x": 780, "y": 1250, "s": 1.0, "expr": "colere"}], "fx": []}, {"a": 12.56, "b": 17.52, "decor": "desert", "d": {"nuit": 1}, "el": [{"k": "obj", "n": "gourde", "x": 540, "y": 1000, "s": 1.5}], "fx": []}, {"a": 17.52, "b": 22.84, "decor": "desert", "d": {"nuit": 1}, "el": [{"k": "por", "p": "aine", "x": 300, "y": 1250, "s": 1.0, "expr": "colere", "parle": true}, {"k": "por", "p": "cadet", "x": 780, "y": 1250, "s": 1.0, "expr": "colere", "parle": true}], "fx": []}, {"a": 22.84, "b": 26.36, "decor": "desert", "d": {"nuit": 1}, "el": [{"k": "pied", "p": "aine", "x": 540, "y": 1700, "s": 0.8, "expr": "peur", "bras": "avant"}], "fx": []}, {"a": 26.36, "b": 30.6, "decor": "desert", "d": {"nuit": 1}, "el": [{"k": "pied", "p": "aine", "x": 540, "y": 1700, "s": 0.85, "expr": "severe", "marche": 0.6, "bras": "porte"}], "fx": []}, {"a": 30.6, "b": 35.2, "decor": "desert", "d": {"nuit": 1}, "el": [{"k": "por", "p": "aine", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire", "parle": true, "larmes": 1}], "fx": []}, {"a": 35.2, "b": 38.72, "decor": "desert", "d": {"route": 1}, "el": [], "fx": []}, {"a": 38.72, "b": 43.32, "decor": "desert", "d": {}, "el": [{"k": "por", "p": "cadet", "x": 540, "y": 1150, "s": 1.45, "expr": "surpris"}, {"k": "obj", "n": "gourde", "x": 760, "y": 1500, "s": 1}], "fx": []}, {"a": 43.32, "b": 47.56, "decor": "desert", "d": {"route": 1}, "el": [{"k": "por", "p": "cadet", "x": 540, "y": 1150, "s": 1.5, "expr": "pleure"}], "fx": ["chaud"]}, {"a": 47.56, "b": 50.56, "decor": "desert", "d": {"route": 1}, "el": [{"k": "por", "p": "cadet", "x": 540, "y": 1150, "s": 1.5, "expr": "pleure"}], "fx": ["chaud", "fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

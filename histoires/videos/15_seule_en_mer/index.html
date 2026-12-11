@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>Seule en mer</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#ffb020;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #ffb020}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#ffb020;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="53.04">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 53.04;
+window.EP_S = [[3.15, 7.14, "Une navigatrice fait le tour du monde en solitaire."], [7.39, 9.94, "Une baleine percute son bateau."], [10.19, 12.44, "La coque se <b>fend</b>."], [12.69, 17.04, "Elle colmate avec un sac-poubelle, du silicone… et ses chaussures."], [17.29, 19.84, "Elle écope pendant <b>18 heures</b>."], [20.09, 23.0, "Il lui reste 4 litres d'eau."], [23.25, 27.6, "Elle fabrique un dessalinisateur avec une bâche et une casserole."], [27.85, 33.28, "Jour 9 : un orage. Elle remplit tout en riant sous la pluie."], [33.53, 38.24, "Jour 14 : un cargo passe. Il ne la voit pas."], [38.49, 41.76, "Elle tire sa <b>dernière fusée</b> de détresse."], [42.01, 44.26, "Le cargo fait demi-tour."], [44.51, 49.94, "Une semaine plus tard, elle repart. Son tour du monde n'est pas fini."]];
+window.EP_T = [["Seule en mer", 0.35, 2.9, "titreH"], ["SURVIE", 0.25, 2.9, "genreH"], ["18 H", 17.34, 19.74, "date"], ["JOUR 9", 27.8, 30.0, "date"], ["JOUR 14", 33.48, 35.68, "date"], ["FIN", 50.34, 52.99, "finH"]];
+window.HIST = {"cast": {"nav": {"peau": "claire", "cheveux": "blond", "coiffure": "queue", "haut": {"type": "veste", "c1": "#e8d040", "c2": "#2a2a2a"}, "pied": {"haut": "#e8d040", "bas": "#2a3a5a", "chaussures": "#e8e2d8"}}}, "plans": [{"a": 0, "b": 3.0, "decor": "mer", "d": {"bateau": 1, "soleil": 1}, "el": [], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 7.24, "decor": "mer", "d": {"bateau": 1, "soleil": 1}, "el": [], "fx": []}, {"a": 7.24, "b": 10.04, "decor": "mer", "d": {"bateau": 1, "tempete": 0.3}, "el": [{"k": "baleine", "x": 540, "y": 1500, "s": 0.9}], "fx": [], "secoue": 10}, {"a": 10.04, "b": 12.54, "decor": "mer", "d": {"bateau": 1, "fissure": 1, "tempete": 0.4}, "el": [], "fx": [], "cam": [1.4, 1.8, 600, 1180]}, {"a": 12.54, "b": 17.14, "decor": "mer", "d": {"tempete": 0.4}, "el": [{"k": "por", "p": "nav", "x": 540, "y": 1150, "s": 1.45, "expr": "severe"}], "fx": []}, {"a": 17.14, "b": 19.94, "decor": "mer", "d": {"tempete": 0.6}, "el": [{"k": "por", "p": "nav", "x": 540, "y": 1150, "s": 1.45, "expr": "triste"}], "fx": ["pluie"]}, {"a": 19.94, "b": 23.1, "decor": "fond", "d": {"couleur": "#0a1a2a"}, "el": [{"k": "obj", "n": "gourde", "x": 540, "y": 950, "s": 1.8}], "fx": []}, {"a": 23.1, "b": 27.7, "decor": "mer", "d": {"soleil": 1}, "el": [{"k": "por", "p": "nav", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire"}], "fx": []}, {"a": 27.7, "b": 33.38, "decor": "mer", "d": {"tempete": 0.6}, "el": [{"k": "por", "p": "nav", "x": 540, "y": 1150, "s": 1.45, "expr": "rire"}], "fx": ["pluie"]}, {"a": 33.38, "b": 38.34, "decor": "mer", "d": {"bateau": 1, "cargo": 200}, "el": [], "fx": []}, {"a": 38.34, "b": 41.86, "decor": "mer", "d": {"bateau": 1, "nuit": 1}, "el": [{"k": "glow", "x": 540, "y": 400, "s": 1, "r": 200, "col": "rgba(255,60,40,.95)", "a": 1}], "fx": []}, {"a": 41.86, "b": 44.36, "decor": "mer", "d": {"bateau": 1, "cargo": 600, "soleil": 1}, "el": [], "fx": []}, {"a": 44.36, "b": 50.04, "decor": "mer", "d": {"soleil": 1}, "el": [{"k": "por", "p": "nav", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire"}], "fx": ["chaud"]}, {"a": 50.04, "b": 53.04, "decor": "mer", "d": {"soleil": 1}, "el": [{"k": "por", "p": "nav", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire"}], "fx": ["chaud", "fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

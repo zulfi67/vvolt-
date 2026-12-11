@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>La chambre 214</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#ff7a3a;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #ff7a3a}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#ff7a3a;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="53.86">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 53.86;
+window.EP_S = [[3.15, 9.66, "Dans un hôtel de luxe, la chambre <b>214</b> est réservée chaque nuit. Sous un faux nom."], [9.91, 14.62, "Personne n'y entre jamais. Pourtant, le lit est défait chaque matin."], [14.87, 18.5, "Une réceptionniste curieuse se cache dans le placard."], [18.75, 21.66, "À 2 h, la porte s'ouvre."], [21.91, 26.26, "C'est le <b>directeur</b> de l'hôtel. Épuisé. Il s'allonge tout habillé."], [26.51, 33.02, "Il appelle quelqu'un : <i>« Je n'y arrive plus. Je fais semblant depuis des années. »</i>", "dlg"], [33.27, 36.18, "Elle sort du placard. Il sursaute."], [36.43, 38.68, "Ils se regardent longtemps."], [38.93, 43.28, "Elle s'assoit à côté de lui. Et l'écoute jusqu'au matin."], [43.53, 50.76, "Le lendemain, une affiche dans le hall : <b>« Besoin de parler ? Bureau ouvert à tous. »</b>"]];
+window.EP_T = [["La chambre 214", 0.35, 2.9, "titreH"], ["THRILLER", 0.25, 2.9, "genreH"], ["02:00", 18.7, 21.1, "date"], ["FIN", 51.16, 53.81, "finH"]];
+window.HIST = {"cast": {"recep": {"peau": "mate", "cheveux": "noir", "coiffure": "chignon", "haut": {"type": "uniforme", "c1": "#5a1a2a", "c2": "#d8d2c4", "badge": "#e8c060"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}}, "dir": {"peau": "claire", "cheveux": "gris", "coiffure": "court", "haut": {"type": "costume", "c1": "#1a1a22", "c2": "#f2efe8"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "lunettes": true}}, "plans": [{"a": 0, "b": 3.0, "decor": "couloir", "d": {"style": "hotel", "numeros": ["210", "211", "212", "213", "214", "215", "216", "217", "218", "219"]}, "el": [], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 9.76, "decor": "couloir", "d": {"style": "hotel", "numeros": ["210", "211", "212", "213", "214", "215", "216", "217", "218", "219"]}, "el": [], "fx": [], "cam": [1, 1.2, 540, 880]}, {"a": 9.76, "b": 14.72, "decor": "chambreG", "d": {}, "el": [], "fx": ["froid"]}, {"a": 14.72, "b": 18.6, "decor": "chambreEnfant", "d": {"nuit": 1, "placard": 0.2}, "el": [{"k": "por", "p": "recep", "x": 540, "y": 1150, "s": 1.4, "expr": "peur"}], "fx": ["sombre"]}, {"a": 18.6, "b": 21.76, "decor": "couloir", "d": {"style": "hotel", "numeros": ["210", "211", "212", "213", "214", "215", "216", "217", "218", "219"]}, "el": [], "fx": ["sombre"]}, {"a": 21.76, "b": 26.36, "decor": "chambreG", "d": {}, "el": [{"k": "por", "p": "dir", "x": 540, "y": 1150, "s": 1.45, "expr": "triste"}], "fx": ["sombre"]}, {"a": 26.36, "b": 33.12, "decor": "chambreG", "d": {}, "el": [{"k": "por", "p": "dir", "x": 540, "y": 1150, "s": 1.45, "expr": "pleure", "parle": true, "mains": "tient"}], "fx": ["sombre"]}, {"a": 33.12, "b": 36.28, "decor": "chambreG", "d": {}, "el": [{"k": "por", "p": "dir", "x": 330, "y": 1250, "s": 1.0, "expr": "surpris"}, {"k": "por", "p": "recep", "x": 770, "y": 1250, "s": 1.0, "expr": "peur"}], "fx": []}, {"a": 36.28, "b": 38.78, "decor": "chambreG", "d": {}, "el": [{"k": "por", "p": "recep", "x": 540, "y": 1150, "s": 1.45, "expr": "triste"}], "fx": ["sombre"]}, {"a": 38.78, "b": 43.38, "decor": "chambreG", "d": {}, "el": [{"k": "por", "p": "dir", "x": 330, "y": 1250, "s": 1.0, "expr": "triste", "parle": true}, {"k": "por", "p": "recep", "x": 770, "y": 1250, "s": 1.0, "expr": "neutre"}], "fx": ["chaud"]}, {"a": 43.38, "b": 50.86, "decor": "salle", "d": {}, "el": [{"k": "panneau", "txt": "Besoin de parler ?", "x": 540, "y": 800, "s": 1, "w": 760, "h": 160, "fond": "#f2efe8", "col": "#5a1a2a", "taille": 64}], "fx": ["chaud"]}, {"a": 50.86, "b": 53.86, "decor": "salle", "d": {}, "el": [{"k": "panneau", "txt": "Besoin de parler ?", "x": 540, "y": 800, "s": 1, "w": 760, "h": 160, "fond": "#f2efe8", "col": "#5a1a2a", "taille": 64}], "fx": ["chaud", "fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

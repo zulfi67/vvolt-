@@ -1,0 +1,155 @@
+{
+"id": "29",
+"titre": "L'horloger",
+"genre": "mystere",
+"duree": 56.74,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"tic",
+3.05
+],
+[
+"tic",
+7.65
+],
+[
+"tic",
+16.49
+],
+[
+"gong",
+22.17
+],
+[
+"lumiere",
+27.49
+],
+[
+"lumiere",
+44.53
+],
+[
+"fin",
+54.04
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "boutique",
+"fx": [],
+"d": {
+"type": "horloger"
+}
+},
+{
+"a": 3.0,
+"b": 7.6,
+"decor": "boutique",
+"fx": [],
+"d": {
+"type": "horloger"
+}
+},
+{
+"a": 7.6,
+"b": 12.56,
+"decor": "boutique",
+"fx": [],
+"d": {
+"type": "horloger"
+}
+},
+{
+"a": 12.56,
+"b": 16.44,
+"decor": "rueJour",
+"fx": [],
+"d": {}
+},
+{
+"a": 16.44,
+"b": 22.12,
+"decor": "boutique",
+"fx": [],
+"d": {
+"type": "horloger"
+}
+},
+{
+"a": 22.12,
+"b": 27.44,
+"decor": "boutique",
+"fx": [],
+"d": {
+"type": "horloger"
+}
+},
+{
+"a": 27.44,
+"b": 33.12,
+"decor": "boutique",
+"fx": [],
+"d": {
+"type": "bocaux"
+}
+},
+{
+"a": 33.12,
+"b": 39.16,
+"decor": "boutique",
+"fx": [],
+"d": {
+"type": "bocaux"
+}
+},
+{
+"a": 39.16,
+"b": 44.48,
+"decor": "boutique",
+"fx": [],
+"d": {
+"type": "bocaux"
+}
+},
+{
+"a": 44.48,
+"b": 46.98,
+"decor": "boutique",
+"fx": [
+"chaud"
+],
+"d": {
+"type": "bocaux"
+}
+},
+{
+"a": 46.98,
+"b": 53.74,
+"decor": "boutique",
+"fx": [
+"chaud"
+],
+"d": {
+"type": "bocaux"
+}
+},
+{
+"a": 53.74,
+"b": 56.74,
+"decor": "boutique",
+"fx": [
+"chaud",
+"fondFin"
+],
+"d": {
+"type": "bocaux"
+}
+}
+]
+}

@@ -1,0 +1,160 @@
+{
+"id": "44",
+"titre": "Le jeu télévisé",
+"genre": "thriller",
+"duree": 50.26,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"fanfare",
+3.05
+],
+[
+"ding",
+9.09
+],
+[
+"gong",
+11.89
+],
+[
+"tic",
+16.9,
+6
+],
+[
+"souffle",
+27.13
+],
+[
+"whoosh",
+29.63
+],
+[
+"trombone",
+39.55
+],
+[
+"lumiere",
+42.35
+],
+[
+"fin",
+47.56
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "studio",
+"fx": [],
+"d": {
+"ecran": "1 000 000 €"
+}
+},
+{
+"a": 3.0,
+"b": 9.04,
+"decor": "studio",
+"fx": [],
+"d": {
+"ecran": "1 000 000 €"
+}
+},
+{
+"a": 9.04,
+"b": 11.84,
+"decor": "studio",
+"fx": [],
+"d": {
+"ecran": "QUESTION 3"
+}
+},
+{
+"a": 11.84,
+"b": 16.8,
+"decor": "studio",
+"fx": [],
+"d": {
+"ecran": "03/08/2009"
+}
+},
+{
+"a": 16.8,
+"b": 20.68,
+"decor": "studio",
+"fx": [],
+"d": {
+"ecran": "10"
+}
+},
+{
+"a": 20.68,
+"b": 27.08,
+"decor": "studio",
+"fx": [
+"sombre"
+],
+"d": {
+"ecran": "…"
+}
+},
+{
+"a": 27.08,
+"b": 29.58,
+"decor": "studio",
+"fx": [
+"sombre"
+],
+"d": {}
+},
+{
+"a": 29.58,
+"b": 33.46,
+"decor": "studio",
+"fx": [
+"flash"
+],
+"d": {}
+},
+{
+"a": 33.46,
+"b": 39.5,
+"decor": "studio",
+"fx": [],
+"d": {}
+},
+{
+"a": 39.5,
+"b": 42.3,
+"decor": "studio",
+"fx": [],
+"d": {
+"ecran": "0 €"
+}
+},
+{
+"a": 42.3,
+"b": 47.26,
+"decor": "rueNuit",
+"fx": [
+"chaud"
+],
+"d": {}
+},
+{
+"a": 47.26,
+"b": 50.26,
+"decor": "rueNuit",
+"fx": [
+"chaud",
+"fondFin"
+],
+"d": {}
+}
+]
+}

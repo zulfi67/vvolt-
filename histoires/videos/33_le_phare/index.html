@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<title>Le phare</title>
+<script src="gsap.min.js"></script>
+<style>html,body{margin:0;background:#000} #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000} #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .gt.titreH{top:560px;left:50px;right:50px;font-size:108px;line-height:1.08;font-weight:900;letter-spacing:2px;color:#fff6e8;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.95),0 0 90px rgba(0,0,0,.8)}
+  .gt.genreH{top:450px;font-size:42px;letter-spacing:14px;font-weight:900;color:#9ad0ff;text-shadow:0 0 20px rgba(0,0,0,.9)}
+  .gt.finH{top:760px;font-size:180px;letter-spacing:24px;font-weight:900;color:#fff;text-shadow:0 0 40px rgba(0,0,0,.9),0 0 90px #9ad0ff}
+  .gt.grand{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.9)}
+  .gt.grandRouge{top:300px;left:40px;right:40px;font-size:130px;font-weight:900;color:#ff3b2f;text-shadow:0 6px 0 #000,0 0 50px rgba(255,0,0,.6)}
+  .gt.moyen{top:320px;left:40px;right:40px;font-size:84px;font-weight:900;color:#fff;text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.9)}
+  .gt.date{top:330px;font-size:110px;font-family:'Courier New',monospace;font-weight:700;color:#9ad0ff;text-shadow:0 0 30px rgba(0,0,0,.9)}
+  .gt.haut{top:200px}
+  .st.dlg{color:#ffeec0} .st.dlg i{color:#ffe6a8}
+  .st.voix{color:#ffd0c8}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="52.28">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+</div>
+<script>
+window.EP_DUREE = 52.28;
+window.EP_S = [[3.15, 8.94, "Chaque nuit, un gardien de phare reçoit des signaux en <b>morse</b> depuis la mer."], [9.19, 11.74, "Il n'y a aucun bateau."], [11.99, 17.06, "Il note le message : <i>« Où est la lumière ? »</i>", "voix"], [17.31, 20.22, "Il répond : <i>« Ici. »</i>", "dlg"], [20.47, 23.02, "Chaque nuit, la lumière s'approche."], [23.27, 27.26, "Puis des dizaines de lueurs pâles sortent de l'eau."], [27.51, 31.5, "Des marins d'autrefois. Perdus en mer depuis des siècles."], [31.75, 35.38, "Grâce au phare, ils retrouvent enfin le chemin."], [35.63, 38.9, "Ils passent devant lui et le saluent."], [39.15, 44.58, "Le dernier est un vieil homme. Son <b>grand-père</b>, disparu en mer en 1952."], [44.83, 49.18, "Le gardien murmure : <i>« Merci de m'avoir attendu. »</i>", "dlg"]];
+window.EP_T = [["Le phare", 0.35, 2.9, "titreH"], ["FANTASTIQUE", 0.25, 2.9, "genreH"], ["FIN", 49.58, 52.23, "finH"]];
+window.HIST = {"cast": {"gard": {"peau": "rosee", "cheveux": "gris", "coiffure": "court", "haut": {"type": "pull", "c1": "#2a3a5a"}, "pied": {"haut": "#3a5a7a", "bas": "#2a2a3a", "chaussures": "#e8e2d8"}, "age": 1, "barbe": true}}, "plans": [{"a": 0, "b": 3.0, "decor": "phare", "d": {}, "el": [{"k": "glow", "x": 300, "y": 1300, "s": 1, "r": 60, "col": "rgba(170,230,255,.9)", "a": 0.9}], "cam": [1.12, 1.02, 540, 960], "fx": []}, {"a": 3.0, "b": 9.04, "decor": "phare", "d": {}, "el": [{"k": "glow", "x": 300, "y": 1300, "s": 1, "r": 60, "col": "rgba(170,230,255,.9)", "a": 0.9}], "fx": []}, {"a": 9.04, "b": 11.84, "decor": "phare", "d": {}, "el": [{"k": "por", "p": "gard", "x": 540, "y": 1150, "s": 1.45, "expr": "surpris"}], "fx": []}, {"a": 11.84, "b": 17.16, "decor": "fond", "d": {"couleur": "#0a1424"}, "el": [{"k": "obj", "n": "lettre", "x": 540, "y": 900, "s": 1.1, "lignes": ["·-- ·· ---", "Où est", "la lumière ?"], "prog": 1}], "fx": []}, {"a": 17.16, "b": 20.32, "decor": "phare", "d": {}, "el": [{"k": "por", "p": "gard", "x": 540, "y": 1150, "s": 1.45, "expr": "severe", "parle": true}], "fx": []}, {"a": 20.32, "b": 23.12, "decor": "phare", "d": {"lueurs": 2}, "el": [], "fx": []}, {"a": 23.12, "b": 27.36, "decor": "phare", "d": {"lueurs": 12}, "el": [], "fx": [], "cam": [1, 1.15, 540, 1300]}, {"a": 27.36, "b": 31.6, "decor": "phare", "d": {}, "el": [{"k": "ombre", "x": 160, "y": 1700, "s": 0.45, "couleur": "rgba(170,220,255,.45)", "chapeau": 0}, {"k": "ombre", "x": 350, "y": 1700, "s": 0.45, "couleur": "rgba(170,220,255,.45)", "chapeau": 1}, {"k": "ombre", "x": 540, "y": 1700, "s": 0.45, "couleur": "rgba(170,220,255,.45)", "chapeau": 0}, {"k": "ombre", "x": 730, "y": 1700, "s": 0.45, "couleur": "rgba(170,220,255,.45)", "chapeau": 1}, {"k": "ombre", "x": 920, "y": 1700, "s": 0.45, "couleur": "rgba(170,220,255,.45)", "chapeau": 0}], "fx": ["brume"]}, {"a": 31.6, "b": 35.48, "decor": "phare", "d": {}, "el": [{"k": "ombre", "x": 160, "y": 1700, "s": 0.45, "couleur": "rgba(170,220,255,.45)", "dx": -80}, {"k": "ombre", "x": 350, "y": 1700, "s": 0.45, "couleur": "rgba(170,220,255,.45)", "dx": -80}, {"k": "ombre", "x": 540, "y": 1700, "s": 0.45, "couleur": "rgba(170,220,255,.45)", "dx": -80}, {"k": "ombre", "x": 730, "y": 1700, "s": 0.45, "couleur": "rgba(170,220,255,.45)", "dx": -80}, {"k": "ombre", "x": 920, "y": 1700, "s": 0.45, "couleur": "rgba(170,220,255,.45)", "dx": -80}], "fx": ["brume"]}, {"a": 35.48, "b": 39.0, "decor": "phare", "d": {}, "el": [{"k": "por", "p": "gard", "x": 540, "y": 1150, "s": 1.45, "expr": "sourire", "larmes": 1}], "fx": []}, {"a": 39.0, "b": 44.68, "decor": "phare", "d": {}, "el": [{"k": "ombre", "x": 540, "y": 1750, "s": 0.75, "couleur": "rgba(170,220,255,.55)", "chapeau": 1}], "fx": [], "cam": [1, 1.2, 540, 1200]}, {"a": 44.68, "b": 49.28, "decor": "phare", "d": {}, "el": [{"k": "por", "p": "gard", "x": 540, "y": 1150, "s": 1.45, "expr": "pleure"}], "fx": ["chaud"]}, {"a": 49.28, "b": 52.28, "decor": "phare", "d": {}, "el": [{"k": "por", "p": "gard", "x": 540, "y": 1150, "s": 1.45, "expr": "pleure"}], "fx": ["chaud", "fondFin"], "cam": [1.06, 1.1, 540, 960]}]};
+</script>
+<script src="commun.js"></script>
+<script src="lib.js"></script>
+<script src="lib2.js"></script>
+<script src="perso.js"></script>
+<script src="animaux.js"></script>
+<script src="decors.js"></script>
+<script src="objets.js"></script>
+<script src="moteur.js"></script>
+</body></html>

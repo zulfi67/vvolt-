@@ -1,0 +1,180 @@
+{
+"id": "12",
+"titre": "La forêt sans nord",
+"genre": "survie",
+"duree": 54.44,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"pas",
+3.1,
+8
+],
+[
+"tic",
+6.93
+],
+[
+"montee",
+18.21
+],
+[
+"souffle",
+23.17
+],
+[
+"splash",
+33.45
+],
+[
+"pas",
+36.3,
+6
+],
+[
+"oiseaux",
+39.77
+],
+[
+"lumiere",
+39.77
+],
+[
+"frappe",
+45.81
+],
+[
+"fin",
+51.74
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "foret",
+"fx": [],
+"d": {}
+},
+{
+"a": 3.0,
+"b": 6.88,
+"decor": "foret",
+"fx": [],
+"d": {}
+},
+{
+"a": 6.88,
+"b": 10.76,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#1a2414"
+}
+},
+{
+"a": 10.76,
+"b": 13.92,
+"decor": "foret",
+"fx": [],
+"d": {
+"croix": 1,
+"chemin": false
+}
+},
+{
+"a": 13.92,
+"b": 18.16,
+"decor": "foret",
+"fx": [],
+"d": {
+"croix": 1,
+"soir": 1
+}
+},
+{
+"a": 18.16,
+"b": 23.12,
+"decor": "foret",
+"fx": [
+"brume"
+],
+"d": {
+"croix": 4,
+"chemin": false,
+"soir": 1
+}
+},
+{
+"a": 23.12,
+"b": 26.64,
+"decor": "foret",
+"fx": [
+"sombre"
+],
+"d": {
+"nuit": 1,
+"croix": 4
+}
+},
+{
+"a": 26.64,
+"b": 33.4,
+"decor": "foret",
+"fx": [],
+"d": {
+"nuit": 1
+}
+},
+{
+"a": 33.4,
+"b": 36.2,
+"decor": "foret",
+"fx": [],
+"d": {
+"riviere": 1,
+"chemin": false
+}
+},
+{
+"a": 36.2,
+"b": 39.72,
+"decor": "foret",
+"fx": [],
+"d": {
+"riviere": 1,
+"chemin": false
+}
+},
+{
+"a": 39.72,
+"b": 45.76,
+"decor": "rueJour",
+"fx": [],
+"d": {}
+},
+{
+"a": 45.76,
+"b": 51.44,
+"decor": "foret",
+"fx": [],
+"d": {
+"chemin": false
+}
+},
+{
+"a": 51.44,
+"b": 54.44,
+"decor": "foret",
+"fx": [
+"fondFin"
+],
+"d": {
+"chemin": false
+}
+}
+]
+}

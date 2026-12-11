@@ -1,0 +1,168 @@
+{
+"id": "09",
+"titre": "La photo de classe",
+"genre": "horreur",
+"duree": 47.46,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"bip",
+8.73
+],
+[
+"montee",
+11.89
+],
+[
+"bip",
+15.77
+],
+[
+"bip",
+16.42
+],
+[
+"bip",
+17.12
+],
+[
+"vibreur",
+21.81
+],
+[
+"coeur",
+29.29
+],
+[
+"frappe",
+33.53
+],
+[
+"vibreur",
+40.63
+],
+[
+"frappe",
+41.78
+],
+[
+"fin",
+44.76
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 3.0,
+"b": 8.68,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 8.68,
+"b": 11.84,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#1a1410"
+}
+},
+{
+"a": 11.84,
+"b": 15.72,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#1a1410"
+}
+},
+{
+"a": 15.72,
+"b": 21.76,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#0e0e14"
+}
+},
+{
+"a": 21.76,
+"b": 29.24,
+"decor": "fond",
+"fx": [
+"sombre"
+],
+"d": {
+"couleur": "#0e0e14"
+}
+},
+{
+"a": 29.24,
+"b": 33.48,
+"decor": "fond",
+"fx": [
+"sepia"
+],
+"d": {
+"couleur": "#1a1410"
+}
+},
+{
+"a": 33.48,
+"b": 38.08,
+"decor": "fond",
+"fx": [],
+"d": {
+"couleur": "#1a1410"
+}
+},
+{
+"a": 38.08,
+"b": 40.58,
+"decor": "salonG",
+"fx": [
+"froid"
+],
+"d": {
+"lampe": 0.6
+}
+},
+{
+"a": 40.58,
+"b": 44.46,
+"decor": "fond",
+"fx": [
+"rouge"
+],
+"d": {
+"couleur": "#0a0606"
+}
+},
+{
+"a": 44.46,
+"b": 47.46,
+"decor": "fond",
+"fx": [
+"rouge",
+"fondFin"
+],
+"d": {
+"couleur": "#0a0606"
+}
+}
+]
+}

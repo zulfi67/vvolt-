@@ -1,0 +1,154 @@
+{
+"id": "21",
+"titre": "Mamie influenceuse",
+"genre": "drole",
+"duree": 51.06,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"rire",
+8.01
+],
+[
+"pop",
+11.89
+],
+[
+"fanfare",
+17.93
+],
+[
+"pop",
+20.43
+],
+[
+"pop",
+20.78
+],
+[
+"pop",
+21.18
+],
+[
+"fouleRire",
+31.79
+],
+[
+"trombone",
+38.55
+],
+[
+"fouleRire",
+41.71
+],
+[
+"fin",
+48.36
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 3.0,
+"b": 7.96,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 7.96,
+"b": 11.84,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 11.84,
+"b": 17.88,
+"decor": "cuisineG",
+"fx": [],
+"d": {}
+},
+{
+"a": 17.88,
+"b": 20.38,
+"decor": "fond",
+"fx": [
+"confettis"
+],
+"d": {
+"couleur": "#2a1040"
+}
+},
+{
+"a": 20.38,
+"b": 26.78,
+"decor": "cuisineG",
+"fx": [],
+"d": {}
+},
+{
+"a": 26.78,
+"b": 31.74,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 31.74,
+"b": 38.5,
+"decor": "studio",
+"fx": [],
+"d": {}
+},
+{
+"a": 38.5,
+"b": 41.66,
+"decor": "salonG",
+"fx": [],
+"d": {
+"lampe": 0.6
+}
+},
+{
+"a": 41.66,
+"b": 48.06,
+"decor": "salonG",
+"fx": [
+"chaud"
+],
+"d": {
+"lampe": 1
+}
+},
+{
+"a": 48.06,
+"b": 51.06,
+"decor": "salonG",
+"fx": [
+"chaud",
+"fondFin"
+],
+"d": {
+"lampe": 1
+}
+}
+]
+}

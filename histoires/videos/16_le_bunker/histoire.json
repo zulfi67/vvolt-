@@ -1,0 +1,168 @@
+{
+"id": "16",
+"titre": "Le bunker",
+"genre": "survie",
+"duree": 53.08,
+"sons": [
+[
+"titre",
+0.3
+],
+[
+"sonnerie",
+3.05
+],
+[
+"porte",
+8.01
+],
+[
+"coups3",
+12.61
+],
+[
+"coups3",
+22.17
+],
+[
+"rire",
+24.12
+],
+[
+"grince",
+27.49
+],
+[
+"oiseaux",
+30.65
+],
+[
+"frappe",
+44.81
+],
+[
+"fin",
+50.38
+]
+],
+"plans": [
+{
+"a": 0,
+"b": 3.0,
+"decor": "jardin",
+"fx": [
+"alarme"
+],
+"d": {
+"bunker": 1
+}
+},
+{
+"a": 3.0,
+"b": 7.96,
+"decor": "jardin",
+"fx": [
+"alarme"
+],
+"d": {
+"bunker": 1
+}
+},
+{
+"a": 7.96,
+"b": 12.56,
+"decor": "bunker",
+"fx": [],
+"d": {
+"compteur": "30 J"
+}
+},
+{
+"a": 12.56,
+"b": 18.6,
+"decor": "bunker",
+"fx": [],
+"d": {
+"compteur": "25 J"
+}
+},
+{
+"a": 18.6,
+"b": 22.12,
+"decor": "bunker",
+"fx": [],
+"d": {
+"compteur": "25 J"
+}
+},
+{
+"a": 22.12,
+"b": 27.44,
+"decor": "bunker",
+"fx": [
+"sombre"
+],
+"d": {
+"compteur": "18 J"
+}
+},
+{
+"a": 27.44,
+"b": 30.6,
+"decor": "bunker",
+"fx": [
+"flash"
+],
+"d": {
+"compteur": "0 J",
+"volant": 1.2
+}
+},
+{
+"a": 30.6,
+"b": 34.84,
+"decor": "jardin",
+"fx": [],
+"d": {
+"bunker": 1
+}
+},
+{
+"a": 34.84,
+"b": 38.72,
+"decor": "jardin",
+"fx": [],
+"d": {}
+},
+{
+"a": 38.72,
+"b": 44.76,
+"decor": "jardin",
+"fx": [],
+"d": {}
+},
+{
+"a": 44.76,
+"b": 50.08,
+"decor": "bunker",
+"fx": [
+"rouge"
+],
+"d": {
+"griffes": 1
+}
+},
+{
+"a": 50.08,
+"b": 53.08,
+"decor": "bunker",
+"fx": [
+"rouge",
+"fondFin"
+],
+"d": {
+"griffes": 1
+}
+}
+]
+}

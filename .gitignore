@@ -6,3 +6,4 @@ episode1/3d/vendor/
 rendus/*_muet.mp4
 rendus/*.txt
 audio_commun/__pycache__/
+histoires/videos/*/bande_son.wav
