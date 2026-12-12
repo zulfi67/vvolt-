@@ -96,7 +96,7 @@ HISTOIRES.append(H("14", "Le dernier humain du centre commercial", "survie", dic
   L("Il pousse la porte.", "mall", [A("karl", "dehors", "determine", r=3.14)], c="large:2", mv="av", fx=["sombre"], son=["porte"]),
   L("Le parking est immense. On ne voit pas à trois mètres.", "parking", [A("karl", "a", "peur", "marche")], c="large:0", fx=["sombre", "brume"], son=[("pas", .1, 6)]),
   L("Quelque chose bouge sur la gauche. Il continue d'avancer.", "parking", [A("karl", "a", "peur", "droite"), A("chose", [-9, -2, 1.57], "neutre")], c="gros:karl", fx=["sombre", "brume"], son=["souffle"]),
-  L("Au milieu du parking, deux lampes torches <b>se cherchent</b>.", "parking", [A("karl", "a", "determine", va="a2"), A("lina", "b", "determine", va="b2")], c="large:2", fx=["brume"], lum=[[-5, 1.4, 2, 0xfff0c0, 6, 8], [5, 1.4, 2, 0xfff0c0, 6, 8]], son=[("pas", .1, 6)]),
+  L("Au milieu du parking, deux lampes torches <b>se cherchent</b>.", "parking", [A("karl", "a", "determine", va="a2"), A("lina", "b", "determine", va="b2")], c="large:2", fx=["brume"], lum=[[[-5, 1.4, 2], 0xfff0c0, 6, 8], [[5, 1.4, 2], 0xfff0c0, 6, 8]], son=[("pas", .1, 6)]),
   L("Et elles se <b>trouvent</b>.", "parking", [A("karl", "a2", "rire", "salue"), A("lina", "b2", "rire", "salue")], c="deux:karl:lina", fx=["brume"], son=["lumiere"]),
   L("Dans le brouillard, la chose s'est arrêtée. Elle les regarde partir… <b>ensemble</b>.", "parking", [A("karl", "a2", "sourire", r=3.14), A("lina", "b2", "sourire", r=3.14), A("chose", [-4, 7, 3.14], "neutre")], c="large:0", mv="rec", fx=["brume", "sombre"], son=["souffle"]),
 ], fin=FINV))

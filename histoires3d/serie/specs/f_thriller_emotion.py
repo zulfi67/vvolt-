@@ -31,13 +31,13 @@ HISTOIRES.append(H("41", "Le passager du covoiturage", "thriller", dict(julie=ju
 # ---------- 42. Le colis piégé ----------
 kevin = P3("brune", "noir", "court", 0xe8b020, 0x2a2a3a, "tshirt", casquetteCoul=0xe8b020)
 comm = P3("rosee", "gris", "court", 0x2a3a5a, 0x2a2a3a, "costume", face="moustache")
-COL = X("colis", k=1.0)
+COL = X("colis", zoom=2.2)
 HISTOIRES.append(H("42", "Le colis piégé", "thriller", dict(liv=kevin, comm=comm), [
   L("Ce colis fait <b>tic-tac</b>. Et le livreur n'a pas le droit de s'arrêter.", "fond", [], x=[COL], c="insert", mv="av", o=dict(couleur="#14100a"), son=["tic", ("tic", .5), ("tic", 1), ("tic", 1.5)]),
   L("Kevin, livreur. Une course de plus. Livraison en moins d'une heure.", "rueJour", [A("liv", "trottoir", "neutre", "tient", obj="c")], x=[X("colis", id="c", k=.7)], c="moyen:liv", son=["klaxon"]),
   L("Soudain, le carton se met à faire <b>tic-tac</b>.", "rueJour", [A("liv", "trottoir", "surpris", "tient", obj="c")], x=[X("colis", id="c", k=.7)], c="gros:liv", son=["tic", ("tic", .5), ("tic", 1)]),
   L("Une voix dans son oreillette : « Si tu t'arrêtes, le colis <b>explose</b>. »", "rueJour", [A("liv", "trottoir", "terreur", "tient", obj="c")], x=[X("colis", id="c", k=.7)], c="tgros:liv", mv="choc", son=["glitch"]),
-  L("Il traverse la ville. Il slalome. Il grille trois feux rouges.", "rueJour", [A("liv", "route", "peur", "court", obj="c")], x=[X("colis", id="c", k=.7)], c="large:1", son=["klaxon", ("klaxon", .6), ("sifflet", 1.2)]),
+  L("Il traverse la ville. Il slalome. Il grille trois feux rouges.", "rueJour", [A("liv", "route", "peur", "court", obj="c")], x=[X("colis", id="c", k=.7)], c="pied:liv", son=["klaxon", ("klaxon", .6), ("sifflet", 1.2)]),
   L("Chaque fois qu'il ralentit, le tic-tac <b>accélère</b>.", "fond", [], x=[COL], c="insert", mv="choc", o=dict(couleur="#14100a"), son=["tic", ("tic", .25), ("tic", .5), ("tic", .75), ("tic", 1), ("tic", 1.2)]),
   L("Adresse finale : un <b>commissariat</b>.", "rueJour", [A("liv", "passage", "determine", "court", obj="c")], x=[X("colis", id="c", k=.7)], c="moyen:liv", son=["sifflet"], g=["COMMISSARIAT", "rouge", .3]),
   L("Il entre en courant. Il pose le colis sur le comptoir.", "bureau", [A("liv", "porte", "peur")], x=[X("colis", at=[1.6, .78, -.4], k=.7)], c="moyen:liv", son=["porte"]),
@@ -58,13 +58,13 @@ HISTOIRES.append(H("43", "La chambre 214", "thriller", dict(recep=sofia, dir=dir
   L("Dans cet hôtel, la chambre <b>214</b> est réservée chaque nuit. Sous un faux nom.", "couloir", [], c="large:0", mv="av", o=HOT, son=["tic"]),
   L("Personne n'y entre jamais. Pourtant, chaque matin, le lit est défait.", "chambreG", [], c="large:0", o=dict(drap=1)),
   L("Sofia, la réceptionniste, veut comprendre.", "salle", [A("recep", "derriere", "determine")], c="moyen:recep"),
-  L("Une nuit, elle se cache dans le placard de la 214.", "chambreG", [A("recep", "placard", "peur")], c="moyen:recep", o=dict(nuit=1, placard=1), son=["grince"]),
-  L("2 heures du matin. La porte s'ouvre.", "couloir", [A("dir", "debut", "neutre", "marche", va="porte1")], c="large:0", o=dict(HOT, eteint=0), son=["pas"], g=["2 H 00", "", .2]),
+  L("Une nuit, elle se cache dans le placard de la 214.", "chambreG", [A("recep", "placard", "peur")], c="large:0", o=dict(nuit=1, placard=1), son=["grince"]),
+  L("2 heures du matin. La porte s'ouvre.", "couloir", [A("dir", "debut", "neutre", "marche", va="porte1")], c="large:1", o=dict(HOT, eteint=0), son=["pas"], g=["2 H 00", "", .2]),
   L("C'est le <b>directeur</b> de l'hôtel.", "chambreG", [A("dir", "porte", "fatigue")], c="gros:dir", mv="choc", o=NUIT, son=["frappe"]),
   L("Épuisé, il s'allonge tout habillé.", "chambreG", [A("dir", "litCouche", "fatigue")], c="moyen:dir", o=NUIT, son=["souffle"]),
   L("Il appelle quelqu'un. Sa voix tremble.", "chambreG", [A("dir", "litAssis", "triste", "tient", obj="t")], x=[TEL(id="t", appel="Maman")], c="gros:dir", o=NUIT),
   L("« Je n'y arrive plus. Je fais <b>semblant</b> depuis des années. »", "chambreG", [A("dir", "litAssis", "pleure", "parle")], c="tgros:dir", o=NUIT),
-  L("Le placard grince. Sofia sort.", "chambreG", [A("recep", "placard", "peur")], c="moyen:recep", o=dict(nuit=1, placard=1), son=["grince"]),
+  L("Le placard grince. Sofia sort.", "chambreG", [A("recep", "placard", "peur")], c="large:0", o=dict(nuit=1, placard=1), son=["grince"]),
   L("Il sursaute. Ils se regardent. Longtemps.", "chambreG", [A("dir", "litAssis", "surpris", r="vers:recep"), A("recep", "centre", "peur", r="vers:dir")], c="deux:dir:recep", o=NUIT),
   L("Elle ne dit rien. Elle s'assoit à côté de lui.", "chambreG", [A("recep", "bord", "triste"), A("dir", "litAssis", "triste")], c="deux:recep:dir", o=NUIT),
   L("Et elle l'écoute. Jusqu'au <b>matin</b>.", "chambreG", [A("recep", "bord", "neutre"), A("dir", "litAssis", "triste", "parle")], c="large:0", son=["oiseaux"]),
