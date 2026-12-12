@@ -875,7 +875,7 @@ const SCENES = {
     run(t, lt, d) {
       monstreMarche(t, -29, -26, PL.fuite.a, PL.fuite.b, { mach: .3 + .2 * Math.sin(t * 3) });
       [...foule, hana, riku].forEach((p, i) => {
-        const z = -17 + (hash(i * 3) * 6) + lt * (3.4 + hash(i) * 1.2), x = (hash(i * 5) - .5) * 7;
+        const z = -17 + (hash(i * 3) * 6) + lt * (3.4 + hash(i) * 1.2), x = (i % 2 ? 1 : -1) * (.9 + hash(i * 5) * 2.8) + lisse(-6, -1, z) * (i % 2 ? 1 : -1) * 1.5;
         p.set({ x, z, ry: (hash(i * 9) - .5) * .4, marche: t * 11 + i, amp: 1.0, expr: "peur", penche: .15, bg: i % 3 ? [0, -.06] : [-2.8, -.3], bd: i % 3 ? [0, .06] : [-2.8, .3] });
       });
       kai.set({ x: -3.1, z: -5.5, ry: Math.PI * .85, expr: "peur" });
@@ -1085,7 +1085,7 @@ function flouMouvement(t) {
   const L = Math.hypot(dx, dy); if (L > .03) { dx *= .03 / L; dy *= .03 / L; }
   finition.uniforms.uDir.value.set(dx, dy * W / H);
 }
-function rendAt(t) {
+function rendAt(t, sansRendu) {
   t = clamp(t, 0, DUREE - .001);
   flouMouvement(t); appliqueCam(t);
   // ambiance (ciel rouge entre l'arrivée du monstre et sa défaite)
@@ -1114,8 +1114,10 @@ function rendAt(t) {
     piliers.forEach((p, i) => p.rotation.set(0, 0, (i ? -1 : 1) * Math.min(1.45, kt * kt * 2.2)));
   }
   // scène courante
+  window.__caches = 0;
   const p = PLANS.find(q => t >= q.a && t < q.b) || PLANS[PLANS.length - 1];
   SCENES[p.scene].run(t, t - p.a, p.b - p.a);
+  for (const q of PERSOS) if (q.g.visible && q !== kai && Math.hypot(q.g.position.x - camera.position.x, q.g.position.z - camera.position.z) < 1.3 && camera.position.y < 2.6) { q.g.visible = false; window.__caches++; }
   glaces.count = glaces.k; pierres.count = pierres.k; brioches.count = brioches.k; celestes.count = celestes.k;
   for (const m of [glaces, pierres, brioches, celestes]) m.instanceMatrix.needsUpdate = true;
   // lumière clé et ombres centrées sur l'action
@@ -1123,6 +1125,7 @@ function rendAt(t) {
   const uE = H / (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2));
   NA.fin(uE); NN.fin(uE);
   elFlash.style.opacity = Math.max(0, 1 - Math.abs(t - tAllume) / .25) * .5 + Math.max(0, 1 - (t - tCiel) / .3) * (t >= tCiel ? .45 : 0) + Math.max(0, 1 - (t - PL.secret.a) / .2) * (t >= PL.secret.a ? .6 : 0);
+  if (sansRendu) return;
   sousTitres(t); titre(t);
   composer.render();
 }
