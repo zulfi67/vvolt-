@@ -1,0 +1,129 @@
+{
+"titre": "La bibliothèque de minuit",
+"lignes": [
+[
+"p0",
+"Dans cette bibliothèque, il existe un livre avec ton nom dessus.",
+[
+"ton",
+"nom"
+],
+0.3
+],
+[
+"p1",
+"Inès révise tard. Trop tard. Elle s'endort sur ses cahiers.",
+[],
+0.3
+],
+[
+"p2",
+"Quand elle rouvre les yeux, il est minuit. Tout est éteint.",
+[
+"minuit"
+],
+0.3
+],
+[
+"p3",
+"Les portes sont verrouillées. Personne ne répond.",
+[],
+0.3
+],
+[
+"p4",
+"Puis les livres se mettent à chuchoter.",
+[
+"chuchoter"
+],
+0.3
+],
+[
+"p5",
+"Au fond, une allée qu'elle n'avait jamais vue s'illumine.",
+[],
+0.3
+],
+[
+"p6",
+"Sur chaque livre, un nom. Et dedans… la vie entière de quelqu'un.",
+[
+"vie",
+"entière"
+],
+0.3
+],
+[
+"p7",
+"Elle cherche. Longtemps. Puis elle trouve le sien.",
+[],
+0.3
+],
+[
+"p8",
+"Tout y est. Sa naissance. Ses chutes. Cette nuit, ici.",
+[],
+0.3
+],
+[
+"p9",
+"Les pages suivantes sont blanches.",
+[
+"blanches"
+],
+0.3
+],
+[
+"p10",
+"Un vieux bibliothécaire sort de l'ombre. Il lui tend un stylo.",
+[],
+0.3
+],
+[
+"p11",
+"« Ici, on a le droit d'écrire une seule phrase. Choisis bien. »",
+[
+"une",
+"seule",
+"phrase"
+],
+0.3
+],
+[
+"p12",
+"Elle pense à tout. L'argent. La gloire. Ses examens.",
+[],
+0.3
+],
+[
+"p13",
+"Puis elle écrit. Une seule ligne.",
+[],
+0.3
+],
+[
+"p14",
+"Le matin, on la réveille. Elle est à sa table. Tout est normal.",
+[],
+0.3
+],
+[
+"p15",
+"Un rêve, sûrement. Sauf qu'au fond de son sac… il y a le stylo.",
+[
+"stylo"
+],
+0.3
+],
+[
+"p16",
+"Personne ne saura ce qu'elle a écrit. Mais depuis, elle sourit.",
+[
+"sourit"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

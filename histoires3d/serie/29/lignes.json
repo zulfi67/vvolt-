@@ -1,0 +1,127 @@
+{
+"titre": "L'horloger",
+"lignes": [
+[
+"p0",
+"Cet horloger répare ta montre gratuitement. Le prix ? Une minute de ta vie.",
+[
+"Une",
+"minute",
+"de",
+"ta",
+"vie"
+],
+0.3
+],
+[
+"p1",
+"Dans une petite ville, sa boutique ne désemplit jamais.",
+[],
+0.3
+],
+[
+"p2",
+"Une minute ? Franchement, qui s'en soucie ?",
+[],
+0.3
+],
+[
+"p3",
+"Hugo, 25 ans, apporte sa montre cassée. Une minute.",
+[],
+0.3
+],
+[
+"p4",
+"La semaine suivante, il revient. Dix minutes. Pour son téléphone.",
+[],
+0.3
+],
+[
+"p5",
+"Puis une heure. Puis une journée. Il revient chaque semaine.",
+[
+"chaque",
+"semaine"
+],
+0.3
+],
+[
+"p6",
+"Un matin, ses amis ne le reconnaissent plus.",
+[],
+0.3
+],
+[
+"p7",
+"Il a des cheveux blancs. Il a 25 ans.",
+[
+"cheveux",
+"blancs"
+],
+0.3
+],
+[
+"p8",
+"Il déboule dans la boutique : « Rendez-moi mon temps ! »",
+[],
+0.3
+],
+[
+"p9",
+"Sans un mot, l'horloger soulève un rideau. Derrière : des dizaines de bocaux.",
+[
+"bocaux"
+],
+0.3
+],
+[
+"p10",
+"Dans chacun, une petite lumière qui pulse. Du temps.",
+[],
+0.3
+],
+[
+"p11",
+"« Je ne vole personne. Je le garde… pour ceux qui en manquent. »",
+[],
+0.3
+],
+[
+"p12",
+"La porte s'ouvre. Une petite fille entre. Très pâle.",
+[],
+0.3
+],
+[
+"p13",
+"L'horloger ouvre un bocal. Et le lui tend.",
+[],
+0.3
+],
+[
+"p14",
+"La lumière l'enveloppe. Elle reprend des couleurs.",
+[
+"couleurs"
+],
+0.3
+],
+[
+"p15",
+"Hugo regarde ses mains ridées.",
+[],
+0.3
+],
+[
+"p16",
+"Et pour la première fois… il ne regrette rien.",
+[
+"rien"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}
