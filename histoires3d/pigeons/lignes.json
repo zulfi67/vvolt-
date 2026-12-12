@@ -1,0 +1,22 @@
+{"titre": "Le pouvoir le plus nul", "lignes": [
+ ["ville", "Dans cette ville, tout le monde a un super pouvoir.", ["super", "pouvoir"], 0.15],
+ ["pouvoirs", "Voler. Devenir invisible. Soulever des camions.", ["Voler", "invisible", "camions"], 0.3],
+ ["leo", "Et puis il y a Léo.", ["Léo"], 0.35],
+ ["pigeons", "Son pouvoir ? Il parle aux pigeons.", ["pigeons"], 0.25],
+ ["ragots", "Ils lui racontent tous les ragots du quartier.", ["ragots"], 0.3],
+ ["ecole", "À l'école des héros, il finit dernier. Chaque année.", ["dernier"], 0.2],
+ ["moque", "Tout le monde l'appelle « le Pigeon ».", ["Pigeon"], 0.45],
+ ["hypno", "Un jour, le Docteur Hypno débarque avec son casque géant.", ["Docteur", "Hypno"], 0.2],
+ ["rayon", "D'un seul rayon, il hypnotise tous les héros de la ville.", ["hypnotise", "tous"], 0.25],
+ ["zombies", "Ils marchent comme des zombies, droit vers son vaisseau.", ["zombies"], 0.3],
+ ["seul", "Il ne reste plus qu'un héros debout. Léo.", ["Léo"], 0.3],
+ ["rire", "Le docteur éclate de rire : « Toi ? Le gamin aux pigeons ? »", ["pigeons"], 0.35],
+ ["siffle", "Léo ne répond pas. Il siffle.", ["siffle"], 0.4],
+ ["gris", "Et le ciel devient gris.", ["gris"], 0.3],
+ ["dixmille", "Dix mille pigeons. Venus de toute la ville.", ["Dix", "mille"], 0.25],
+ ["attaque", "Ils foncent sur le casque, le recouvrent, le picorent.", ["picorent"], 0.2],
+ ["explose", "Le casque explose. Les héros se réveillent.", ["explose"], 0.3],
+ ["cadeaux", "Et le docteur finit couvert de petits… cadeaux de pigeons.", ["cadeaux"], 0.45],
+ ["premier", "Le lendemain, Léo est premier de l'école.", ["premier"], 0.25],
+ ["fin", "Et plus personne ne rit quand un pigeon se pose sur son épaule.", ["personne", "rit"], 2.8]
+]}

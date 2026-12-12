@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>Dix secondes</title>
+<script src="../lib/gsap.min.js"></script>
+<script src="minutage.js"></script>
+<script type="importmap">
+{ "imports": {
+  "three": "../lib/three/build/three.module.js",
+  "three/addons/": "../lib/three/addons/"
+} }
+</script>
+<style>
+  @font-face { font-family: "Lilita"; src: url("../lib/lilita.woff2") format("woff2"); }
+  html, body { margin: 0; background: #000; }
+  #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Lilita", "Arial Black", sans-serif; }
+  #scene { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  #cap { position: absolute; left: 0; right: 0; top: 1150px; text-align: center; z-index: 5; pointer-events: none; }
+  #mot { display: inline-block; font-size: 132px; line-height: 1; color: #fff; letter-spacing: 1px;
+         -webkit-text-stroke: 16px #000; paint-order: stroke fill;
+         text-shadow: 0 9px 0 #000, 0 0 30px rgba(0,0,0,.55); opacity: 0; }
+  #mot.j { color: #ffe23a; }
+  #grands .grand { position: absolute; left: 0; right: 0; top: 170px; text-align: center; z-index: 6; opacity: 0; pointer-events: none; }
+  .grand span { display: inline-block; font-size: 190px; line-height: .95; color: #ffd84a; -webkit-text-stroke: 20px #2a1200; paint-order: stroke fill;
+         text-shadow: 0 12px 0 #2a1200, 0 0 60px rgba(255,190,60,.8); }
+  .grand.violet span { color: #e6c8ff; -webkit-text-stroke-color: #1a0630; text-shadow: 0 12px 0 #1a0630, 0 0 70px rgba(180,90,255,.9); }
+  .grand.rouge span { color: #ff4a3a; -webkit-text-stroke-color: #2a0000; text-shadow: 0 12px 0 #2a0000, 0 0 60px rgba(255,60,40,.8); }
+  .grand.bleu span { color: #bfe6ff; -webkit-text-stroke-color: #001a3a; text-shadow: 0 12px 0 #001a3a, 0 0 70px rgba(90,170,255,.9); }
+  .grand.enorme span { font-size: 420px; }
+  .grand.milieu { top: 560px; }
+  .grand.petit span { font-size: 120px; }
+  #mention { position: absolute; right: 26px; bottom: 22px; font: 600 22px system-ui, sans-serif; color: rgba(255,255,255,.55); z-index: 6; }
+  #flash { position: absolute; inset: 0; background: #fff; opacity: 0; z-index: 4; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="60">
+  <canvas id="scene" width="1080" height="1920"></canvas>
+  <div id="flash"></div>
+  <div id="grands"></div>
+  <div id="cap"><span id="mot"></span></div>
+  <div id="mention">Voix générée par IA</div>
+</div>
+<script>
+  document.getElementById("root").dataset.duration = window.DUREE;
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  tl.to({}, { duration: window.DUREE }, 0);
+  window.__timelines["main"] = tl;
+</script>
+<script type="module" src="histoire.js"></script>
+</body>
+</html>

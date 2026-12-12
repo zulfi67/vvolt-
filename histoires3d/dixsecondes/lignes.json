@@ -1,0 +1,21 @@
+{"titre": "Dix secondes", "lignes": [
+ ["intro", "Chaque jour, Maya peut arrêter le temps. Mais seulement dix secondes.", ["arrêter", "temps", "dix"], 0.25],
+ ["petits", "Elle s'en sert pour des petites choses. Rattraper un verre. Gagner au foot.", ["verre", "foot"], 0.3],
+ ["danger", "Jusqu'au jour où un camion fonce sur un bus scolaire.", ["camion", "bus"], 0.2],
+ ["claque", "Maya claque des doigts. Tout se fige.", ["fige"], 0.3],
+ ["pluie", "La pluie reste suspendue dans l'air. Le klaxon s'arrête net.", ["suspendue"], 0.2],
+ ["c9", "Neuf. Huit. Elle court vers le bus.", ["Neuf", "Huit"], 0.1],
+ ["c7", "Sept. Six. Elle pousse le camion de toutes ses forces.", ["Sept", "Six"], 0.1],
+ ["c5", "Cinq. Quatre. Il bouge à peine.", ["Cinq", "Quatre"], 0.1],
+ ["c3", "Trois. Deux. Elle attrape le volant et le tourne.", ["Trois", "Deux"], 0.15],
+ ["c1", "Un.", ["Un"], 0.3],
+ ["repart", "Le temps repart. Le camion frôle le bus et finit dans la fontaine.", ["repart", "fontaine"], 0.25],
+ ["sauves", "Les enfants sont sains et saufs. Personne n'a rien vu.", ["rien"], 0.4],
+ ["lendemain", "Le lendemain soir, Maya arrête le temps juste pour s'amuser.", ["s'amuser"], 0.3],
+ ["bouge", "Mais cette fois… quelque chose bouge.", ["bouge"], 0.4],
+ ["homme", "Au bout de la rue, un homme en manteau noir marche vers elle.", ["manteau", "noir"], 0.2],
+ ["dans", "Dans le temps arrêté.", ["arrêté"], 0.4],
+ ["sourit", "Il sourit : « Enfin. Je croyais être le seul. »", ["seul"], 0.35],
+ ["main", "Il lève la main. Et cette fois, c'est Maya qui ne bouge plus.", ["Maya", "bouge"], 0.6],
+ ["suite", "Tu veux la suite ?", ["suite"], 2.8]
+]}

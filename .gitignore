@@ -8,3 +8,4 @@ rendus/*.txt
 audio_commun/__pycache__/
 histoires/videos/*/bande_son.wav
 histoires/videos/*/.hyperframes/
+histoires3d/outils/__pycache__/

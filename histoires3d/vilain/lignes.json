@@ -1,0 +1,22 @@
+{"titre": "Le vrai héros", "lignes": [
+ ["ville", "Chaque samedi, à midi pile, le super-vilain Néant attaque la ville.", ["samedi", "Néant"], 0.25],
+ ["combat", "Et chaque samedi, Capitaine Éclair le met K.O. en dix secondes.", ["Capitaine", "Éclair", "K.O."], 0.25],
+ ["foule", "La foule adore. Les caméras aussi.", ["adore"], 0.3],
+ ["secret", "Mais personne ne sait ce qui se passe après.", ["personne"], 0.3],
+ ["ruelle", "Dans une ruelle, le héros lui tend une enveloppe pleine de billets.", ["enveloppe", "billets"], 0.2],
+ ["deal", "« Même heure samedi prochain. Et cette fois, tombe plus fort. »", ["samedi", "fort"], 0.35],
+ ["paye", "Néant n'a jamais voulu détruire la ville. Il est payé pour perdre.", ["payé", "perdre"], 0.35],
+ ["chats", "Le soir, il rentre seul, couvert de bleus… et il nourrit les chats du quartier.", ["chats"], 0.4],
+ ["chute", "Puis un matin, un robot géant tombe du ciel.", ["robot", "géant"], 0.2],
+ ["robot", "Un vrai. Lui, personne ne l'a payé.", ["vrai"], 0.3],
+ ["fuite", "Capitaine Éclair regarde le robot… et s'envole dans l'autre sens.", ["s'envole"], 0.3],
+ ["panique", "La ville hurle. Le robot écrase tout sur son passage.", ["hurle"], 0.2],
+ ["enfant", "Un petit garçon reste coincé derrière une voiture renversée.", ["coincé"], 0.25],
+ ["arrivee", "Et quelqu'un se pose devant lui. Cape noire. Yeux violets.", ["Cape", "noire", "violets"], 0.3],
+ ["vrai", "Pour la première fois, Néant se bat pour de vrai.", ["vrai"], 0.2],
+ ["coup", "Un seul coup. Le robot se plie en deux.", ["seul", "coup"], 0.25],
+ ["tombe", "Il s'effondre au milieu de la grande place.", ["s'effondre"], 0.45],
+ ["silence", "Silence. Puis le petit garçon se met à applaudir.", ["applaudir"], 0.2],
+ ["foule2", "Et toute la ville avec lui.", ["toute"], 0.35],
+ ["fin", "Ce jour-là, tout le monde a compris : le méchant… ce n'était pas lui.", ["méchant", "pas", "lui"], 2.8]
+]}
