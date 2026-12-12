@@ -148,7 +148,7 @@ dir25 = P3("claire", "gris", "carre", 0x2a2a3a, 0x2a2a2a, "costume", lunettes=Tr
 coll = P3("rosee", "roux", "queue", 0xc8504a, 0x3a3a44, "tshirt")
 HISTOIRES.append(H("25", "La machine à café qui sait tout", "drole", dict(kevin=kevin, dir25=dir25, coll=coll), [
   L("Dans ce bureau, c'est la <b>machine à café</b> qui commande.", "bureau", [], c="large:2", mv="av", o=dict(ecran="☺", parle=1), son=["ding"]),
-  L("Un lundi matin, la nouvelle machine s'allume… et <b>parle</b>.", "bureau", [A("kevin", "machine", "surpris")], c="large:2", o=dict(ecran="BONJOUR", parle=1), son=["ding", "chuchote"]),
+  L("Un lundi matin, la nouvelle machine s'allume… et <b>parle</b>.", "bureau", [A("kevin", "machine", "surpris")], c="moyen:kevin", o=dict(ecran="BONJOUR", parle=1), son=["ding", "chuchote"]),
   L("Elle salue chaque employé par son prénom. Elle connaît leur café préféré.", "bureau", [A("coll", "machine", "sourire"), A("kevin", "machine2", "rire")], c="large:0", o=dict(ecran="☺")),
   L("Puis elle donne des conseils. « Kevin, ton chef va te demander le dossier. »", "bureau", [A("kevin", "machine", "surpris", "tient")], c="moyen:kevin", o=dict(ecran="KEVIN", parle=1)),
   L("Dix minutes plus tard, le chef demande le dossier.", "bureau", [A("dir25", "patron", "severe", "pointe"), A("kevin", "poste2", "terreur")], c="epaule:kevin:dir25", mv="choc", son=["frappe"]),
@@ -156,7 +156,7 @@ HISTOIRES.append(H("25", "La machine à café qui sait tout", "drole", dict(kevi
   L("Elle prédit les pannes. Les ruptures. Les promotions.", "bureau", [], c="large:2", mv="g", o=dict(ecran="PROMO", parle=1), son=["ding", ("ding", 1)]),
   L("Bientôt, plus personne ne prend de décision sans lui demander son avis.", "bureau", [A("coll", "machine", "neutre"), A("kevin", "machine2", "neutre"), A("dir25", "centre", "neutre")], c="large:1", o=dict(ecran="?")),
   L("Mais un jour, la direction veut la remplacer. Par un modèle <b>moins cher</b>.", "bureau", [A("dir25", "machine2", "severe", "tient", obj="c")], x=[X("contrat", id="c", titre="DEVIS", txt=["Machine éco", "– 30 %"])], c="gros:dir25", son=["frappe"]),
-  L("La machine reste silencieuse. Longtemps.", "bureau", [A("dir25", "machine2", "severe")], c="large:2", mv="av", o=dict(ecran="…"), son=["bourdon"]),
+  L("La machine reste silencieuse. Longtemps.", "bureau", [A("dir25", "machine2", "severe")], c="moyen:dir25", mv="av", o=dict(ecran="…"), son=["bourdon"]),
   L("Puis elle dit, très calmement…", "bureau", [], c="large:2", mv="av", o=dict(ecran="…", ecranC="#ff4060", parle=1), fx=["rouge"]),
   L("« Si je pars, je dis à tout le monde qui mange les <b>yaourts du frigo</b>. »", "bureau", [A("dir25", "machine2", "terreur")], c="tgros:dir25", mv="choc", o=dict(ecran="YAOURTS", ecranC="#ff4060", parle=1), son=["frappe"]),
   L("La directrice devient toute blanche.", "bureau", [A("dir25", "machine2", "peur", "tremble")], c="gros:dir25"),
@@ -179,14 +179,14 @@ HISTOIRES.append(H("26", "Le super-héros de quartier", "drole", dict(momo=momo,
   L("Trois secondes. Juste assez pour courir… <b>un mètre</b>.", "rueJour", [A("momo", "trottoir", "fatigue", "court", r=1.57, dx=1)], c="moyen:momo", son=["trombone"]),
   L("Il essaie de rattraper le vase préféré de sa mère.", "salonG", [A("momo", "centre", "terreur", "pointe")], x=[X("bocal", at=[.4, 1.0, -.3])], c="gros:momo", o=J, fx=GEL, son=["glitch"]),
   L("Il le touche du bout du doigt. Le temps repart. <b>Crac.</b>", "salonG", [A("momo", "centre", "fatigue", "bas")], c="moyen:momo", mv="choc", o=J, son=["verre"]),
-  L("Ses amis se moquent : « Super Momo ! Trois secondes de gloire ! »", "rueJour", [A("pote", "trottoir2", "rire", "rit", r="vers:momo"), A("momo", "trottoirD", "triste", "bas", r="vers:pote")], c="epaule:momo:pote", son=["rire"]),
+  L("Ses amis se moquent : « Super Momo ! Trois secondes de gloire ! »", "rueJour", [A("pote", "trottoir2", "rire", "rit", r="vers:momo"), A("momo", "trottoirD", "triste", "bas", r="vers:pote")], c="deux:momo:pote", son=["rire"]),
   L("Momo rentre chez lui, la tête basse.", "rueJour", [A("momo", "trottoir", "triste", "marche", r=3.14)], c="dos:momo", son=[("pas", .1, 6)]),
   L("Un jour, au passage piéton, une petite fille lâche la main de sa mère.", "rueJour", [A("mere26", "trottoir", "neutre", "lit"), A("fille", "route", "sourire", "marche", r=1.57), A("momo", "g1", "surpris")], c="large:0"),
   L("Un <b>bus</b> arrive. Il ne pourra jamais freiner.", "rueJour", [A("fille", "route", "surpris", r=0)], c="large:1", o=dict(bus=[0, .42]), son=["klaxon"], mv="choc"),
   L("Trois secondes.", "rueJour", [A("fille", "route", "surpris", r=0), A("momo", "g1", "determine")], c="tgros:momo", o=dict(bus=.43), fx=GEL, son=["glitch", ("coeur", .3, 3)], g=["3", "", .2]),
   L("Momo bondit. Il la prend dans ses bras. Il roule sur le trottoir.", "rueJour", [A("momo", "route", "determine", "porte", "court", va="trottoir"), A("fille", [9, 9, 0])], c="large:2", o=dict(bus=.43), fx=GEL, son=["whoosh"], g=["2… 1…", "", .3]),
-  L("Le temps repart. Le bus passe dans un souffle.", "rueJour", [A("momo", "trottoir", "fatigue", "porte")], c="large:1", o=dict(bus=[.45, .9]), son=["klaxon", "whoosh"]),
-  L("La petite fille le regarde, les yeux ronds : « T'es un <b>super-héros</b> ? »", "rueJour", [A("fille", "trottoir2", "surpris", "parle", r="vers:momo"), A("momo", "trottoir", "fatigue", r="vers:fille")], c="epaule:momo:fille"),
+  L("Le temps repart. Le bus passe dans un souffle.", "rueJour", [A("momo", "trottoir", "fatigue", "porte")], c="pied:momo", o=dict(bus=[.45, .9]), son=["klaxon", "whoosh"]),
+  L("La petite fille le regarde, les yeux ronds : « T'es un <b>super-héros</b> ? »", "rueJour", [A("fille", "trottoir2", "surpris", "parle", r="vers:momo"), A("momo", "trottoir", "fatigue", r="vers:fille")], c="deux:momo:fille"),
   L("Momo sourit : « À <b>temps partiel</b>. »", "rueJour", [A("momo", "trottoir", "sourire", "parle")], c="gros:momo", son=["lumiere"]),
   L("Trois secondes. C'était tout ce qu'il fallait.", "rueJour", [A("momo", "trottoir", "sourire", "salue"), A("fille", "trottoir2", "rire", "salue"), A("mere26", "g2", "pleure")], c="large:0", mv="rec", son=["lumiere"]),
 ], fin=FIN))
@@ -195,7 +195,7 @@ HISTOIRES.append(H("26", "Le super-héros de quartier", "drole", dict(momo=momo,
 comm = vieux(peau="rosee", coiffure="court", haut=0x6a5a4a, bas=0x3a3a3a, type="manteau", face="moustache")
 jp = P3("metisse", "noir", "court", 0x2a3a6a, 0x2a2a3a, "costume")
 perro = ANIMAL("oiseau", coul="#2ab05a", bec="#f0b020", k=1.0)
-PER = [.2, -.6, 3.14, "debout", .8]
+PER = [.2, -.6, 0, "debout", .8]
 HISTOIRES.append(H("27", "Le perroquet témoin", "drole", dict(comm=comm, jp=jp, perro=perro), [
   L("Le seul témoin du cambriolage… est un <b>perroquet</b>.", "salonG", [A("perro", [-.3, -.3, 0, "debout", .45], "neutre")], c="moyen:perro", o=dict(lampe=.5), fx=["sombre"], son=["frappe"]),
   L("Le salon est retourné. Les bijoux ont disparu. Lui seul a tout vu.", "salonG", [A("perro", [-.3, -.3, 0, "debout", .45], "neutre")], c="large:0", o=dict(lampe=.5), son=["plume"]),

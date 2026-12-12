@@ -194,8 +194,8 @@ DECORS.cuisine = (O) => {
   stat(BOX(3.8, .05, .66), plan, O.x - .35, .88, O.z - 1.93);
   bloc(scene, .8, 1.9, .7, matC("#d8dce0", .3, .3), O.x + 2.0, .95, O.z - 1.85, .04);
   table(O.x + .3, O.z + .5, 1.3, .8, "#c08a5a"); chaise(O.x - .5, O.z + .5, Math.PI / 2); chaise(O.x + 1.1, O.z + .5, -Math.PI / 2);
-  const suspension = new THREE.Mesh(new THREE.ConeGeometry(.28, .22, 16, 1, true), new THREE.MeshStandardMaterial({ color: 0x2a2a2a, side: DS })); suspension.position.set(O.x + .3, 2.0, O.z + .5); scene.add(suspension);
-  const amp = new THREE.Mesh(new THREE.SphereGeometry(.07, 10, 8), matLum(0xffe0a0, 2.5)); amp.position.set(O.x + .3, 1.92, O.z + .5); scene.add(amp);
+  const suspension = new THREE.Mesh(new THREE.ConeGeometry(.28, .22, 16, 1, true), new THREE.MeshStandardMaterial({ color: 0x2a2a2a, side: DS })); suspension.position.set(O.x + .3, 2.42, O.z + .5); scene.add(suspension);
+  const amp = new THREE.Mesh(new THREE.SphereGeometry(.07, 10, 8), matLum(0xffe0a0, 2.5)); amp.position.set(O.x + .3, 2.34, O.z + .5); scene.add(amp);
   fenetre(O.x - .4, 1.55, O.z - 2.22, 0, 1.0, .7, "nuit");
   porte(O.x + 2.49, O.z + 1.2, -Math.PI / 2, "#f0ece4");
   return {
@@ -203,7 +203,7 @@ DECORS.cuisine = (O) => {
     cams: [[[2.0, 1.7, 1.9], [-.6, 1.1, -1.4]], [[-1.9, 1.4, 1.9], [.6, 1.1, -.8]], [[.3, 1.5, -1.6], [.8, 1.2, 1.6]]],
     box: [-2.3, 2.3, -1.5, 2.1, .3, 2.4],
     amb: o => o.jour ? AMB.jourInt : AMB.nuitInt,
-    maj(t, lt, o) { const k = (o.lum ?? 1) * vacille(t, o.vacille); amp.material.color.setScalar(2.5 * k); lumiere(L(O, .3, 1.8, .5), 0xffd8a0, 9 * k, 6); lumiere(L(O, -.4, 1.5, -1.9), 0x6080d0, 1.5, 4); },
+    maj(t, lt, o) { const k = (o.lum ?? 1) * vacille(t, o.vacille); amp.material.color.setScalar(2.5 * k); lumiere(L(O, .3, 2.3, .5), 0xffd8a0, 2.2 * k, 7); lumiere(L(O, -.4, 1.5, -1.9), 0x6080d0, 1.5, 4); },
   };
 };
 
