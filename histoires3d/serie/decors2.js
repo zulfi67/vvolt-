@@ -7,7 +7,7 @@ AMB.orage = ambiance({ haut: 0x2a3038, mil: 0x4a5460, hor: 0x6a7480, soleil: 0x8
 AMB.neige = ambiance({ haut: 0x6a7a90, mil: 0xa8b4c4, hor: 0xd8e0e8, soleil: 0xe8f0ff, sd: [.2, .95, -.3], nuages: 1, brume: 0xc0c8d4, bp: [15, 120], hemi: [0xe0e8f8, 0x6a6a7a, 1.3], cle: [0xe8f0ff, 1.2], contre: [0xb0c0d8, .8], expo: 1.05 });
 AMB.aube = ambiance({ haut: 0x3a5a9a, mil: 0xd8a8a8, hor: 0xffd0a0, soleil: 0xffe0b0, sd: [.5, .12, -1], nuages: .4, brume: 0xe0c0b0, bp: [40, 250], hemi: [0xffe0d0, 0x6a5a5a, 1.3], cle: [0xffd8b0, 2.2], contre: [0xffa080, 1.2], expo: 1.05 });
 AMB.desertJour = ambiance({ haut: 0x2a70d8, mil: 0x90c0f0, hor: 0xf8e8c8, soleil: 0xfff0c0, sd: [.2, .7, -1], nuages: .1, brume: 0xf0dcb0, bp: [60, 300], hemi: [0xfff0d8, 0xb08a5a, 1.5], cle: [0xfff0d0, 3.0], contre: [0xffd0a0, .8], expo: 1.0 });
-AMB.grotte = ambiance({ haut: 0, mil: 0x050606, hor: 0x0a0c0c, soleil: 0, nuages: 0, brume: 0x060808, bp: [6, 40], hemi: [0x506070, 0x101010, .35], cle: [0x8090a0, .25], contre: [0x405060, .2], expo: 1.3 });
+AMB.grotte = ambiance({ haut: 0, mil: 0x050606, hor: 0x0a0c0c, soleil: 0, nuages: 0, brume: 0x060808, bp: [6, 40], hemi: [0x506070, 0x101010, .6], cle: [0x8090a0, .45], contre: [0x405060, .3], expo: 1.6 });
 AMB.mall = ambiance({ haut: 0x3a4a5a, mil: 0x8a9aaa, hor: 0xc8d0d8, soleil: 0xffffff, sd: [.2, .95, -.3], nuages: 0, brume: 0xb0b8c0, bp: [30, 160], hemi: [0xf0f4ff, 0x7a7a80, 1.4], cle: [0xfff8f0, 1.4], contre: [0xd0e0ff, .6], expo: 1.0 });
 
 // ---------- eau animée ----------
@@ -45,8 +45,8 @@ DECORS.toits = (O) => {
   const barque = dyn(G()); bloc(barque, 1.3, .45, 3, matC("#8a5a3a", .7), 0, .2, 0, .15); bloc(barque, 1.1, .1, 2.6, matC("#6a4a2a", .7), 0, .38, 0, .05); bloc(barque, 1.15, .06, .3, MAT.bois, 0, .45, .4, .02);
   const helico = dyn(G()); bloc(helico, 1.6, 1.4, 3.4, matC("#d83a2a", .4), 0, 0, 0, .5); bloc(helico, .3, .3, 3, matC("#d83a2a", .4), 0, .3, -3, .1); const rot = pivot(helico, 0, .9, 0); bloc(rot, 7, .06, .25, MAT.noir, 0, 0, 0, .02); bloc(rot, .25, .06, 7, MAT.noir, 0, 0, 0, .02);
   return {
-    slots: { toit: [0, 0, 0, "debout", 6.2], bord: [0, 3.2, 0, "debout", 6.2], coin: [-2.2, 1.5, .8, "debout", 6.2], centre: [.6, -.8, 2.6, "debout", 6.2], assis: [-1.2, -.4, .6, "sol", 5.55], barque: [0, 6.5, 0, "debout", .1], barqueAssis: [.2, 7.2, 0, "sol", -.35] },
-    cams: [[[7, 9.5, 11], [0, 6.2, 0]], [[0, 7.8, 6.5], [0, 6.6, 0]], [[-2, 7.2, -3], [4, 4, 14]], [[3, 6.8, 9], [0, 1, 6.5]], [[0, 7, 4], [10, 12, -34]]],
+    slots: { toit: [0, 0, 0, "debout", 6.2], bord: [0, 3.2, 0, "debout", 6.2], coin: [-2.2, 1.5, .8, "debout", 6.2], centre: [.6, -.8, 2.6, "debout", 6.2], assis: [-1.2, -.4, .6, "sol", 5.55], barque: [0, 6.3, 0, "debout", 5.35], barqueAssis: [.2, 7.1, 0, "sol", 4.72] },
+    cams: [[[7, 9.5, 11], [0, 6.2, 0]], [[0, 7.8, 6.5], [0, 6.6, 0]], [[-2, 7.2, -3], [4, 4, 14]], [[3.5, 7.6, 11.5], [0, 5.4, 6.6]], [[0, 7, 4], [10, 12, -34]]],
     box: [-60, 60, -60, 60, .6, 40],
     amb: o => o.nuit ? AMB.nuitExt : AMB.orage,
     maj(t, lt, o) {
@@ -259,7 +259,7 @@ DECORS.grotte = (O) => {
     amb: o => AMB.grotte,
     maj(t, lt, o) {
       const h = val(o.eau ?? .2, o.__u) * 1.6; E.maj(t, h - .1, .03, 1.2); jour.visible = !!o.jour;
-      const k = o.lum ?? 1; lumiere(L(O, -1.6, 3.4, 3.2), 0xfff0c0, 9 * k * vacille(t, o.vacille), 10); lumiere(L(O, 1.6, 3.2, -2.4), 0xffe0b0, 6 * k, 9);
+      const k = Math.max(o.lum ?? 1, .6); lumiere(L(O, -1.6, 3.4, 3.2), 0xfff0c0, 9 * k * vacille(t, o.vacille), 10); lumiere(L(O, 1.6, 3.2, -2.4), 0xffe0b0, 6 * k, 9);
       if (o.jour) lumiere(L(O, 0, 1.6, -11), 0xfff4d8, 20, 20);
     },
   };

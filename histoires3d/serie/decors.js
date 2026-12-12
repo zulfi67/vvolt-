@@ -5,13 +5,13 @@ import { G, dyn, MAT, lit, armoire, table, chaise, canape, lampe, etagere, tele,
 
 // ---------- ambiances ----------
 export const AMB = {
-  nuitInt: ambiance({ haut: 0x05060c, mil: 0x0a0c16, hor: 0x10121c, soleil: 0x203050, etoiles: 0, nuages: 0, brume: 0x0a0c14, bp: [30, 200], hemi: [0x8090c0, 0x2a2020, .55], cle: [0x9ab0e0, .7], contre: [0x6070a0, .3], expo: 1.25 }),
+  nuitInt: ambiance({ haut: 0x05060c, mil: 0x0a0c16, hor: 0x10121c, soleil: 0x203050, etoiles: 0, nuages: 0, brume: 0x0a0c14, bp: [30, 200], hemi: [0x8090c0, 0x2a2020, .8], cle: [0x9ab0e0, .9], contre: [0x6070a0, .4], expo: 1.55 }),
   jourInt: ambiance({ haut: 0x6a9ad8, mil: 0xb0d0f0, hor: 0xf0e8d8, soleil: 0xfff0d0, nuages: 0, brume: 0xd8d0c8, bp: [40, 200], hemi: [0xfff4e8, 0x8a7060, 1.35], cle: [0xfff0d8, 1.6], contre: [0xd0e0ff, .5], expo: 1.05 }),
   soirInt: ambiance({ haut: 0x1a1428, mil: 0x2a2030, hor: 0x3a2a2a, soleil: 0xffb070, nuages: 0, brume: 0x1a1418, bp: [30, 200], hemi: [0xffd0a0, 0x3a2a20, .9], cle: [0xffc080, 1.0], contre: [0xff9060, .4], expo: 1.15 }),
   jourExt: ambiance({ haut: 0x2a6ad8, mil: 0x80b8f0, hor: 0xe0f0ff, soleil: 0xfff4d0, sd: [.3, .55, -1], nuages: .5, brume: 0xb0cce8, bp: [50, 260], hemi: [0xd8e8ff, 0x7a6a5a, 1.45], cle: [0xfff4e0, 2.6], contre: [0xd0e0ff, .8], expo: 1.0 }),
   soirExt: ambiance({ haut: 0x2a2a6a, mil: 0xc07080, hor: 0xffb070, soleil: 0xffc080, sd: [-.3, .08, -1], nuages: .5, brume: 0xc08070, bp: [40, 240], hemi: [0xffc8a0, 0x4a3040, 1.2], cle: [0xffb070, 2.0], contre: [0xff8050, 1.4], expo: 1.05 }),
-  nuitExt: ambiance({ haut: 0x02040c, mil: 0x0a1230, hor: 0x1a2448, soleil: 0x6080c0, etoiles: 1, nuages: .15, brume: 0x0c1428, bp: [14, 110], hemi: [0x6070b0, 0x141018, .6], cle: [0x8aa0f0, .7], contre: [0x6a80ff, .7], expo: 1.25 }),
-  brumeNuit: ambiance({ haut: 0x0a0e18, mil: 0x1a2230, hor: 0x2a3240, soleil: 0x5a6a80, etoiles: .2, nuages: .6, brume: 0x2a3240, bp: [4, 45], hemi: [0x7080a0, 0x141018, .7], cle: [0x8aa0d0, .6], contre: [0x6a80b0, .6], expo: 1.25 }),
+  nuitExt: ambiance({ haut: 0x02040c, mil: 0x0a1230, hor: 0x1a2448, soleil: 0x6080c0, etoiles: 1, nuages: .15, brume: 0x0c1428, bp: [14, 110], hemi: [0x6070b0, 0x141018, .85], cle: [0x8aa0f0, .9], contre: [0x6a80ff, .8], expo: 1.55 }),
+  brumeNuit: ambiance({ haut: 0x0a0e18, mil: 0x1a2230, hor: 0x2a3240, soleil: 0x5a6a80, etoiles: .2, nuages: .6, brume: 0x2a3240, bp: [4, 45], hemi: [0x7080a0, 0x141018, .9], cle: [0x8aa0d0, .8], contre: [0x6a80b0, .7], expo: 1.5 }),
   noir: ambiance({ haut: 0x000000, mil: 0x000000, hor: 0x000000, soleil: 0x000000, nuages: 0, brume: 0x000000, bp: [6, 30], hemi: [0x404050, 0x101010, .25], cle: [0xfff0e0, .9], contre: [0x8090b0, .4], expo: 1.2 }),
 };
 

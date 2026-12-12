@@ -80,7 +80,7 @@ function etatActeur(pl, a, lt, d) {
   if (has(a, "tourne")) { const t0 = a.tDe ?? .15, u = doux(clamp((lt / d - t0) / .3)); ry = ry + Math.PI * (1 - u); }
   if (has(a, "dos")) ry += Math.PI;
   const h = A ? A.h : 1.9;
-  if (pose === "sol") y = a.y ?? -.65;
+  if (pose === "sol") y = a.y ?? (s.y != null && Math.abs(s.y) > .5 ? s.y : -.65);
   if (pose === "assis" && a.y === undefined && s.y === null) y = -.15;
   const fx = Math.sin(ry), fz = Math.cos(ry);
   const tete = pose === "couche" ? V(x - fx * (h - .3), y + .12, z - fz * (h - .3)) : V(x, y + h, z);
