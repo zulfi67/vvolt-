@@ -1,0 +1,142 @@
+{
+"titre": "Le jeu vidéo",
+"lignes": [
+[
+"p0",
+"Ce jeu vidéo connaissait son avenir. Jusqu'au dernier niveau.",
+[
+"son",
+"avenir"
+],
+0.3
+],
+[
+"p1",
+"Rayan trouve une vieille console dans un vide-grenier. Deux euros.",
+[],
+0.3
+],
+[
+"p2",
+"Le soir, il la branche. Le héros du jeu porte son prénom.",
+[
+"son",
+"prénom"
+],
+0.3
+],
+[
+"p3",
+"Il a son visage. Sa coiffure. Son sweat bleu.",
+[],
+0.3
+],
+[
+"p4",
+"Le jeu reproduit sa maison. Sa rue. Son lycée.",
+[],
+0.3
+],
+[
+"p5",
+"Et chaque soir, il montre ce qui va arriver le lendemain.",
+[
+"le",
+"lendemain"
+],
+0.3
+],
+[
+"p6",
+"Il évite une chute dans l'escalier. Une dispute. Un contrôle surprise.",
+[],
+0.3
+],
+[
+"p7",
+"En un mois, il devient le roi du lycée.",
+[
+"roi",
+"du",
+"lycée"
+],
+0.3
+],
+[
+"p8",
+"Un soir, un nouveau niveau apparaît.",
+[],
+0.3
+],
+[
+"p9",
+"« Niveau final — Demain. »",
+[
+"",
+"Niveau",
+"final",
+"",
+"Demain",
+""
+],
+0.3
+],
+[
+"p10",
+"Son personnage traverse la rue. L'écran devient noir. Game over.",
+[
+"Game",
+"over"
+],
+0.3
+],
+[
+"p11",
+"Le lendemain, il refuse de sortir. Il ne quitte plus son lit.",
+[],
+0.3
+],
+[
+"p12",
+"À 8 heures, un cri dehors. Son petit frère court vers la route.",
+[],
+0.3
+],
+[
+"p13",
+"Une voiture arrive. Rayan ne réfléchit pas. Il s'élance.",
+[
+"s'élance"
+],
+0.3
+],
+[
+"p14",
+"Il attrape son frère. La voiture pile. À un mètre.",
+[],
+0.3
+],
+[
+"p15",
+"Plus tard, sur la console restée allumée, un message clignote.",
+[],
+0.3
+],
+[
+"p16",
+"« Héros : une vie bonus. »",
+[
+"",
+"Héros",
+"",
+"une",
+"vie",
+"bonus",
+""
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

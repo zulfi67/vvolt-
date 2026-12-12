@@ -1,0 +1,107 @@
+{
+"titre": "Les lettres sous la porte",
+"lignes": [
+[
+"p0",
+"Chaque semaine, une lettre sans signature glisse sous sa porte.",
+[
+"sans",
+"signature"
+],
+0.3
+],
+[
+"p1",
+"Huguette a 81 ans. Elle ne sort presque plus.",
+[],
+0.3
+],
+[
+"p2",
+"Un matin, une enveloppe. Dedans : un dessin. Un soleil. Une blague.",
+[],
+0.3
+],
+[
+"p3",
+"La semaine d'après, une autre. Puis une autre.",
+[],
+0.3
+],
+[
+"p4",
+"Elle les garde toutes dans une boîte à biscuits.",
+[],
+0.3
+],
+[
+"p5",
+"Grâce à elles, elle recommence à sortir. À parler aux voisins.",
+[],
+0.3
+],
+[
+"p6",
+"Mais elle veut savoir. Qui ?",
+[
+"Qui",
+""
+],
+0.3
+],
+[
+"p7",
+"Le facteur ? La boulangère ? Le voisin du dessus ?",
+[],
+0.3
+],
+[
+"p8",
+"Un mardi, elle guette derrière sa porte.",
+[],
+0.3
+],
+[
+"p9",
+"Un petit garçon de huit ans glisse une lettre.",
+[],
+0.3
+],
+[
+"p10",
+"« Pourquoi tu fais ça ? »",
+[],
+0.3
+],
+[
+"p11",
+"« Maman dit que vous êtes seule. Moi aussi, à l'école, je suis seul. »",
+[],
+0.3
+],
+[
+"p12",
+"« Je me suis dit qu'on pouvait être seuls… ensemble. »",
+[
+"ensemble"
+],
+0.3
+],
+[
+"p13",
+"Le lendemain, il y a une lettre sous la porte du petit garçon.",
+[],
+0.3
+],
+[
+"p14",
+"Écrite par elle.",
+[
+"elle"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

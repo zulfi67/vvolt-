@@ -1,0 +1,112 @@
+{
+"titre": "Le dernier jour de l'école",
+"lignes": [
+[
+"p0",
+"Quarante ans dans la même école. Et pour son dernier jour… une surprise.",
+[
+"surprise"
+],
+0.3
+],
+[
+"p1",
+"Madame Leroy prend sa retraite aujourd'hui.",
+[],
+0.3
+],
+[
+"p2",
+"Elle croit partir dans l'indifférence. Comme tout le monde.",
+[],
+0.3
+],
+[
+"p3",
+"Ce jour-là, la classe est étrangement calme.",
+[
+"calme"
+],
+0.3
+],
+[
+"p4",
+"Les élèves lui demandent de les suivre dans la cour.",
+[],
+0.3
+],
+[
+"p5",
+"Dans la cour : quarante ans d'anciens élèves.",
+[
+"anciens",
+"élèves"
+],
+0.3
+],
+[
+"p6",
+"Des médecins. Des boulangers. Des parents. Des grands-parents.",
+[],
+0.3
+],
+[
+"p7",
+"Chacun tient une ardoise. La phrase qu'elle lui a dite, un jour.",
+[],
+0.3
+],
+[
+"p8",
+"« Les fautes, c'est la preuve que tu essaies. »",
+[
+"essaies"
+],
+0.3
+],
+[
+"p9",
+"« Ton dessin, je le garde. »",
+[],
+0.3
+],
+[
+"p10",
+"« Tu n'es pas nul. Tu es pas encore. »",
+[
+"pas",
+"encore"
+],
+0.3
+],
+[
+"p11",
+"Elle ne peut plus parler.",
+[],
+0.3
+],
+[
+"p12",
+"Elle sonne la cloche. Une dernière fois.",
+[],
+0.3
+],
+[
+"p13",
+"Et tous ses élèves, petits et grands, se rangent en silence.",
+[],
+0.3
+],
+[
+"p14",
+"Deux par deux. Comme autrefois.",
+[
+"Comme",
+"autrefois"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

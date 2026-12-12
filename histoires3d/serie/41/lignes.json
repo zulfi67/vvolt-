@@ -1,0 +1,117 @@
+{
+"titre": "Le passager du covoiturage",
+"lignes": [
+[
+"p0",
+"Pendant tout le trajet, il y avait quelqu'un sur la banquette arrière.",
+[
+"quelqu'un"
+],
+0.3
+],
+[
+"p1",
+"Julie prend un covoiturage de nuit. Le conducteur est sympa. Il s'appelle Marc.",
+[],
+0.3
+],
+[
+"p2",
+"Ils parlent musique. Il rit fort. Tout va bien.",
+[],
+0.3
+],
+[
+"p3",
+"À la radio : un dangereux criminel vient de s'évader. Dans la région.",
+[],
+0.3
+],
+[
+"p4",
+"Signe distinctif : une cicatrice sur la main gauche.",
+[
+"cicatrice"
+],
+0.3
+],
+[
+"p5",
+"Julie jette un œil. Marc a une cicatrice. Sur la main gauche.",
+[
+"gauche"
+],
+0.3
+],
+[
+"p6",
+"Elle demande une pause. Station-service. Elle appelle la police.",
+[],
+0.3
+],
+[
+"p7",
+"Quand elle revient, Marc est livide.",
+[],
+0.3
+],
+[
+"p8",
+"« Il faut partir. Tout de suite. »",
+[
+"Tout",
+"de",
+"suite"
+],
+0.3
+],
+[
+"p9",
+"Il lui montre le rétroviseur.",
+[],
+0.3
+],
+[
+"p10",
+"La banquette arrière est vide.",
+[],
+0.3
+],
+[
+"p11",
+"Le troisième passager. Assis là depuis le départ. Silencieux. Disparu.",
+[
+"Disparu"
+],
+0.3
+],
+[
+"p12",
+"Sur le siège, il a laissé un mot : « Merci pour le trajet. »",
+[],
+0.3
+],
+[
+"p13",
+"Marc démarre en trombe. Ses mains tremblent.",
+[],
+0.3
+],
+[
+"p14",
+"Il murmure : « Ma cicatrice ? Un accident de cuisine. »",
+[
+"cuisine"
+],
+0.3
+],
+[
+"p15",
+"Au loin, sous les néons de la station, une silhouette les regarde partir.",
+[],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

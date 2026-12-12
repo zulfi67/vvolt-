@@ -1,0 +1,104 @@
+{
+"titre": "Le tatouage",
+"lignes": [
+[
+"p0",
+"Elle a 92 ans. Et elle veut un tatouage.",
+[
+"tatouage"
+],
+0.3
+],
+[
+"p1",
+"Le tatoueur croit à une blague. Elle est très sérieuse.",
+[],
+0.3
+],
+[
+"p2",
+"Elle relève sa manche. Sur son bras, un vieux numéro. Presque effacé.",
+[],
+0.3
+],
+[
+"p3",
+"Elle veut un nouveau numéro. Juste à côté.",
+[],
+0.3
+],
+[
+"p4",
+"Il recule. Il a compris d'où vient le premier. Il refuse.",
+[
+"refuse"
+],
+0.3
+],
+[
+"p5",
+"Elle explique, calmement. Le premier lui a été imposé. Elle avait douze ans.",
+[
+"imposé"
+],
+0.3
+],
+[
+"p6",
+"Le second, c'est une date. Son arrière-petite-fille. Née ce matin.",
+[],
+0.3
+],
+[
+"p7",
+"« Celui-là, c'est moi qui le choisis. »",
+[
+"choisis"
+],
+0.3
+],
+[
+"p8",
+"Le tatoueur prend sa machine. Ses mains tremblent.",
+[],
+0.3
+],
+[
+"p9",
+"Pendant une heure, elle lui raconte sa vie. Sans haine. Avec des blagues.",
+[],
+0.3
+],
+[
+"p10",
+"Quand il a fini, il pose sa machine.",
+[],
+0.3
+],
+[
+"p11",
+"Il refuse son argent. « Ce tatouage-là, c'est un honneur. »",
+[
+"honneur"
+],
+0.3
+],
+[
+"p12",
+"Dehors, elle regarde ses deux numéros.",
+[],
+0.3
+],
+[
+"p13",
+"Le passé… et tout ce qu'elle a construit malgré lui.",
+[
+"malgré",
+"lui"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

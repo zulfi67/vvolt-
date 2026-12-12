@@ -1,0 +1,115 @@
+{
+"titre": "La lettre de 2046",
+"lignes": [
+[
+"p0",
+"Nadia reçoit une lettre écrite de sa main. Datée de 2046.",
+[
+"2046"
+],
+0.3
+],
+[
+"p1",
+"Elle ne l'a jamais écrite. Pourtant, c'est bien son écriture.",
+[],
+0.3
+],
+[
+"p2",
+"« Demain, ne prends pas ta voiture. Prends le train de 8 h 14. Place 42. »",
+[
+"Place",
+"42"
+],
+0.3
+],
+[
+"p3",
+"Une blague ? Elle n'en dort pas de la nuit.",
+[],
+0.3
+],
+[
+"p4",
+"8 h 14. Elle est sur le quai.",
+[],
+0.3
+],
+[
+"p5",
+"Place 42. À côté d'elle, un homme lit son livre préféré.",
+[],
+0.3
+],
+[
+"p6",
+"Un livre que personne ne connaît. Tiré à cent exemplaires.",
+[
+"personne"
+],
+0.3
+],
+[
+"p7",
+"Ils discutent. Ils rient. Elle rate son arrêt. Puis le suivant.",
+[],
+0.3
+],
+[
+"p8",
+"Le soir, aux infos : un énorme carambolage.",
+[],
+0.3
+],
+[
+"p9",
+"Sur l'autoroute qu'elle prend chaque matin. À l'heure exacte.",
+[
+"chaque",
+"matin"
+],
+0.3
+],
+[
+"p10",
+"Elle relit la lettre. Il n'y a rien d'autre. Juste… la place 42.",
+[],
+0.3
+],
+[
+"p11",
+"Vingt ans plus tard.",
+[],
+0.3
+],
+[
+"p12",
+"Nadia s'installe à son bureau. Elle prend une feuille blanche.",
+[],
+0.3
+],
+[
+"p13",
+"Derrière elle, l'homme du train lui apporte un café. « Tu écris à qui ? »",
+[],
+0.3
+],
+[
+"p14",
+"Elle sourit : « À moi. »",
+[],
+0.3
+],
+[
+"p15",
+"« Pour qu'on se rencontre. »",
+[
+"rencontre"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

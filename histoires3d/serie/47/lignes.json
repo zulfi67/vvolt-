@@ -1,0 +1,111 @@
+{
+"titre": "Le dernier match",
+"lignes": [
+[
+"p0",
+"À 67 ans, ce gardien rejoue un dernier match.",
+[
+"dernier",
+"match"
+],
+0.3
+],
+[
+"p1",
+"Il gardait les buts du village. À la retraite depuis vingt ans.",
+[],
+0.3
+],
+[
+"p2",
+"Les jeunes se moquent de ses genoux. Et de son vieux maillot.",
+[],
+0.3
+],
+[
+"p3",
+"Dernière minute. Deux à un pour l'adversaire. Penalty.",
+[
+"Penalty"
+],
+0.3
+],
+[
+"p4",
+"Tout le stade retient son souffle.",
+[],
+0.3
+],
+[
+"p5",
+"Le tireur s'élance. Le vieux gardien plonge…",
+[
+"plonge"
+],
+0.3
+],
+[
+"p6",
+"… et il arrête le ballon !",
+[],
+0.3
+],
+[
+"p7",
+"Mais au lieu de dégager, il court.",
+[
+"court"
+],
+0.3
+],
+[
+"p8",
+"Ses genoux craquent. Le public hurle.",
+[],
+0.3
+],
+[
+"p9",
+"Il passe le ballon au petit Noé. Douze ans. Il ne l'a jamais touché de la saison.",
+[],
+0.3
+],
+[
+"p10",
+"Le gamin ferme les yeux. Et il tire.",
+[],
+0.3
+],
+[
+"p11",
+"But !",
+[
+"But",
+""
+],
+0.3
+],
+[
+"p12",
+"Deux partout. Le stade explose.",
+[],
+0.3
+],
+[
+"p13",
+"Le vieux gardien s'allonge dans l'herbe. À bout de souffle.",
+[],
+0.3
+],
+[
+"p14",
+"« Maintenant, je peux vraiment prendre ma retraite. »",
+[
+"retraite"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

@@ -1,0 +1,109 @@
+{
+"titre": "Les souvenirs en vente",
+"lignes": [
+[
+"p0",
+"Dans le futur, on peut vendre ses souvenirs. Elle a vendu tous les siens.",
+[
+"vendre",
+"ses",
+"souvenirs"
+],
+0.3
+],
+[
+"p1",
+"Jeanne a 78 ans. Plus un sou. Et le loyer tombe demain.",
+[],
+0.3
+],
+[
+"p2",
+"Alors elle vend ses souvenirs. Un par un.",
+[],
+0.3
+],
+[
+"p3",
+"Son premier baiser. L'Italie. La naissance de sa fille.",
+[],
+0.3
+],
+[
+"p4",
+"Aux enchères, un jeune homme riche les achète tous.",
+[
+"tous"
+],
+0.3
+],
+[
+"p5",
+"Jeanne ne se souvient plus de rien. Juste… d'un grand vide.",
+[],
+0.3
+],
+[
+"p6",
+"Un soir, on sonne à sa porte.",
+[],
+0.3
+],
+[
+"p7",
+"C'est le jeune homme. Il lui tend un petit appareil.",
+[],
+0.3
+],
+[
+"p8",
+"« Je les ai tous rachetés. Je n'en ai regardé aucun. »",
+[
+"aucun"
+],
+0.3
+],
+[
+"p9",
+"« Mais… pourquoi ? »",
+[],
+0.3
+],
+[
+"p10",
+"« Il y a trente ans, vous avez trouvé un petit garçon perdu. Seul, à un arrêt de bus. »",
+[],
+0.3
+],
+[
+"p11",
+"« Vous l'avez ramené chez sa mère. Ce petit garçon, c'était moi. »",
+[
+"moi"
+],
+0.3
+],
+[
+"p12",
+"Jeanne remet ses souvenirs dans sa tête. Un par un.",
+[],
+0.3
+],
+[
+"p13",
+"Le dernier qu'elle retrouve : un petit garçon qui pleure, à un arrêt de bus.",
+[],
+0.3
+],
+[
+"p14",
+"Elle ouvre les yeux. Et elle le reconnaît.",
+[
+"reconnaît"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

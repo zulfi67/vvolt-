@@ -1,0 +1,114 @@
+{
+"titre": "La voix sur le répondeur",
+"lignes": [
+[
+"p0",
+"Chaque soir, il appelait sa mère. Même après sa mort.",
+[
+"mort"
+],
+0.3
+],
+[
+"p1",
+"Depuis le décès de sa mère, Mehdi compose son ancien numéro.",
+[],
+0.3
+],
+[
+"p2",
+"Juste pour entendre sa voix. Sur le répondeur.",
+[],
+0.3
+],
+[
+"p3",
+"« Bonjour, c'est Samia. Laissez-moi un message. » Il ne dit rien. Il raccroche.",
+[],
+0.3
+],
+[
+"p4",
+"Un soir, quelqu'un décroche.",
+[
+"décroche"
+],
+0.3
+],
+[
+"p5",
+"Une inconnue. « Allô ? » Le numéro a été réattribué.",
+[],
+0.3
+],
+[
+"p6",
+"Mehdi bégaie. S'excuse. Raccroche.",
+[],
+0.3
+],
+[
+"p7",
+"Le lendemain, il rappelle. Sans y croire.",
+[],
+0.3
+],
+[
+"p8",
+"La femme a compris. Elle a enregistré une nouvelle annonce.",
+[],
+0.3
+],
+[
+"p9",
+"« Bonjour Mehdi. Ta maman serait fière de toi. »",
+[
+"fière"
+],
+0.3
+],
+[
+"p10",
+"Il rappelle le lendemain. Et le surlendemain. Ils finissent par discuter.",
+[],
+0.3
+],
+[
+"p11",
+"Elle s'appelle Odette. Elle a 70 ans. Elle vit seule.",
+[],
+0.3
+],
+[
+"p12",
+"Ses enfants ne l'appellent jamais.",
+[
+"jamais"
+],
+0.3
+],
+[
+"p13",
+"Le dimanche suivant, Mehdi sonne chez elle. Avec un gâteau.",
+[],
+0.3
+],
+[
+"p14",
+"Elle ouvre. Elle l'attendait déjà.",
+[],
+0.3
+],
+[
+"p15",
+"Sur la table, il y a deux tasses.",
+[
+"deux",
+"tasses"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

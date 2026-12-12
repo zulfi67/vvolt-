@@ -1,0 +1,110 @@
+{
+"titre": "L'objet perdu",
+"lignes": [
+[
+"p0",
+"Il existe une ville où finissent tous les objets perdus.",
+[
+"objets",
+"perdus"
+],
+0.3
+],
+[
+"p1",
+"Zoé a perdu son doudou. Elle le cherche partout. Même sous son lit.",
+[],
+0.3
+],
+[
+"p2",
+"Elle passe le bras… puis la tête… et elle tombe.",
+[
+"tombe"
+],
+0.3
+],
+[
+"p3",
+"Elle atterrit dans une ville immense. Faite de chaussettes, de clés et de parapluies.",
+[],
+0.3
+],
+[
+"p4",
+"Des montagnes de stylos. Des rivières de boutons.",
+[],
+0.3
+],
+[
+"p5",
+"Un vieux parapluie lui sert de guide.",
+[],
+0.3
+],
+[
+"p6",
+"Au bout de la rue, la mairie. Et dans le fauteuil du maire…",
+[],
+0.3
+],
+[
+"p7",
+"Son doudou. Il est devenu le maire de la ville.",
+[
+"maire"
+],
+0.3
+],
+[
+"p8",
+"« Zoé ? Tu es venue me chercher ? »",
+[],
+0.3
+],
+[
+"p9",
+"Il hésite. Ici, tout le monde le respecte. Là-bas, il n'est qu'un doudou.",
+[],
+0.3
+],
+[
+"p10",
+"Zoé s'approche. Et le serre très fort.",
+[],
+0.3
+],
+[
+"p11",
+"« Là-bas, tu n'es pas un doudou. Tu es mon doudou. »",
+[
+"mon"
+],
+0.3
+],
+[
+"p12",
+"Le lendemain matin, Zoé se réveille dans son lit.",
+[],
+0.3
+],
+[
+"p13",
+"Le doudou est là, sous son bras.",
+[],
+0.3
+],
+[
+"p14",
+"Avec une toute petite écharpe de maire.",
+[
+"écharpe",
+"de",
+"maire"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

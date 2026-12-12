@@ -1,0 +1,120 @@
+{
+"titre": "Le village où personne ne vieillit",
+"lignes": [
+[
+"p0",
+"Dans ce village, la doyenne a 112 ans. Elle en paraît quarante.",
+[
+"112",
+"ans"
+],
+0.3
+],
+[
+"p1",
+"Théo est journaliste. Il est venu vérifier une rumeur.",
+[],
+0.3
+],
+[
+"p2",
+"Ici, personne ne vieillit. Pas une ride. Pas un cheveu blanc.",
+[],
+0.3
+],
+[
+"p3",
+"La doyenne, Madeleine, l'aborde en souriant.",
+[],
+0.3
+],
+[
+"p4",
+"« Tu veux connaître le secret ? Suis-moi. »",
+[
+"secret"
+],
+0.3
+],
+[
+"p5",
+"Au fond d'une grotte : une source qui brille.",
+[],
+0.3
+],
+[
+"p6",
+"Théo en boit une gorgée. Il se sent… neuf.",
+[
+"neuf"
+],
+0.3
+],
+[
+"p7",
+"Il tient déjà son titre : « Le secret de la jeunesse éternelle ».",
+[],
+0.3
+],
+[
+"p8",
+"Madeleine l'arrête : « Viens d'abord voir le cimetière. »",
+[],
+0.3
+],
+[
+"p9",
+"Pas une seule tombe. Seulement des pierres… avec des dates de départ.",
+[
+"dates",
+"de",
+"départ"
+],
+0.3
+],
+[
+"p10",
+"« Ici, on ne meurt pas. On finit par s'ennuyer. »",
+[
+"ennuyer"
+],
+0.3
+],
+[
+"p11",
+"« Au bout de deux siècles, on monte au sommet. Et on ne redescend pas. »",
+[],
+0.3
+],
+[
+"p12",
+"Théo rentre chez lui. Il relit son article toute la nuit.",
+[],
+0.3
+],
+[
+"p13",
+"Puis il appuie sur Supprimer.",
+[
+"Supprimer"
+],
+0.3
+],
+[
+"p14",
+"Mais chaque année, il revient au village. Il boit à la source.",
+[],
+0.3
+],
+[
+"p15",
+"Et chaque année, il hésite un peu plus à rester.",
+[
+"rester"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

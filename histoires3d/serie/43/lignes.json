@@ -1,0 +1,122 @@
+{
+"titre": "La chambre 214",
+"lignes": [
+[
+"p0",
+"Dans cet hôtel, la chambre 214 est réservée chaque nuit. Sous un faux nom.",
+[
+"214"
+],
+0.3
+],
+[
+"p1",
+"Personne n'y entre jamais. Pourtant, chaque matin, le lit est défait.",
+[],
+0.3
+],
+[
+"p2",
+"Sofia, la réceptionniste, veut comprendre.",
+[],
+0.3
+],
+[
+"p3",
+"Une nuit, elle se cache dans le placard de la 214.",
+[],
+0.3
+],
+[
+"p4",
+"2 heures du matin. La porte s'ouvre.",
+[],
+0.3
+],
+[
+"p5",
+"C'est le directeur de l'hôtel.",
+[
+"directeur"
+],
+0.3
+],
+[
+"p6",
+"Épuisé, il s'allonge tout habillé.",
+[],
+0.3
+],
+[
+"p7",
+"Il appelle quelqu'un. Sa voix tremble.",
+[],
+0.3
+],
+[
+"p8",
+"« Je n'y arrive plus. Je fais semblant depuis des années. »",
+[
+"semblant"
+],
+0.3
+],
+[
+"p9",
+"Le placard grince. Sofia sort.",
+[],
+0.3
+],
+[
+"p10",
+"Il sursaute. Ils se regardent. Longtemps.",
+[],
+0.3
+],
+[
+"p11",
+"Elle ne dit rien. Elle s'assoit à côté de lui.",
+[],
+0.3
+],
+[
+"p12",
+"Et elle l'écoute. Jusqu'au matin.",
+[
+"matin"
+],
+0.3
+],
+[
+"p13",
+"Le lendemain, une affiche apparaît dans le hall.",
+[],
+0.3
+],
+[
+"p14",
+"« Besoin de parler ? Bureau ouvert à tous. »",
+[
+"",
+"Besoin",
+"de",
+"parler",
+"",
+"Bureau",
+"ouvert",
+"à",
+"tous",
+""
+],
+0.3
+],
+[
+"p15",
+"Depuis, la chambre 214 n'est plus jamais réservée.",
+[],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

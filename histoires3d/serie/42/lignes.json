@@ -1,0 +1,111 @@
+{
+"titre": "Le colis piégé",
+"lignes": [
+[
+"p0",
+"Ce colis fait tic-tac. Et le livreur n'a pas le droit de s'arrêter.",
+[
+"tic-tac"
+],
+0.3
+],
+[
+"p1",
+"Kevin, livreur. Une course de plus. Livraison en moins d'une heure.",
+[],
+0.3
+],
+[
+"p2",
+"Soudain, le carton se met à faire tic-tac.",
+[
+"tic-tac"
+],
+0.3
+],
+[
+"p3",
+"Une voix dans son oreillette : « Si tu t'arrêtes, le colis explose. »",
+[
+"explose"
+],
+0.3
+],
+[
+"p4",
+"Il traverse la ville. Il slalome. Il grille trois feux rouges.",
+[],
+0.3
+],
+[
+"p5",
+"Chaque fois qu'il ralentit, le tic-tac accélère.",
+[
+"accélère"
+],
+0.3
+],
+[
+"p6",
+"Adresse finale : un commissariat.",
+[
+"commissariat"
+],
+0.3
+],
+[
+"p7",
+"Il entre en courant. Il pose le colis sur le comptoir.",
+[],
+0.3
+],
+[
+"p8",
+"Les policiers se jettent au sol.",
+[],
+0.3
+],
+[
+"p9",
+"Le colis s'ouvre…",
+[],
+0.3
+],
+[
+"p10",
+"Dedans : un réveil, un gâteau… et un mot.",
+[],
+0.3
+],
+[
+"p11",
+"Le commissaire se relève. Rouge de honte.",
+[],
+0.3
+],
+[
+"p12",
+"C'est son fils. Il voulait lui faire une surprise. Avec un vrai suspense.",
+[
+"surprise"
+],
+0.3
+],
+[
+"p13",
+"Le livreur s'assoit par terre. Il respire enfin.",
+[],
+0.3
+],
+[
+"p14",
+"« Je prends ma journée. »",
+[
+"journée"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

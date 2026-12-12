@@ -1,0 +1,116 @@
+{
+"titre": "Le phare",
+"lignes": [
+[
+"p0",
+"Chaque nuit, ce gardien de phare reçoit un message en morse. Depuis la mer.",
+[
+"morse"
+],
+0.3
+],
+[
+"p1",
+"Gaspard vit seul ici depuis trente ans.",
+[],
+0.3
+],
+[
+"p2",
+"Une nuit, une lumière clignote au large. Court. Long. Court.",
+[],
+0.3
+],
+[
+"p3",
+"Il n'y a aucun bateau.",
+[
+"aucun",
+"bateau"
+],
+0.3
+],
+[
+"p4",
+"Il déchiffre le message : « Où est la lumière ? »",
+[],
+0.3
+],
+[
+"p5",
+"Il répond avec la lampe du phare : « Ici. »",
+[
+"Ici"
+],
+0.3
+],
+[
+"p6",
+"Chaque nuit, la lumière s'approche un peu plus.",
+[],
+0.3
+],
+[
+"p7",
+"Puis, une nuit, des dizaines de lueurs pâles sortent de l'eau.",
+[],
+0.3
+],
+[
+"p8",
+"Des marins d'autrefois. Perdus en mer depuis des siècles.",
+[
+"siècles"
+],
+0.3
+],
+[
+"p9",
+"Grâce au phare, ils ont enfin retrouvé le chemin.",
+[],
+0.3
+],
+[
+"p10",
+"Un à un, ils passent devant lui. Et ils le saluent.",
+[],
+0.3
+],
+[
+"p11",
+"Le dernier est un vieil homme. Il s'arrête devant Gaspard.",
+[],
+0.3
+],
+[
+"p12",
+"C'est son grand-père. Disparu en mer en 1952.",
+[
+"grand-père"
+],
+0.3
+],
+[
+"p13",
+"Le vieil homme pose une main sur son épaule.",
+[],
+0.3
+],
+[
+"p14",
+"Gaspard murmure : « Merci de m'avoir attendu. »",
+[
+"attendu"
+],
+0.3
+],
+[
+"p15",
+"Au matin, la mer est calme. Et pour la première fois, le phare peut s'éteindre.",
+[],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

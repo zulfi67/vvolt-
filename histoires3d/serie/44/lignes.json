@@ -1,0 +1,111 @@
+{
+"titre": "Le jeu télévisé",
+"lignes": [
+[
+"p0",
+"Dix questions sur sa propre vie. Pour un million.",
+[
+"un",
+"million"
+],
+0.3
+],
+[
+"p1",
+"Les premières questions sont faciles. Son prénom. Sa ville. Son premier chien.",
+[],
+0.3
+],
+[
+"p2",
+"Huit bonnes réponses. Le public est debout.",
+[],
+0.3
+],
+[
+"p3",
+"Question neuf.",
+[],
+0.3
+],
+[
+"p4",
+"« Qu'avez-vous fait le 3 août 2009 ? »",
+[
+"3",
+"août",
+"2009"
+],
+0.3
+],
+[
+"p5",
+"Il pâlit. « Vous avez dix secondes. »",
+[],
+0.3
+],
+[
+"p6",
+"Il pourrait mentir. Personne ne saurait.",
+[],
+0.3
+],
+[
+"p7",
+"Alors il avoue. Ce jour-là, il a laissé tomber son meilleur ami. Yanis.",
+[
+"Yanis"
+],
+0.3
+],
+[
+"p8",
+"Le public se tait.",
+[],
+0.3
+],
+[
+"p9",
+"Le rideau s'ouvre. Yanis apparaît sur le plateau.",
+[],
+0.3
+],
+[
+"p10",
+"« Je ne voulais pas l'argent. Je voulais juste que tu le dises. »",
+[
+"dises"
+],
+0.3
+],
+[
+"p11",
+"Le candidat a perdu le million.",
+[],
+0.3
+],
+[
+"p12",
+"Mais il serre Yanis dans ses bras. Et le public se lève.",
+[],
+0.3
+],
+[
+"p13",
+"Ce soir-là, ils sortent du studio ensemble.",
+[],
+0.3
+],
+[
+"p14",
+"Comme quand ils avaient quinze ans.",
+[
+"quinze",
+"ans"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

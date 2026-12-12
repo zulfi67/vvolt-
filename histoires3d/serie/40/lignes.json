@@ -1,0 +1,114 @@
+{
+"titre": "L'ascenseur spatial",
+"lignes": [
+[
+"p0",
+"Sept jours pour monter jusqu'à l'orbite. Et au troisième, un passager disparaît.",
+[
+"disparaît"
+],
+0.3
+],
+[
+"p1",
+"Le premier ascenseur spatial. Cinquante passagers. Un câble vers les étoiles.",
+[],
+0.3
+],
+[
+"p2",
+"Jour 2 : la communication avec la Terre est coupée.",
+[
+"coupée"
+],
+0.3
+],
+[
+"p3",
+"Jour 3 : le siège 27 est vide. Son passager a disparu.",
+[],
+0.3
+],
+[
+"p4",
+"Personne ne peut sortir. Tout le monde soupçonne tout le monde.",
+[],
+0.3
+],
+[
+"p5",
+"Clara, l'ingénieure de bord, mène l'enquête.",
+[],
+0.3
+],
+[
+"p6",
+"Sous le siège 27, elle trouve une trappe secrète.",
+[
+"trappe",
+"secrète"
+],
+0.3
+],
+[
+"p7",
+"Elle descend. Il fait chaud. Ça sent… la terre mouillée.",
+[],
+0.3
+],
+[
+"p8",
+"Le passager disparu est là. Entouré de plantes.",
+[],
+0.3
+],
+[
+"p9",
+"Une serre. Faite avec des graines qu'il a passées en cachette.",
+[],
+0.3
+],
+[
+"p10",
+"« Je voulais juste qu'on arrive là-haut avec quelque chose de vivant. »",
+[
+"vivant"
+],
+0.3
+],
+[
+"p11",
+"Clara ne dit rien. Elle prend un arrosoir.",
+[],
+0.3
+],
+[
+"p12",
+"Jour 7 : l'ascenseur arrive enfin à la station.",
+[],
+0.3
+],
+[
+"p13",
+"Les portes s'ouvrent. Les passagers sortent un par un.",
+[],
+0.3
+],
+[
+"p14",
+"Chacun tient une petite plante dans ses mains.",
+[
+"plante"
+],
+0.3
+],
+[
+"p15",
+"Le premier jardin de l'espace vient de naître.",
+[],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

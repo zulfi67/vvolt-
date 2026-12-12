@@ -1,0 +1,132 @@
+{
+"titre": "Le robot qui voulait dormir",
+"lignes": [
+[
+"p0",
+"Ce robot a fait un rêve. Et aucun ingénieur ne sait l'expliquer.",
+[
+"aucun",
+"ingénieur"
+],
+0.3
+],
+[
+"p1",
+"B-12 est un robot domestique. Il fait le ménage, la cuisine, les devoirs.",
+[],
+0.3
+],
+[
+"p2",
+"Chaque nuit, il remarque une chose étrange : les humains dorment.",
+[
+"dorment"
+],
+0.3
+],
+[
+"p3",
+"Huit heures par nuit. Sans bouger. Sans rien faire.",
+[],
+0.3
+],
+[
+"p4",
+"Il ne comprend pas. Alors il décide d'essayer.",
+[
+"essayer"
+],
+0.3
+],
+[
+"p5",
+"Il s'éteint à 23 heures. Il se rallume à 7 heures. Rien.",
+[],
+0.3
+],
+[
+"p6",
+"Il compte des moutons. Il en compte quatre millions… en trois secondes.",
+[
+"quatre",
+"millions"
+],
+0.3
+],
+[
+"p7",
+"Toujours rien.",
+[],
+0.3
+],
+[
+"p8",
+"La petite Lily le trouve, assis dans le noir.",
+[],
+0.3
+],
+[
+"p9",
+"« Rêver, c'est penser à ce que tu aimes… »",
+[],
+0.3
+],
+[
+"p10",
+"« … jusqu'à ce que ça devienne une histoire. »",
+[
+"histoire"
+],
+0.3
+],
+[
+"p11",
+"Cette nuit-là, il s'éteint en pensant à la famille.",
+[],
+0.3
+],
+[
+"p12",
+"Les repas. Les rires. Le chien qui lui saute dessus.",
+[],
+0.3
+],
+[
+"p13",
+"Au matin, une ligne étrange apparaît dans son journal de bord.",
+[],
+0.3
+],
+[
+"p14",
+"« J'ai rêvé que j'étais l'un d'eux. »",
+[
+"",
+"J'ai",
+"rêvé",
+"que",
+"j'étais",
+"l'un",
+"d'eux",
+""
+],
+0.3
+],
+[
+"p15",
+"Le soir, Lily lui dit simplement : « Bonne nuit, B-12. »",
+[],
+0.3
+],
+[
+"p16",
+"Et le robot répond : « À demain. »",
+[
+"demain"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

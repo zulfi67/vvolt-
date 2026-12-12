@@ -1,0 +1,118 @@
+{
+"titre": "Le clone du lundi",
+"lignes": [
+[
+"p0",
+"Arthur déteste les lundis. Alors il s'est payé un clone.",
+[
+"clone"
+],
+0.3
+],
+[
+"p1",
+"Le clone va au travail. Arthur dort. Le plan parfait.",
+[],
+0.3
+],
+[
+"p2",
+"Au bureau, le clone est ponctuel. Souriant. Efficace.",
+[],
+0.3
+],
+[
+"p3",
+"Au bout d'un mois, il est promu.",
+[
+"promu"
+],
+0.3
+],
+[
+"p4",
+"Il se fait des amis. Il raconte des blagues à la machine à café.",
+[],
+0.3
+],
+[
+"p5",
+"Et il sort avec Léa. La collègue qu'Arthur aime depuis cinq ans.",
+[
+"cinq",
+"ans"
+],
+0.3
+],
+[
+"p6",
+"Arthur craque. Lundi matin, il reprend sa place.",
+[],
+0.3
+],
+[
+"p7",
+"Léa le regarde de travers : « T'as changé, toi. »",
+[],
+0.3
+],
+[
+"p8",
+"« T'es moins sympa. »",
+[
+"sympa"
+],
+0.3
+],
+[
+"p9",
+"Arthur coince son clone près de l'ascenseur.",
+[],
+0.3
+],
+[
+"p10",
+"Le clone lui tend une carte de visite.",
+[],
+0.3
+],
+[
+"p11",
+"« Je connais un bon labo. Pour les mardis. »",
+[
+"mardis"
+],
+0.3
+],
+[
+"p12",
+"Arthur rentre chez lui. Abattu.",
+[],
+0.3
+],
+[
+"p13",
+"Il ouvre la porte. Quelqu'un est assis sur son canapé.",
+[],
+0.3
+],
+[
+"p14",
+"Un autre Arthur. En peignoir.",
+[
+"peignoir"
+],
+0.3
+],
+[
+"p15",
+"« Salut. C'est moi qui fais les mardis. »",
+[
+"mardis"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

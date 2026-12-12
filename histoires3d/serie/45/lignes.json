@@ -1,0 +1,122 @@
+{
+"titre": "Le chien de la gare",
+"lignes": [
+[
+"p0",
+"Chaque soir à 18 h 12, ce chien attend un train. Depuis deux ans.",
+[
+"18",
+"h",
+"12"
+],
+0.3
+],
+[
+"p1",
+"Il s'appelle Biscotte. Il attend son maître.",
+[],
+0.3
+],
+[
+"p2",
+"Son maître ne reviendra pas. Il est mort il y a deux ans.",
+[],
+0.3
+],
+[
+"p3",
+"Mais chaque soir, Biscotte revient. Et il regarde les portes.",
+[
+"portes"
+],
+0.3
+],
+[
+"p4",
+"Les voyageurs s'habituent à lui.",
+[],
+0.3
+],
+[
+"p5",
+"Une petite fille lui apporte des biscuits.",
+[],
+0.3
+],
+[
+"p6",
+"Un contrôleur lui garde un vieux coussin.",
+[],
+0.3
+],
+[
+"p7",
+"Un hiver, Biscotte tombe malade.",
+[
+"malade"
+],
+0.3
+],
+[
+"p8",
+"Toute la gare se mobilise. Collecte. Vétérinaire. Couvertures.",
+[],
+0.3
+],
+[
+"p9",
+"Trois semaines plus tard, il va mieux.",
+[],
+0.3
+],
+[
+"p10",
+"Et ce soir-là, il retourne sur le quai. À 18 h 12.",
+[
+"18",
+"h",
+"12"
+],
+0.3
+],
+[
+"p11",
+"Le train arrive. Les portes s'ouvrent.",
+[],
+0.3
+],
+[
+"p12",
+"Des dizaines de voyageurs descendent…",
+[],
+0.3
+],
+[
+"p13",
+"… et s'accroupissent tous pour lui dire bonjour.",
+[
+"bonjour"
+],
+0.3
+],
+[
+"p14",
+"Pour la première fois depuis deux ans, il ne regarde plus les portes.",
+[],
+0.3
+],
+[
+"p15",
+"Il regarde ceux qui sont là.",
+[
+"ceux",
+"qui",
+"sont",
+"là"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

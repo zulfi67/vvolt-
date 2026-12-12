@@ -1,0 +1,117 @@
+{
+"titre": "La planète silencieuse",
+"lignes": [
+[
+"p0",
+"Sur cette planète, le moindre bruit peut te tuer.",
+[
+"tuer"
+],
+0.3
+],
+[
+"p1",
+"La mission Ariane se pose sur une planète inconnue.",
+[],
+0.3
+],
+[
+"p2",
+"Dehors : aucun son. Ni vent. Ni écho. Rien.",
+[
+"Rien"
+],
+0.3
+],
+[
+"p3",
+"Ils ne peuvent plus se parler. Alors ils communiquent par gestes.",
+[],
+0.3
+],
+[
+"p4",
+"Par écrit. Par regards.",
+[],
+0.3
+],
+[
+"p5",
+"Peu à peu, ils se comprennent mieux qu'avant.",
+[
+"mieux",
+"qu'avant"
+],
+0.3
+],
+[
+"p6",
+"Mais ils ne sont pas seuls.",
+[],
+0.3
+],
+[
+"p7",
+"Des créatures vivent ici. Elles réagissent à la moindre vibration.",
+[
+"vibration"
+],
+0.3
+],
+[
+"p8",
+"Même celle d'un cœur qui bat trop vite.",
+[],
+0.3
+],
+[
+"p9",
+"Pour survivre, ils doivent rester calmes. Respirer lentement.",
+[],
+0.3
+],
+[
+"p10",
+"La créature passe. À un mètre. Puis elle s'éloigne.",
+[],
+0.3
+],
+[
+"p11",
+"De retour sur Terre, le bruit les assomme.",
+[
+"assomme"
+],
+0.3
+],
+[
+"p12",
+"Klaxons. Cris. Télés. Tout le monde parle. Personne n'écoute.",
+[],
+0.3
+],
+[
+"p13",
+"Le commandant rentre chez lui. Il sort dans son jardin.",
+[],
+0.3
+],
+[
+"p14",
+"Il ferme les yeux.",
+[],
+0.3
+],
+[
+"p15",
+"Et pour la première fois, il écoute vraiment le chant d'un merle.",
+[
+"écoute",
+"vraiment"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}
