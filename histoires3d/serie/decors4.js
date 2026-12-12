@@ -36,7 +36,7 @@ DECORS.quai = (O) => {
   bloc(train, 2.6, .5, .1, matLum(0xfff0c0, 2), 0, .9, 7.02, .02);
   return {
     slots: { banc: [-2.0, -1.5, Math.PI / 2, "assis", -.05], banc2: [-2.0, -.6, Math.PI / 2, "assis", -.05], quai: [.2, 1.2, Math.PI / 2, "debout"], quai2: [-.6, 2.4, Math.PI / 2, "debout"], bord: [1.2, -1.2, Math.PI / 2, "debout"], centre: [-.4, 3.5, Math.PI, "debout"], loin: [-.8, -12, 0, "debout"], porte: [1.5, 4.5, -Math.PI / 2, "debout"], horloge: [-.9, 2.2, Math.PI * .6, "debout"] },
-    cams: [[[-3.4, 2.0, 7.5], [1.0, 1.1, -3]], [[1.4, 1.6, 4.2], [-1.6, 1.0, -1.4]], [[-.6, 1.7, -7], [0, 1.2, 3]], [[-1.2, 4.6, 12], [1.5, .5, -6]]],
+    cams: [[[-3.4, 2.0, 7.5], [1.0, 1.1, -3]], [[1.4, 1.6, 4.2], [-1.6, 1.0, -1.4]], [[-.6, 1.7, -7], [0, 1.2, 3]], [[-1.6, 3.3, 11], [1.5, .6, -6]]],
     box: [-3.6, 5.5, -30, 30, .3, 4],
     amb: o => o.nuit ? AMB.nuitExt : o.soir ? AMB.soirExt : AMB.jourExt,
     maj(t, lt, o) {
@@ -118,7 +118,7 @@ DECORS.cour = (O) => {
   // muret et grille
   for (const s of [-1, 1]) stat(BOX(.4, 1, 24), matC("#c8c0b0", .9), O.x + s * 12, .5, O.z + 2);
   return {
-    slots: { centre: [0, 0, Math.PI, "debout"], porte: [0, -7, 0, "debout"], cloche: [1.6, -6.7, Math.PI, "debout"], inst: [0, -5.2, 0, "debout"], g1: [-2.4, -1, Math.PI, "debout"], g2: [-1.2, -1.4, Math.PI, "debout"], g3: [1.2, -1.4, Math.PI, "debout"], g4: [2.4, -1, Math.PI, "debout"], g5: [-1.8, .4, Math.PI, "debout"], g6: [1.8, .4, Math.PI, "debout"], marelle: [2, 3, Math.PI, "debout"] },
+    slots: { centre: [0, 0, Math.PI, "debout"], porte: [0, -7, 0, "debout"], cloche: [1.2, -6.5, 0, "debout"], inst: [0, -5.2, 0, "debout"], g1: [-2.4, -1, Math.PI, "debout"], g2: [-1.2, -1.4, Math.PI, "debout"], g3: [1.2, -1.4, Math.PI, "debout"], g4: [2.4, -1, Math.PI, "debout"], g5: [-1.8, .4, Math.PI, "debout"], g6: [1.8, .4, Math.PI, "debout"], marelle: [2, 3, Math.PI, "debout"] },
     cams: [[[0, 2.2, 7], [0, 1.4, -4]], [[-4, 1.8, -2], [1, 1.4, -5.5]], [[0, 1.6, -3.6], [0, 1.3, 1]], [[6, 5, 9], [-1, .5, -3]]],
     box: [-11, 11, -7, 30, .3, 20],
     amb: o => o.soir ? AMB.soirExt : AMB.jourExt,

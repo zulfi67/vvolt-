@@ -3,7 +3,7 @@ HISTOIRES = []
 FIN = ["FIN", "", 2.0]
 NUIT = dict(nuit=1)
 TEL = lambda **o: X("telephone", rx=-.3, **o)
-ECRAN = lambda txt, col="#40ff80", fond="#001008", w=1.5: X("led", txt=txt, w=w, h=.6, col=col, fond=fond, rx=0)
+ECRAN = lambda txt, col="#40ff80", fond="#001008", w=None: X("led", txt=txt, w=w or max(1.5, len(txt) * .24 + .3), h=.6, col=col, fond=fond, rx=0)
 
 # ---------- 28. La bibliothèque de minuit ----------
 ines = P3("brune", "noir", "long", 0x6a4a8a, 0x2a2a3a, "sweat", face="fille", lunettes=True)
@@ -16,7 +16,7 @@ HISTOIRES.append(H("28", "La bibliothèque de minuit", "mystere", dict(ines=ines
   L("Quand elle rouvre les yeux, il est <b>minuit</b>. Tout est éteint.", "bibliotheque", [A("ines", "table", "surpris")], c="gros:ines", mv="choc", o=MIN, son=["cloche"], g=["00:00", "", .2]),
   L("Les portes sont verrouillées. Personne ne répond.", "bibliotheque", [A("ines", "fond", "peur", "frappe")], c="moyen:ines", o=MIN, son=["coups3"]),
   L("Puis les livres se mettent à <b>chuchoter</b>.", "bibliotheque", [A("ines", "allee", "terreur")], c="large:0", o=dict(minuit=1, livres=1), son=["chuchote", ("chuchote", 1.2)]),
-  L("Au fond, une allée qu'elle n'avait jamais vue s'illumine.", "bibliotheque", [A("ines", "allee", "surpris", r=0)], c="dos:ines", o=dict(minuit=1, allee=1), son=["lumiere"]),
+  L("Au fond, une allée qu'elle n'avait jamais vue s'illumine.", "bibliotheque", [A("ines", "allee", "surpris", r=0)], c="large:0", o=dict(minuit=1, allee=1), son=["lumiere"]),
   L("Sur chaque livre, un nom. Et dedans… la <b>vie entière</b> de quelqu'un.", "fond", [], x=[LIV("Marc D.", ["Né en 1987", "Premier vélo à 6 ans", "Marié en 2015"])], c="insert", o=dict(couleur="#1a0e06"), son=["plume"]),
   L("Elle cherche. Longtemps. Puis elle trouve le sien.", "bibliotheque", [A("ines", "rayon", "surpris", "tient", obj="l")], x=[LIV("Inès", ["…"], id="l")], c="gros:ines", o=dict(minuit=1, allee=1)),
   L("Tout y est. Sa naissance. Ses chutes. Cette nuit, ici.", "fond", [], x=[LIV("Inès", ["Née un mardi", "Tombée du toboggan", "Ce soir : la bibliothèque"])], c="insert", mv="av", o=dict(couleur="#1a0e06")),
@@ -35,25 +35,25 @@ horl = vieux(peau="rosee", cheveux="blanc", coiffure="court", haut=0x3a2a1a, typ
 hugo = P3("claire", "brun", "meche", 0x4a5a6a, 0x2a2a3a, "costume")
 hugoV = P3("claire", "blanc", "meche", 0x4a5a6a, 0x2a2a3a, "costume")
 petite = enfant(peau="brune", cheveux="noir", coiffure="tresses", haut=0xe8b030, face="fille")
-BOC = [X("bocal", at=[-1.0 + i * .5, 1.08, -.75], lueur=1) for i in range(5)]
+BOC = [X("bocal", at=[-1.0 + i * .5, 1.08, -.75], lueur=0x8ad8ff) for i in range(5)]
 HISTOIRES.append(H("29", "L'horloger", "mystere", dict(horl=horl, hugo=hugo, hugoV=hugoV, petite=petite), [
-  L("Cet horloger répare ta montre gratuitement. Le prix ? <b>Une minute de ta vie</b>.", "boutique", [A("horl", "derriere", "sourire")], c="moyen:horl", son=["tic", ("tic", .5), ("tic", 1)]),
+  L("Cet horloger répare ta montre gratuitement. Le prix ? <b>Une minute de ta vie</b>.", "boutique", [A("horl", "derriere", "sourire")], c="moyen:horl", o=dict(type="horloger"), son=["tic", ("tic", .5), ("tic", 1)]),
   L("Dans une petite ville, sa boutique ne désemplit jamais.", "rueJour", [A("hugo", "trottoir", "sourire", "marche", va="passage")], c="large:0"),
   L("Une minute ? Franchement, qui s'en soucie ?", "rueJour", [A("hugo", "centre", "rire", "rit")], c="gros:hugo", son=["rire"]),
-  L("Hugo, 25 ans, apporte sa montre cassée. Une minute.", "boutique", [A("hugo", "client", "sourire"), A("horl", "derriere", "sourire", "tient", obj="m")], x=[X("montre", id="m", anime="aiguilles")], c="deux:hugo:horl", son=["tic"]),
-  L("La semaine suivante, il revient. Dix minutes. Pour son téléphone.", "boutique", [A("hugo", "client", "sourire", "tient", obj="t"), A("horl", "derriere", "neutre")], x=[TEL(id="t", heure="10 min")], c="moyen:hugo"),
-  L("Puis une heure. Puis une journée. Il revient <b>chaque semaine</b>.", "boutique", [A("hugo", "client", "rire")], c="gros:hugo", mv="tourne", son=["tic", ("tic", .5), ("tic", 1), ("tic", 1.5)]),
+  L("Hugo, 25 ans, apporte sa montre cassée. Une minute.", "boutique", [A("hugo", "client", "sourire"), A("horl", "derriere", "sourire", "tient", obj="m")], x=[X("montre", id="m", anime="aiguilles")], c="deux:hugo:horl", o=dict(type="horloger"), son=["tic"]),
+  L("La semaine suivante, il revient. Dix minutes. Pour son téléphone.", "boutique", [A("hugo", "client", "sourire", "tient", obj="t"), A("horl", "derriere", "neutre")], x=[TEL(id="t", heure="10 min")], c="moyen:hugo", o=dict(type="horloger")),
+  L("Puis une heure. Puis une journée. Il revient <b>chaque semaine</b>.", "boutique", [A("hugo", "client", "rire")], c="gros:hugo", o=dict(type="horloger"), mv="tourne", son=["tic", ("tic", .5), ("tic", 1), ("tic", 1.5)]),
   L("Un matin, ses amis ne le reconnaissent plus.", "rueJour", [A("hugoV", "centre", "surpris")], c="moyen:hugoV"),
   L("Il a des <b>cheveux blancs</b>. Il a 25 ans.", "rueJour", [A("hugoV", "centre", "terreur", "visage")], c="gros:hugoV", mv="choc", son=["frappe"]),
-  L("Il déboule dans la boutique : « Rendez-moi mon temps ! »", "boutique", [A("hugoV", "client", "colere", "poings", "parle"), A("horl", "derriere", "triste")], c="deux:hugoV:horl", son=["porte"]),
-  L("Sans un mot, l'horloger soulève un rideau. Derrière : des dizaines de <b>bocaux</b>.", "boutique", [A("horl", "derriere", "neutre", "pointe")], x=BOC, c="large:0", son=["lumiere"]),
-  L("Dans chacun, une petite lumière qui pulse. Du temps.", "fond", [], x=[X("bocal", lueur=1)], c="insert", mv="av", o=dict(couleur="#120c06"), son=["coeur"]),
-  L("« Je ne vole personne. Je le garde… pour ceux qui en manquent. »", "boutique", [A("horl", "derriere", "triste", "parle")], x=BOC, c="gros:horl"),
-  L("La porte s'ouvre. Une petite fille entre. Très pâle.", "boutique", [A("petite", "entree", "triste")], c="moyen:petite", son=["cloche"]),
-  L("L'horloger ouvre un bocal. Et le lui tend.", "boutique", [A("horl", "derriere", "sourire", "tient", obj="b"), A("petite", "client", "triste")], x=[X("bocal", id="b", lueur=1)], c="deux:horl:petite", son=["lumiere"]),
-  L("La lumière l'enveloppe. Elle reprend des <b>couleurs</b>.", "boutique", [A("petite", "client", "sourire", "bras")], c="gros:petite", fx=["coeurs"], son=["cristal"]),
-  L("Hugo regarde ses mains ridées.", "boutique", [A("hugoV", "entree", "triste")], c="gros:hugoV"),
-  L("Et pour la première fois… il ne regrette <b>rien</b>.", "boutique", [A("hugoV", "entree", "sourire"), A("petite", "client", "sourire", "salue")], c="moyen:hugoV", son=["tic"]),
+  L("Il déboule dans la boutique : « Rendez-moi mon temps ! »", "boutique", [A("hugoV", "client", "colere", "poings", "parle"), A("horl", "derriere", "triste")], c="deux:hugoV:horl", o=dict(type="horloger"), son=["porte"]),
+  L("Sans un mot, l'horloger soulève un rideau. Derrière : des dizaines de <b>bocaux</b>.", "boutique", [A("horl", "derriere", "neutre", "pointe")], c="large:0", o=dict(type="bocaux"), son=["lumiere"]),
+  L("Dans chacun, une petite lumière qui pulse. Du temps.", "fond", [], x=[X("bocal", lueur=0x8ad8ff)], c="insert", mv="av", o=dict(couleur="#120c06"), son=["coeur"]),
+  L("« Je ne vole personne. Je le garde… pour ceux qui en manquent. »", "boutique", [A("horl", "derriere", "triste", "parle")], c="gros:horl", o=dict(type="bocaux")),
+  L("La porte s'ouvre. Une petite fille entre. Très pâle.", "boutique", [A("petite", "entree", "triste")], c="moyen:petite", o=dict(type="bocaux"), son=["cloche"]),
+  L("L'horloger ouvre un bocal. Et le lui tend.", "boutique", [A("horl", "derriere", "sourire", "tient", obj="b"), A("petite", "client", "triste")], x=[X("bocal", id="b", lueur=0x8ad8ff)], c="deux:horl:petite", o=dict(type="bocaux"), son=["lumiere"]),
+  L("La lumière l'enveloppe. Elle reprend des <b>couleurs</b>.", "boutique", [A("petite", "client", "sourire", "bras")], c="gros:petite", o=dict(type="bocaux"), fx=["coeurs"], son=["cristal"]),
+  L("Hugo regarde ses mains ridées.", "boutique", [A("hugoV", "entree", "triste")], c="gros:hugoV", o=dict(type="bocaux")),
+  L("Et pour la première fois… il ne regrette <b>rien</b>.", "boutique", [A("hugoV", "entree", "sourire"), A("petite", "client", "sourire", "salue")], c="moyen:hugoV", o=dict(type="bocaux"), son=["tic"]),
 ], fin=FIN))
 
 # ---------- 30. La lettre de 2046 ----------
@@ -71,7 +71,7 @@ HISTOIRES.append(H("30", "La lettre de 2046", "mystere", dict(nadia=nadia, homme
   L("8 h 14. Elle est sur le quai.", "gare", [A("nadia", "quai", "surpris")], c="large:0", o=dict(heure=[8, 14], train=[0, 1, 0, .9]), son=["sifflet"]),
   L("Place 42. À côté d'elle, un homme lit son livre préféré.", "train", [A("nadia", "place", "neutre"), A("homme", "voisin", "sourire", "lit", obj="b")], x=[X("livre", id="b", titre="Les Îles", txt=["…"])], c="deux:nadia:homme"),
   L("Un livre que <b>personne</b> ne connaît. Tiré à cent exemplaires.", "train", [A("homme", "voisin", "sourire", "lit", obj="b")], x=[X("livre", id="b", titre="Les Îles", txt=["…"])], c="gros:homme"),
-  L("Ils discutent. Ils rient. Elle rate son arrêt. Puis le suivant.", "train", [A("nadia", "place", "rire", "rit"), A("homme", "voisin", "rire", "rit")], c=["deux:nadia:homme", "gros:nadia"], son=["rire"]),
+  L("Ils discutent. Ils rient. Elle rate son arrêt. Puis le suivant.", "train", [A("nadia", "place", "rire", "rit"), A("homme", "voisin", "rire", "rit")], c="large:1", son=["rire"]),
   L("Le soir, aux infos : un énorme carambolage.", "salonG", [A("nadia", "canape", "peur")], c="moyen:nadia", o=dict(soir=1), son=["montee"]),
   L("Sur l'autoroute qu'elle prend <b>chaque matin</b>. À l'heure exacte.", "salonG", [A("nadia", "canape", "terreur", "mains")], c="gros:nadia", mv="choc", o=dict(soir=1), son=["frappe"]),
   L("Elle relit la lettre. Il n'y a rien d'autre. Juste… la place 42.", "salonG", [A("nadia", "canape", "triste", "lit", obj="l")], x=[X("lettre", id="l", titre="2046", txt=["…"])], c="moyen:nadia", o=dict(soir=1)),
@@ -91,11 +91,11 @@ HISTOIRES.append(H("31", "Le village où personne ne vieillit", "mystere", dict(
   L("Ici, personne ne vieillit. Pas une ride. Pas un cheveu blanc.", "rueJour", [A("theo", "centre", "surpris")], c="moyen:theo"),
   L("La doyenne, Madeleine, l'aborde en souriant.", "rueJour", [A("mado", "trottoir", "sourire", "parle", r="vers:theo"), A("theo", "centre", "surpris", r="vers:mado")], c="deux:mado:theo"),
   L("« Tu veux connaître le <b>secret</b> ? Suis-moi. »", "rueJour", [A("mado", "trottoir", "moque", "parle")], c="gros:mado"),
-  L("Au fond d'une grotte : une source qui brille.", "grotte", [A("mado", "a", "sourire"), A("theo", "b", "surpris")], c="large:0", o=dict(eau=.2, lum=1.2), son=["lumiere"]),
+  L("Au fond d'une grotte : une source qui brille.", "grotte", [A("mado", "a", "sourire"), A("theo", "b", "surpris")], c="large:1", o=dict(eau=.2, lum=1.2), son=["lumiere"]),
   L("Théo en boit une gorgée. Il se sent… <b>neuf</b>.", "grotte", [A("theo", "b", "sourire", "penche")], c="moyen:theo", o=dict(eau=.2, lum=1.2), son=["splash"]),
   L("Il tient déjà son titre : « Le secret de la jeunesse éternelle ».", "grotte", [A("theo", "b", "rire", "tient", obj="t")], x=[TEL(id="t", txt="SCOOP")], c="gros:theo", o=dict(eau=.2, lum=1.2)),
   L("Madeleine l'arrête : « Viens d'abord voir le cimetière. »", "rueJour", [A("mado", "centre", "severe", "parle")], c="gros:mado"),
-  L("Pas une seule tombe. Seulement des pierres… avec des <b>dates de départ</b>.", "foret", [A("theo", "sentier", "surpris")], c="large:0", o=dict(croix=1, brume=1), son=["souffle"]),
+  L("Pas une seule tombe. Seulement des pierres… avec des <b>dates de départ</b>.", "foret", [A("theo", "sentier", "surpris")], c="large:0", o=dict(croix=1, soir=1), fx=["brume"], son=["souffle"]),
   L("« Ici, on ne meurt pas. On finit par s'<b>ennuyer</b>. »", "rueJour", [A("mado", "centre", "triste", "parle")], c="tgros:mado"),
   L("« Au bout de deux siècles, on monte au sommet. Et on ne redescend pas. »", "montagne", [], c="large:0", fx=["neige"], son=["souffle"]),
   L("Théo rentre chez lui. Il relit son article toute la nuit.", "bureau", [A("theo", "poste2", "fatigue")], c="moyen:theo", o=dict(vacille=.2)),
@@ -110,14 +110,14 @@ petitF = enfant(peau="mate", cheveux="noir", coiffure="court", haut=0xe8a030)
 HISTOIRES.append(H("32", "Le jeu vidéo", "mystere", dict(rayan=rayan, frere=petitF), [
   L("Ce jeu vidéo connaissait <b>son avenir</b>. Jusqu'au dernier niveau.", "fond", [], x=[ECRAN("NIVEAU FINAL", col="#ff4060", fond="#140008")], c="insert", mv="choc", o=dict(couleur="#0a0e14"), son=["glitch"]),
   L("Rayan trouve une vieille console dans un vide-grenier. Deux euros.", "rueJour", [A("rayan", "trottoir", "sourire", "tient", obj="c")], x=[X("console", id="c", heure="2 €")], c="moyen:rayan", son=["oiseaux"]),
-  L("Le soir, il la branche. Le héros du jeu porte <b>son prénom</b>.", "chambreEnfant", [A("rayan", "litAssis", "surpris", "tient", obj="c")], x=[X("console", id="c", txt="RAYAN")], c="gros:rayan", o=NUIT, son=["bip"]),
+  L("Le soir, il la branche. Le héros du jeu porte <b>son prénom</b>.", "chambreEnfant", [A("rayan", "litAssis", "surpris", "tient", obj="c")], x=[X("console", id="c", txt="RAYAN")], c="moyen:rayan", o=NUIT, son=["bip"]),
   L("Il a son visage. Sa coiffure. Son sweat bleu.", "fond", [], x=[ECRAN("RAYAN", col="#40e0ff", fond="#000a14")], c="insert", mv="av", o=dict(couleur="#0a0e14"), son=["bip", ("bip", .4)]),
   L("Le jeu reproduit sa maison. Sa rue. Son lycée.", "chambreEnfant", [A("rayan", "litAssis", "peur", "tient", obj="c")], x=[X("console", id="c", txt="NIVEAU 2")], c="moyen:rayan", o=NUIT),
   L("Et chaque soir, il montre ce qui va arriver <b>le lendemain</b>.", "fond", [], x=[ECRAN("DEMAIN", col="#ffd040", fond="#140e00")], c="insert", o=dict(couleur="#0a0e14"), son=["glitch"]),
   L("Il évite une chute dans l'escalier. Une dispute. Un contrôle surprise.", "ecole", [A("rayan", "eleve2", "rire")], c="large:0", son=["craie"]),
   L("En un mois, il devient le <b>roi du lycée</b>.", "cour", [A("rayan", "centre", "rire", "bras")], c="contre:rayan", son=["applaudir"]),
-  L("Un soir, un nouveau niveau apparaît.", "chambreEnfant", [A("rayan", "litAssis", "neutre", "tient", obj="c")], x=[X("console", id="c", txt="???")], c="gros:rayan", o=NUIT, son=["bip"]),
-  L("<b>« Niveau final — Demain. »</b>", "fond", [], x=[ECRAN("FINAL : DEMAIN", col="#ff4060", fond="#140008", w=1.8)], c="insert", mv="choc", o=dict(couleur="#0a0e14"), son=["frappe"]),
+  L("Un soir, un nouveau niveau apparaît.", "chambreEnfant", [A("rayan", "litAssis", "neutre", "tient", obj="c")], x=[X("console", id="c", txt="???")], c="moyen:rayan", o=NUIT, son=["bip"]),
+  L("<b>« Niveau final — Demain. »</b>", "fond", [], x=[ECRAN("FINAL : DEMAIN", col="#ff4060", fond="#140008")], c="insert", mv="choc", o=dict(couleur="#0a0e14"), son=["frappe"]),
   L("Son personnage traverse la rue. L'écran devient noir. <b>Game over.</b>", "fond", [], x=[ECRAN("GAME OVER", col="#ff2030", fond="#000000")], c="insert", o=dict(couleur="#000000"), son=["glitch", ("gong", .8)]),
   L("Le lendemain, il refuse de sortir. Il ne quitte plus son lit.", "chambreEnfant", [A("rayan", "litAssis", "peur", "tremble")], c="moyen:rayan"),
   L("À 8 heures, un cri dehors. Son petit frère court vers la route.", "rueJour", [A("frere", "trottoir", "rire", "court", va=[-.4, 4.4, 1.57])], c="large:0", son=["rire"]),
@@ -161,9 +161,9 @@ HISTOIRES.append(H("34", "L'objet perdu", "mystere", dict(zoe=zoe, doudou=doudou
   L("Des montagnes de stylos. Des rivières de boutons.", "desert", [A("zoe", "marche", "surpris", "marche")], c="large:0", o=dict(soir=1)),
   L("Un vieux parapluie lui sert de guide.", "rueJour", [A("zoe", "trottoir", "sourire", "marche", va="passage")], c="moyen:zoe", o=dict(soir=1), son=["pas"]),
   L("Au bout de la rue, la mairie. Et dans le fauteuil du maire…", "mairie", [A("zoe", "porte", "surpris")], c="large:0"),
-  L("Son doudou. Il est devenu le <b>maire</b> de la ville.", "mairie", [A("doudou", "maire", "neutre")], c="moyen:doudou", mv="choc", son=["fanfare"]),
-  L("« Zoé ? Tu es venue me chercher ? »", "mairie", [A("doudou", "maire", "neutre"), A("zoe", "centre", "joie", r="vers:doudou")], c="deux:zoe:doudou"),
-  L("Il hésite. Ici, tout le monde le respecte. Là-bas, il n'est qu'un doudou.", "mairie", [A("doudou", "maire", "neutre")], c="gros:doudou"),
+  L("Son doudou. Il est devenu le <b>maire</b> de la ville.", "mairie", [A("doudou", [0, -2.65, 0, "debout", .98], "neutre")], c="moyen:doudou", mv="choc", son=["fanfare"]),
+  L("« Zoé ? Tu es venue me chercher ? »", "mairie", [A("doudou", [0, -2.65, 0, "debout", .98], "neutre"), A("zoe", "centre", "joie", r="vers:doudou")], c="deux:zoe:doudou"),
+  L("Il hésite. Ici, tout le monde le respecte. Là-bas, il n'est qu'un doudou.", "mairie", [A("doudou", [0, -2.65, 0, "debout", .98], "neutre")], c="gros:doudou"),
   L("Zoé s'approche. Et le serre très fort.", "mairie", [A("zoe", "centre", "sourire", "bras")], c="gros:zoe", son=["coeur"]),
   L("« Là-bas, tu n'es pas un doudou. Tu es <b>mon</b> doudou. »", "mairie", [A("zoe", "centre", "sourire", "parle")], c="tgros:zoe"),
   L("Le lendemain matin, Zoé se réveille dans son lit.", "chambreEnfant", [A("zoe", "litCouche", "ferme")], c="large:0", son=["oiseaux"]),

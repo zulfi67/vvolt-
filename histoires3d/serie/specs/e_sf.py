@@ -3,7 +3,7 @@ HISTOIRES = []
 FIN = ["FIN", "", 2.0]
 NUIT = dict(nuit=1)
 TEL = lambda **o: X("telephone", rx=-.3, **o)
-ECRAN = lambda txt, col="#40e0ff", fond="#000a14", w=1.5: X("led", txt=txt, w=w, h=.6, col=col, fond=fond, rx=0)
+ECRAN = lambda txt, col="#40e0ff", fond="#000a14", w=None: X("led", txt=txt, w=w or max(1.5, len(txt) * .24 + .3), h=.6, col=col, fond=fond, rx=0)
 PLANTES = [X("plante", at=[x, 0, z], k=1.4) for x, z in [(-1.8, -1.6), (1.8, -1.6), (-1.9, 1.2), (1.9, 1.4), (-.6, -2.2), (.7, -2.2)]]
 
 # ---------- 35. Le robot qui voulait dormir ----------
@@ -24,7 +24,7 @@ HISTOIRES.append(H("35", "Le robot qui voulait dormir", "sf", dict(robot=robot, 
   L("« Rêver, c'est penser à ce que tu aimes… »", "chambreEnfant", [A("lily", "litAssis", "sourire", "parle")], c="gros:lily", o=NUIT),
   L("« … jusqu'à ce que ça devienne une <b>histoire</b>. »", "chambreEnfant", [A("lily", "litAssis", "sourire", "parle")], c="tgros:lily", o=NUIT, son=["lumiere"]),
   L("Cette nuit-là, il s'éteint en pensant à la famille.", "salonG", [A("robot", "canape", "ferme")], c="moyen:robot", mv="av", o=SN, son=["lumiere"]),
-  L("Les repas. Les rires. Le chien qui lui saute dessus.", "jardin", [A("robot", "pelouse", "rire", "bras"), A("lily", "allee", "rire", "saute"), A("chien", [.6, 1.2, 3.14, "debout"], "content", "saute")], c="large:0", fx=["sepia"], son=["aboie", ("rire", .6)]),
+  L("Les repas. Les rires. Le chien qui lui saute dessus.", "jardin", [A("robot", "pelouse", "rire", "bras"), A("lily", "allee", "rire", "saute"), A("chien", [.6, 1.2, 3.14, "debout"], "content", "saute")], c="pied:robot", fx=["sepia"], son=["aboie", ("rire", .6)]),
   L("Au matin, une ligne étrange apparaît dans son journal de bord.", "fond", [], x=[ECRAN("JOURNAL : 3 h 12")], c="insert", o=dict(couleur="#0a1420"), son=["bip"]),
   L("<b>« J'ai rêvé que j'étais l'un d'eux. »</b>", "fond", [], x=[X("lettre", titre="JOURNAL B-12", txt=["3 h 12 :", "J'ai rêvé que", "j'étais l'un d'eux."])], c="insert", mv="av", o=dict(couleur="#0a1420"), son=["cristal"]),
   L("Le soir, Lily lui dit simplement : « Bonne nuit, B-12. »", "chambreEnfant", [A("lily", "litCouche", "sourire"), A("robot", "bord", "sourire")], c="large:0", o=NUIT),
@@ -110,14 +110,14 @@ riche = P3("brune", "noir", "gomina", 0x1a1a24, 0x1a1a24, "costume")
 garcon = enfant(peau="brune", cheveux="noir", coiffure="court", haut=0x3a8ac8)
 SL = dict(lampe=.6, soir=1)
 HISTOIRES.append(H("39", "Les souvenirs en vente", "sf", dict(dame=jeanne, riche=riche, gar=garcon), [
-  L("Dans le futur, on peut <b>vendre ses souvenirs</b>. Elle a vendu tous les siens.", "fond", [], x=[X("bocal", lueur=1)], c="insert", mv="av", o=dict(couleur="#14101a"), son=["cristal"]),
+  L("Dans le futur, on peut <b>vendre ses souvenirs</b>. Elle a vendu tous les siens.", "fond", [], x=[X("bocal", lueur=0x8ad8ff)], c="insert", mv="av", o=dict(couleur="#14101a"), son=["cristal"]),
   L("Jeanne a 78 ans. Plus un sou. Et le loyer tombe demain.", "salonG", [A("dame", "canape", "triste")], c="moyen:dame", o=SL),
   L("Alors elle vend ses souvenirs. Un par un.", "vaisseau", [A("dame", "centre", "triste")], c="large:0", son=["bip"]),
   L("Son premier baiser. L'Italie. La naissance de sa fille.", "fond", [], x=[X("photo")], c="insert", mv="av", o=dict(couleur="#14101a"), fx=["sepia"]),
   L("Aux enchères, un jeune homme riche les achète <b>tous</b>.", "studio", [A("riche", "scene", "severe")], c="moyen:riche", o=dict(ecran="VENDU"), son=["frappe", ("applaudir", .3)]),
   L("Jeanne ne se souvient plus de rien. Juste… d'un grand vide.", "salonG", [A("dame", "canape", "triste")], c="gros:dame", o=SL),
   L("Un soir, on sonne à sa porte.", "salonG", [A("dame", "canape", "surpris")], c="large:0", o=SL, son=["cloche"]),
-  L("C'est le jeune homme. Il lui tend un petit appareil.", "salonG", [A("riche", "entree", "sourire", "tient", obj="b"), A("dame", "centre", "surpris", r="vers:riche")], x=[X("bocal", id="b", lueur=1)], c="deux:riche:dame", o=SL),
+  L("C'est le jeune homme. Il lui tend un petit appareil.", "salonG", [A("riche", "entree", "sourire", "tient", obj="b"), A("dame", "centre", "surpris", r="vers:riche")], x=[X("bocal", id="b", lueur=0x8ad8ff)], c="deux:riche:dame", o=SL),
   L("« Je les ai tous rachetés. Je n'en ai regardé <b>aucun</b>. »", "salonG", [A("riche", "entree", "sourire", "parle")], c="gros:riche", o=SL),
   L("« Mais… pourquoi ? »", "salonG", [A("dame", "centre", "surpris", "parle")], c="gros:dame", o=SL),
   L("« Il y a trente ans, vous avez trouvé un petit garçon perdu. Seul, à un arrêt de bus. »", "rueJour", [A("gar", "trottoir", "pleure")], c="moyen:gar", o=dict(soir=1), fx=["sepia"]),

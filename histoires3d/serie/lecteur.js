@@ -30,7 +30,7 @@ for (const [id, c] of Object.entries(SPEC.cast)) {
   if (o.casquetteCoul) { o.coiffure = "casquette"; o.cheveux2 = o.casquetteCoul; }
   const p = new Perso(o);
   if (o.sansVisage) p.vis.visible = false;
-  if (o.transparent) p.g.traverse(m => { if (m.isMesh) { m.material = m.material.clone(); m.material.transparent = true; m.material.opacity = .62; m.material.depthWrite = false; if (m.material.emissive) { m.material.emissive.set(0x6a7aff); m.material.emissiveIntensity = .35; } m.castShadow = false; } });
+  if (o.transparent) p.g.traverse(m => { if (m.isMesh) { const fx = mm => { mm = mm.clone(); mm.transparent = true; mm.opacity = .62; mm.depthWrite = false; if (mm.emissive) { mm.emissive.set(0x6a7aff); mm.emissiveIntensity = .35; } return mm; }; m.material = Array.isArray(m.material) ? m.material.map(fx) : fx(m.material); m.castShadow = false; } });
   if (o.yeuxNoirs) { const y = new THREE.Group(); p.tp.add(y); for (const x of [-.1, .1]) { const e = new THREE.Mesh(new THREE.PlaneGeometry(.1, .12), new THREE.MeshBasicMaterial({ color: 0 })); e.position.set(x, .33, .304); y.add(e); } p.yeuxNoirsG = y; }
   ACT[id] = { type: "perso", obj: p, h: 1.91 * (o.taille || 1), sansVisage: o.sansVisage };
 }
