@@ -27,3 +27,27 @@ python3 -m http.server 8766        # depuis histoires3d/
 ffmpeg -framerate 30 -i f%05d.jpg -i bande.wav -c:v libx264 -crf 23 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest sortie.mp4
 ```
 La mention « Voix générée par IA » est affichée en bas de chaque vidéo.
+
+## Série : les 50 histoires en 3D (`serie/`)
+Les 50 histoires courtes de la série 2D refaites en 3D, dans le même style (une vidéo verticale d'environ 61 s par histoire, accroche dès la première phrase, bruitages moins forts).
+
+- `serie/specs/*.py` : les histoires écrites en Python, une liste de plans par histoire.
+  - `a_horreur.py` : 01 à 10
+  - `b_survie.py` : 11 à 18
+  - `c_drole.py` : 19 à 27
+  - `d_mystere.py` : 28 à 34
+  - `e_sf.py` : 35 à 40
+  - `f_thriller_emotion.py` : 41 à 50
+- Chaque plan s'écrit `L(texte, décor, acteurs, c=caméra, o=options du décor, x=objets, son=bruitages)`. Dans le texte, `<b>mot</b>` s'affiche en jaune.
+- `serie/lecteur.js` : lit le `spec.js` d'une histoire et joue les plans (caméras automatiques, sous-titres, effets).
+- `serie/decors*.js` : les décors (bus, chambre, escalier, toits inondés, forêt, téléphérique, centre commercial, mer, bunker, désert, grotte, voiture, parc, bureau, rue, mairie, studio, bibliothèque, phare, salle de classe, vaisseau, quai de gare, stade, cour d'école…).
+- `serie/objets.js` : les objets (téléphone, lettres, panneaux lumineux, montre, bocal…).
+- `serie/son_serie.py` : musique et bruitages de la série.
+
+Fabriquer une histoire de la série :
+```
+python3 serie/fabrique.py /tmp/travail 28          # spec.js, index.html, voix, minutage, bande son
+python3 -m http.server 8766                         # depuis histoires3d/
+# puis capturer serie/28/index.html image par image (30 i/s) et encoder avec ffmpeg comme ci-dessus
+```
+Les vidéos de la série finies sont dans `rendus/serie/`.

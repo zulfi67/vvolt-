@@ -18,7 +18,7 @@ export function texEcran(o) {
   // écran de téléphone : heure, appel, messages, texte
   return tex(toile(360, 720, (g, w, h) => {
     const d = g.createLinearGradient(0, 0, 0, h); d.addColorStop(0, o.fond || "#1a2240"); d.addColorStop(1, o.fond2 || "#05060c"); g.fillStyle = d; g.fillRect(0, 0, w, h);
-    if (o.heure) { texte(g, o.heure, w / 2, 150, 110, "#fff", "center", 400, "system-ui, sans-serif"); }
+    if (o.heure) { g.font = `400 110px system-ui, sans-serif`; const tH = Math.min(110, 110 * 320 / Math.max(1, g.measureText(o.heure).width)); texte(g, o.heure, w / 2, 150, tH, "#fff", "center", 400, "system-ui, sans-serif"); }
     if (o.appel) { texte(g, "Appel entrant", w / 2, 300, 30, "rgba(255,255,255,.7)", "center", 500, "system-ui, sans-serif"); lignes(g, o.appel, w / 2, 350, 320, 40, "#fff", 1.2, "system-ui, sans-serif", 700);
       g.fillStyle = "#e83a3a"; g.beginPath(); g.arc(100, 600, 42, 0, 7); g.fill(); g.fillStyle = "#2ac85a"; g.beginPath(); g.arc(260, 600, 42, 0, 7); g.fill(); }
     if (o.msgs) { let y = o.heure ? 260 : 80; texte(g, o.groupe || "", w / 2, y - 30, 26, "#9ab", "center", 700, "system-ui, sans-serif");

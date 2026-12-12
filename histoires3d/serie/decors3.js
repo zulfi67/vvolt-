@@ -26,27 +26,27 @@ function facade(x, z, w, h, ry, coul, toitC = "#8a3a2a", vitrine = null, nuit = 
 
 // ===== voiture (intérieur, route qui défile) =====
 DECORS.voiture = (O) => {
-  const car = matC("#2a2a30", .7), siege = matC("#3a3a44", .8);
-  stat(BOX(1.8, .1, 2.6), car, O.x, .3, O.z);
-  for (const x of [-.42, .42]) { bloc(scene, .55, .18, .55, siege, O.x + x, .5, O.z, .06); bloc(scene, .55, .75, .14, siege, O.x + x, .95, O.z - .3, .06); bloc(scene, .3, .18, .1, siege, O.x + x, 1.42, O.z - .33, .04); }
-  bloc(scene, 1.4, .6, .14, siege, O.x, .8, O.z - 1.15, .05);
-  bloc(scene, 1.8, .4, .6, matC("#1e1e22", .6), O.x, .95, O.z + .95, .08);
-  const vol = new THREE.Mesh(new THREE.TorusGeometry(.18, .025, 8, 24), MAT.noir); vol.position.set(O.x - .42, 1.08, O.z + .62); vol.rotation.x = -.5; scene.add(vol);
-  const gps = new THREE.Mesh(new THREE.PlaneGeometry(.26, .17), new THREE.MeshBasicMaterial({ map: texPanneau("GPS", "#0a1a2a", "#4af0ff", 256, 170, 70), toneMapped: false })); gps.position.set(O.x, 1.22, O.z + .74); gps.rotation.x = -.35; gps.rotation.y = Math.PI; scene.add(gps);
-  bloc(scene, .3, .2, .05, MAT.noir, O.x, 1.22, O.z + .76, .02);
-  const vitre = new THREE.MeshStandardMaterial({ color: 0x9ab8d0, transparent: true, opacity: .18, roughness: .05 });
-  for (const s of [-1, 1]) { stat(BOX(.06, .5, 2.2), car, O.x + s * .9, .55, O.z); mur(new THREE.PlaneGeometry(2.0, .55), vitre, O.x + s * .9, 1.2, O.z, s * Math.PI / 2); stat(BOX(.06, .08, 2.2), car, O.x + s * .9, 1.5, O.z); }
-  stat(BOX(1.8, .06, 2.2), car, O.x, 1.55, O.z);
-  for (const z of [-1.05, 1.0]) for (const s of [-1, 1]) stat(BOX(.08, .7, .08), car, O.x + s * .86, 1.2, O.z + z);
+  const car = matC("#b02a30", .45, .2), siege = matC("#3a3a44", .8);
+  stat(BOX(2.5, .12, 3.6), car, O.x, .3, O.z - .2);
+  for (const x of [-.55, .55]) { bloc(scene, .62, .18, .6, siege, O.x + x, .5, O.z, .06); bloc(scene, .62, .8, .16, siege, O.x + x, .95, O.z - .34, .06); bloc(scene, .34, .2, .12, siege, O.x + x, 1.45, O.z - .37, .04); }
+  bloc(scene, 1.9, .7, .2, siege, O.x, .8, O.z - 1.5, .05);
+  bloc(scene, 2.5, .5, .7, matC("#1e1e22", .6), O.x, .85, O.z + 1.15, .08);
+  bloc(scene, 2.5, .35, 1.2, car, O.x, .55, O.z + 2.0, .1);
+  const vol = new THREE.Mesh(new THREE.TorusGeometry(.2, .03, 8, 24), MAT.noir); vol.position.set(O.x - .55, 1.18, O.z + .72); vol.rotation.x = -.5; scene.add(vol);
+  const gps = new THREE.Mesh(new THREE.PlaneGeometry(.34, .22), new THREE.MeshBasicMaterial({ map: texPanneau("GPS", "#0a1a2a", "#4af0ff", 256, 170, 70), toneMapped: false })); gps.position.set(O.x, 1.3, O.z + .84); gps.rotation.set(.3, Math.PI, 0, "YXZ"); scene.add(gps);
+  const vitre = new THREE.MeshStandardMaterial({ color: 0x9ab8d0, transparent: true, opacity: .14, roughness: .05, side: THREE.DoubleSide });
+  for (const s of [-1, 1]) { stat(BOX(.1, .55, 3.4), car, O.x + s * 1.2, .6, O.z - .2); stat(BOX(.06, .06, .5), MAT.noir, O.x + s * 1.2, 1.32, O.z + 1.4); }
+  const pb = new THREE.Mesh(new THREE.PlaneGeometry(2.3, .45), vitre); pb.position.set(O.x, 1.32, O.z + 1.45); pb.rotation.x = -.45; scene.add(pb);
+  stat(BOX(2.3, .05, .05), MAT.noir, O.x, 1.53, O.z + 1.36);
   // route et paysage qui défilent
   stat(BOX(8, .02, 400), matC("#3a3a3e", .9), O.x, 0, O.z); stat(BOX(400, .01, 400), matC("#5a8a3a", .95), O.x, -.02, O.z);
   const tirets = []; for (let i = 0; i < 30; i++) { const d = new THREE.Mesh(BOX(.12, .02, 1.6), matC("#f0f0f0", .6)); scene.add(d); tirets.push(d); }
   const arbres = []; for (let i = 0; i < 24; i++) { const a = new THREE.Group(); scene.add(a); bloc(a, .3, 2, .3, MAT.boisF, 0, 1, 0, .05); bloc(a, 2, 2, 2, matC(i % 2 ? "#3a7a3a" : "#4a8a3a", .85), 0, 2.8, 0, .4); a.userData.x = (i % 2 ? 1 : -1) * (6 + hash(i) * 8); arbres.push(a); }
   const lac = new THREE.Mesh(new THREE.CircleGeometry(30, 32).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: 0x3a7ab0, roughness: .1, metalness: .3 })); lac.position.set(O.x + 12, .03, O.z + 40); scene.add(lac);
   return {
-    slots: { conducteur: [-.42, 0, 0, "assis", .32], passager: [.42, 0, 0, "assis", .32], arriere: [-.3, -1.0, 0, "assis", .32] },
-    cams: [[[.3, 1.3, 1.0], [-.42, 1.15, 0]], [[0, 1.35, -1.2], [0, 1.0, 3]], [[0, 1.3, .3], [0, 1.2, .74]], [[-3.5, 1.8, 4], [0, .8, 0]]],
-    box: [-.8, .8, -1.1, .9, .5, 1.5],
+    slots: { conducteur: [-.55, 0, 0, "assis", .32], passager: [.55, 0, 0, "assis", .32], arriere: [-.4, -1.35, 0, "assis", .32] },
+    cams: [[[1.6, 2.2, 3.4], [-.4, 1.3, 0]], [[.4, 2.3, -2.6], [-.2, 1.2, 2.5]], [[.25, 1.75, .25], [0, 1.25, .88]], [[-4.5, 2.4, 5.5], [0, .9, 0]]],
+    box: [-3.5, 3.5, -4, 4.5, .6, 4],
     amb: o => o.nuit ? AMB.nuitExt : o.soir ? AMB.soirExt : AMB.jourExt,
     maj(t, lt, o) {
       const v = o.arret ? 0 : (o.vitesse ?? 14);
@@ -54,7 +54,7 @@ DECORS.voiture = (O) => {
       arbres.forEach((a, i) => { const z = ((i * 9 - t * v) % 216 + 216) % 216 - 70; a.position.set(O.x + a.userData.x, 0, O.z + z); });
       lac.visible = !!o.lac;
       if (o.gps) gps.material.map = texCache("gps" + o.gps, () => texPanneau(o.gps, "#0a1a2a", o.gpsC || "#4af0ff", 256, 170, o.gps.length > 6 ? 30 : 60));
-      lumiere(L(O, 0, 1.2, .7), o.gpsC ? 0xff6080 : 0x4af0ff, o.gps ? 1.2 : .3, 2);
+      lumiere(L(O, 0, 1.4, .7), o.gpsC ? 0xff6080 : 0x4af0ff, o.gps ? 1.2 : .3, 2);
     },
   };
 };

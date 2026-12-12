@@ -269,7 +269,7 @@ DECORS.maison = (O) => {
 
 // ===== ascenseur avec miroir (la pièce reflétée est construite derrière le miroir) =====
 DECORS.ascenseur = (O) => {
-  const W = 1.7, D = 1.7, H = 2.4, MZ = -D / 2;
+  const W = 2.0, D = 2.4, H = 2.4, MZ = -1.2;
   const metal = matC("#a8acb4", .35, .7), solM = matC("#3a3a40", .8);
   for (const s of [1, -1]) {   // s=1 : cabine réelle (z > MZ) ; s=-1 : reflet
     const zc = MZ + s * D / 2;
@@ -289,13 +289,13 @@ DECORS.ascenseur = (O) => {
   const ecranR = ecran.clone(); ecranR.position.z = O.z + MZ - D + .01; ecranR.rotation.y = 0; ecranR.scale.x = -1; scene.add(ecranR);
   return {
     miroirZ: MZ,
-    slots: { centre: [0, .1, Math.PI, "debout"], devant: [0, -.3, Math.PI, "debout"], porte: [0, .55, 0, "debout"] },
-    cams: [[[.55, 1.75, .78], [-.15, 1.4, -1.6]], [[-.6, 1.5, .8], [.2, 1.3, -1.4]], [[0, 2.2, .82], [0, .8, -1.2]]],
-    box: [-.75, .75, -.6, .8, .5, 2.3],
+    slots: { centre: [0, .3, Math.PI, "debout"], devant: [0, -.3, Math.PI, "debout"], porte: [0, .8, 0, "debout"] },
+    cams: [[[.7, 1.75, 1.0], [-.15, 1.4, -2.2]], [[-.75, 1.5, 1.0], [.2, 1.3, -2]], [[0, 2.1, .95], [0, .8, -1.4]]],
+    box: [-.9, .9, -1.1, 1.1, .5, 2.3],
     amb: () => AMB.nuitInt,
     maj(t, lt, o) {
       if (o.etage !== undefined) { const m = texCache("et" + o.etage, () => texPanneau(String(o.etage), "#080808", "#ff3020", 256, 170, 140)); ecran.material.map = m; ecranR.material.map = m; }
-      const k = vacille(t, o.vacille); lumiere(L(O, 0, 2.2, .1), 0xe8f0ff, 5 * k, 5); lumiere(L(O, 0, 2.2, MZ - D / 2), 0xe8f0ff, 5 * k, 5);
+      const k = vacille(t, o.vacille); lumiere(L(O, 0, 2.2, .3), 0xe8f0ff, 5 * k, 5); lumiere(L(O, 0, 2.2, MZ - D / 2), 0xe8f0ff, 5 * k, 5);
     },
   };
 };

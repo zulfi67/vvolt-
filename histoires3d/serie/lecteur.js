@@ -6,6 +6,7 @@ import {
 import { DECORS, ALIAS, AMB } from "./decors.js";
 import "./decors2.js";
 import "./decors3.js";
+import "./decors4.js";
 import { Animal, ombre, objet, texEcran, texPapier, texPanneau, majTexture } from "./objets.js";
 
 const SPEC = window.SPEC;
@@ -162,6 +163,19 @@ function autour(pl, F, p) {
   return p;
 }
 function acteurCam(pl, id, lt, d) { const a = pl.a.find(b => b.p === id); if (!a) return null; return a.miroir ? mirroir(pl, pl.a.find(b => b.p === a.miroir), lt - (a.retard || 0), d, pl.dec.miroirZ) : etatActeur(pl, a, lt, d); }
+function cache(pl, lt, d, moi, F, p) {
+  for (const b of pl.a) { if (b.p === moi || b.miroir || b.cache) continue; const e = acteurCam(pl, b.p, lt, d); if (!e) continue;
+    const ax = p.x - F.x, az = p.z - F.z, L2 = ax * ax + az * az || 1; const t = ((e.x - F.x) * ax + (e.z - F.z) * az) / L2; if (t < .08 || t > 1.02) continue;
+    const yy = F.y + (p.y - F.y) * t; if (yy > e.tete.y + .45 || yy < e.tete.y - e.h) continue;
+    const dx = F.x + ax * t - e.x, dz = F.z + az * t - e.z; if (dx * dx + dz * dz < .5 * .5) return true; }
+  return false;
+}
+function degage(pl, lt, d, moi, F, p) {
+  if (!cache(pl, lt, d, moi, F, p)) return p;
+  const vx = p.x - F.x, vz = p.z - F.z;
+  for (const a of [.4, -.4, .8, -.8, 1.2, -1.2, 1.6, -1.6]) { const [x2, z2] = rot(vx, vz, a); const q = V(F.x + x2, p.y, F.z + z2); if ((!pl.dec.box || dedans(pl, q)) && !cache(pl, lt, d, moi, F, q)) return q; }
+  return p;
+}
 function specCam(pl, c, lt, d, u, idx) {
   if (typeof c === "object" && !Array.isArray(c)) {
     const O = pl.dec.O, k = doux(u); const p0 = V(...c.p).add(O), l0 = V(...c.l).add(O), p1 = c.p1 ? V(...c.p1).add(O) : p0.clone().lerp(l0, .12), l1 = c.l1 ? V(...c.l1).add(O) : l0;
@@ -186,7 +200,8 @@ function specCam(pl, c, lt, d, u, idx) {
     const ob = (A1 ? pl.objs.find(x => x.id === A1 || x.n === A1) : pl.objs[0]); if (!ob) return specCam(pl, "large", lt, d, u, idx);
     const pos = posObjet(pl, ob, lt); const n = V(0, 0, 1).applyEuler(new THREE.Euler(ob.rx ?? -.35, ob.ry ?? 0, 0, "YXZ"));
     const tai = ({ telephone: .5, led: 1.25, panneau: 1.25, lettre: .85, contrat: .85, enveloppe: .85, livre: 1.25, ardoise: .9, photo: .95, montre: .45, talkie: .55, colis: 1.2, console: .7, bague: .3, badge: .55, carte: .55, boussole: .45, gourde: .55, ballon: .6, bocal: .6, plante: .5, cloche: .5 })[ob.n] || .7;
-    const dd = tai * (ob.k || 1) * push * (ob.zoom || 1);
+    const tai2 = (ob.n === "led" || ob.n === "panneau") && ob.w ? Math.max(tai, ob.w * 2.7) : tai;
+    const dd = tai2 * (ob.k || 1) * push * (ob.zoom || 1);
     const [nx, nz] = rot(n.x, n.z, orb * .6);
     return { p: V(pos.x + nx * dd, pos.y + n.y * dd + .02, pos.z + nz * dd), l: pos.clone().add(V(0, -.03 * dd, 0)), fov: 40, roll: (ob.roll || 0) };
   }
@@ -196,7 +211,7 @@ function specCam(pl, c, lt, d, u, idx) {
   const deca = (dist, a, y, ly, fv) => { const [x2, z2] = rot(fx, fz, a); fov = fv ?? fov; return { p: V(F.x + x2 * dist, F.y + y, F.z + z2 * dist), l: V(F.x, F.y + ly, F.z) }; };
   switch (type) {
     case "gros": ({ p, l } = deca(2.5 * push * (.6 + .4 * h / 1.91), side * .42 + orb, .02, -.25, 40)); break;
-    case "tgros": ({ p, l } = deca(1.75 * push * (.65 + .35 * h / 1.91), side * .25 + orb, 0, -.12, 40)); break;
+    case "tgros": ({ p, l } = deca(2.1 * push * (.65 + .35 * h / 1.91), side * .25 + orb, 0, -.12, 40)); break;
     case "moyen": ({ p, l } = deca(4.0 * push, side * .5 + orb, -.25, -.6, 42)); break;
     case "pied": ({ p, l } = deca(6.2 * push, side * .45 + orb, -.4, -1.0, 44)); break;
     case "dos": ({ p, l } = deca(3.0 * push, Math.PI + side * .4 + orb, .45, -.15, 46)); l = V(F.x + fx * 3, F.y - .3, F.z + fz * 3); break;
@@ -205,7 +220,7 @@ function specCam(pl, c, lt, d, u, idx) {
     case "pov": p = V(F.x + fx * .2, F.y + .05, F.z + fz * .2); l = V(F.x + fx * 3, F.y - .25 + (pl.povY || 0), F.z + fz * 3); if (pl.povVers) { const b = acteurCam(pl, pl.povVers, lt, d); if (b) l = b.tete.clone().add(V(0, -.2, 0)); } break;
     case "epaule": case "deux": {
       const e2 = acteurCam(pl, A2, lt, d) || e; const G2 = e2.tete;
-      if (type === "epaule") { const dir = G2.clone().sub(F).setY(0).normalize(), lat = V(-dir.z, 0, dir.x).multiplyScalar(side * .42); p = F.clone().addScaledVector(dir, -1.35 * push).add(lat).add(V(0, .12, 0)); l = G2.clone().add(V(0, -.18, 0)); fov = 40; }
+      if (type === "epaule") { const dir = G2.clone().sub(F).setY(0).normalize(), lat = V(-dir.z, 0, dir.x).multiplyScalar(side * .9); p = F.clone().addScaledVector(dir, -1.5 * push).add(lat).add(V(0, .12, 0)); l = G2.clone().add(V(0, -.18, 0)); fov = 40; }
       else { const m = F.clone().lerp(G2, .5), ab = G2.clone().sub(F).setY(0), L2 = ab.length() || 1, n = V(-ab.z, 0, ab.x).normalize(); const moy = V(fx + Math.sin(e2.ry), 0, fz + Math.cos(e2.ry)); if (n.dot(moy) < 0) n.negate(); const dist = Math.max(3.2, L2 * 1.3 + 2.4) * push; const [x2, z2] = rot(n.x, n.z, orb); p = V(m.x + x2 * dist, m.y - .1, m.z + z2 * dist); l = V(m.x, m.y - .35, m.z); fov = 44; }
       break;
     }
@@ -214,6 +229,7 @@ function specCam(pl, c, lt, d, u, idx) {
   }
   if (mv === "monte") p.y += lerp(-.3, .4, k);
   if (type !== "pov" && type !== "epaule") p = autour(pl, F, p);
+  if (type !== "pov" && type !== "epaule" && type !== "deux") p = degage(pl, lt, d, A1, F, p);
   // si le décor force la caméra à se rapprocher, on ouvre l'objectif pour garder le même cadrage
   const voulu = p.distanceTo(l), pb = borne(pl, p), reel = Math.max(.3, pb.distanceTo(l));
   if (type !== "pov" && reel < voulu * .97) fov = Math.min(78, 2 * THREE.MathUtils.radToDeg(Math.atan(Math.tan(THREE.MathUtils.degToRad(fov / 2)) * voulu / reel)));

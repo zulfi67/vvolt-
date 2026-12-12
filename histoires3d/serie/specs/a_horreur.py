@@ -9,27 +9,27 @@ SIEGES = [(-.98, -2.7), (-.5, -2.7), (.5, -2.7), (-.98, -1.55), (.5, -1.55), (.9
 OMB = {f"o{i}": OMBRE(taille=.92 + (i % 3) * .05) for i in range(len(SIEGES))}
 def ombres(vers=None, n=len(SIEGES)):
     return [A(f"o{i}", [x, z, 0, "assis", -.08], "neutre", **({"r": "vers:lea"} if vers else {})) for i, (x, z) in enumerate(SIEGES[:n])]
-LED = dict(p=[.3, 1.55, 3.9], l=[.45, 2.06, 5.9], p1=[.38, 1.7, 4.4], f=36)
-DEST = dict(p=[-.4, 1.55, 3.9], l=[-.55, 2.06, 5.9], p1=[-.5, 1.7, 4.4], f=36)
+LED = dict(p=[.75, 1.65, 4.4], l=[.45, 2.06, 5.9], p1=[.65, 1.75, 4.75], f=40)
+DEST = dict(p=[-.85, 1.65, 4.4], l=[-.55, 2.06, 5.9], p1=[-.75, 1.75, 4.75], f=40)
 N = dict(nuit=1)
 HISTOIRES.append(H("01", "Le dernier passager", "horreur", dict(lea=lea, chauf=chauf, sv=sv, **OMB), [
   L("Ne prends jamais le <b>dernier bus</b> de nuit. Jamais.", "bus", [A("lea", "place", "neutre", "bas"), A("chauf", "chauffeur")], c="large:0", o=dict(N, compteur="1 / 40")),
   L("Ce soir-là, Léa rentre tard. Elle monte, s'assoit au fond.", "bus", [A("lea", "place", "neutre", "gauche"), A("chauf", "chauffeur")], c=["large:1", "gros:lea"], o=dict(N, compteur="1 / 40")),
   L("Elle est seule. Juste elle… et le <b>chauffeur</b>.", "bus", [A("lea", "place", "neutre"), A("chauf", "chauffeur")], c="large:2", o=dict(N, compteur="1 / 40")),
   L("À chaque arrêt, les portes s'ouvrent… mais <b>personne</b> ne monte.", "bus", [A("lea", "place", "surpris", "droite")], c="large:3", o=dict(N, compteur="3 / 40", vacille=1), son=["grince", ("grince", 2.2)]),
-  L("Pourtant, le compteur de passagers <b>augmente</b>.", "bus", [], c=LED, o=dict(N, compteur="12 / 40"), son=["bip", ("bip", .8), ("bip", 1.6)]),
-  L("Douze. Vingt. Vingt-sept.", "bus", [], c=LED, mv="choc", o=dict(N, compteur="27 / 40"), son=["bip", ("bip", .7), ("bip", 1.4)]),
+  L("Pourtant, le compteur de passagers <b>augmente</b>.", "fond", [], x=[X("led", txt="12 / 40", w=1.5, h=.55, col="#ffb020", rx=0)], c="insert", o=dict(couleur="#06060a"), son=["bip", ("bip", .8), ("bip", 1.6)]),
+  L("Douze. Vingt. Vingt-sept.", "fond", [], x=[X("led", txt="27 / 40", w=1.5, h=.55, col="#ffb020", rx=0)], c="insert", mv="choc", o=dict(couleur="#06060a"), son=["bip", ("bip", .7), ("bip", 1.4)]),
   L("Elle sent un poids s'asseoir <b>à côté</b> d'elle.", "bus", [A("lea", "place", "peur", "gauche")], c="gros:lea", cote=-1, o=dict(N, compteur="27 / 40", vacille=1), fx=["sombre"], son=["souffle", ("coeur", .3, 6)]),
   L("Le siège s'enfonce. Mais il n'y a <b>personne</b>.", "bus", [A("lea", "place", "peur", "gauche", "tremble")], c=dict(p=[.2, 1.5, .9], l=[.5, .6, -.4], p1=[.3, 1.35, .6], f=42), o=dict(N, compteur="30 / 40"), fx=["froid"], son=["craquement"]),
   L("Puis un <b>souffle froid</b> contre son oreille.", "bus", [A("lea", "place", "terreur", "tremble")], c="tgros:lea", cote=-1, o=dict(N, compteur="33 / 40"), fx=["froid"], son=["chuchote"]),
   L("Elle bondit dans l'allée : « Arrêtez le bus ! »", "bus", [A("lea", "allee", "terreur", "parle", r=3.14)], c=dict(p=[0, 1.6, -2.4], l=[0, 1.5, .4], p1=[0, 1.6, -1.6], f=42), mv="choc", o=dict(N, compteur="38 / 40"), son=["whoosh"]),
-  L("Le chauffeur se tourne <b>lentement</b>…", "bus", [A("sv", "chauffeur", "neutre", "tourne", r=3.14, tDe=.1)], c={"p": [.2, 1.75, 3.6], "l": [-.78, 1.75, 5.1], "p1": [.0, 1.75, 4.0], "f": 40}, o=dict(N, vacille=1), son=["grince"]),
+  L("Le chauffeur se tourne <b>lentement</b>…", "bus", [A("sv", "chauffeur", "neutre", "tourne", r=3.14, tDe=.1)], c="moyen:sv", o=dict(N, vacille=1), son=["grince"]),
   L("Il n'a <b>pas de visage</b>.", "bus", [A("sv", "chauffeur", "neutre", r=3.14)], c="moyen:sv", mv="choc", o=dict(N, vacille=1), fx=["sombre"], son=["frappe"]),
-  L("« Impossible. Le bus est <b>complet</b>. »", "bus", [A("lea", "allee", "terreur", "tremble", r=0, dz=1.4), A("sv", "chauffeur", "neutre", "parle", r=3.14)], c="epaule:lea:sv", o=N, fx=["rouge"], son=["chuchote"]),
-  L("Le compteur affiche <b>40 sur 40</b>.", "bus", [], c=LED, o=dict(N, compteur="40 / 40"), son=["montee"]),
+  L("« Impossible. Le bus est <b>complet</b>. »", "bus", [A("lea", "allee", "terreur", "tremble", r=0, dz=1.4), A("sv", "chauffeur", "neutre", "parle", r=3.14)], c=["gros:lea", "moyen:sv"], o=N, fx=["rouge"], son=["chuchote"]),
+  L("Le compteur affiche <b>40 sur 40</b>.", "fond", [], x=[X("led", txt="40 / 40", w=1.5, h=.55, col="#ffb020", rx=0)], c="insert", o=dict(couleur="#06060a"), son=["montee"]),
   L("Dans la vitre, Léa voit enfin les <b>autres passagers</b>.", "bus", [A("lea", "allee", "peur", r=3.14)] + ombres(), c=["gros:lea", "large:0"], o=dict(N, vacille=1), fx=["froid", "sombre"], son=["chuchote"]),
   L("Tous <b>trempés</b>. Tous tournés vers elle.", "bus", [A("lea", "allee", "terreur", "tremble", r=3.14)] + ombres(True), c="large:2", mv="rec", o=N, fx=["pluie", "froid"], son=["montee", ("frappe", 1.6)]),
-  L("Sur le panneau, la destination change.", "bus", [], c=DEST, o=dict(N, ligne="TERMINUS : LÉA"), fx=["glitch"], son=["glitch", ("frappe", .6)]),
+  L("Sur le panneau, la destination change.", "fond", [], x=[X("led", txt="TERMINUS : LÉA", w=2.6, h=.42, col="#ff3b2f", rx=0)], c="insert", o=dict(couleur="#06060a"), fx=["glitch"], son=["glitch", ("frappe", .6)]),
   L("Ce bus ne s'arrêtera <b>plus jamais</b>.", "bus", [A("lea", "allee", "terreur", "visage", r=3.14)] + ombres(True), c="large:0", mv="rec", o=N, fx=["sombre", "rouge"], son=["frappe"]),
 ], fin=["FIN", "rouge", 2.0]))
 
@@ -110,29 +110,29 @@ HISTOIRES.append(H("04", "La poupée de la brocante", "horreur", dict(mere=mere,
 
 # ---------- 05. Le miroir de l'ascenseur ----------
 karim = P3("mate", "noir", "court", 0x2a3a4a, 0x1a1a22, "costume", face="barbe")
-VUE = dict(p=[.5, 1.75, .75], l=[-.1, 1.55, -1.6], p1=[.42, 1.75, .6], f=40)
+VUE = dict(p=[.62, 1.8, 1.05], l=[-.1, 1.5, -2.3], p1=[.5, 1.78, .9], f=42)
 def refl(e=None, ret=0, *g):
     d = dict(p="karimR", miroir="karim", retard=ret)
     if e: d["e"] = e
     if g: d["g"] = list(g)
     return d
-RF = lambda e, *g, s=None: dict(p="karimR", s=s or [0, -1.95, 0, "debout"], e=e, g=list(g))
+RF = lambda e, *g, s=None: dict(p="karimR", s=s or [0, -2.7, 0, "debout"], e=e, g=list(g))
 HISTOIRES.append(H("05", "Le miroir de l'ascenseur", "horreur", dict(karim=karim, karimR=dict(karim)), [
   L("Regarde bien ton reflet. Tu es <b>sûr</b> qu'il bouge en même temps que toi ?", "ascenseur", [A("karim", "centre", "neutre", r=3.14), refl()], c=VUE, o=dict(etage="0")),
-  L("Chaque matin, Karim prend l'ascenseur de son immeuble.", "ascenseur", [A("karim", "centre", "neutre", r=3.14), refl()], c="large:2", o=dict(etage="1")),
+  L("Chaque matin, Karim prend l'ascenseur de son immeuble.", "ascenseur", [A("karim", "centre", "neutre", r=3.14), refl()], c="large:0", o=dict(etage="1")),
   L("Un jour, il remarque un détail. Son reflet a une seconde de <b>retard</b>.", "ascenseur", [A("karim", "centre", "neutre", "gauche", r=3.14), refl(None, 1.0)], c=VUE, o=dict(etage="2"), son=["bip"]),
   L("Il lève la main. Le reflet lève la main… une seconde <b>après</b>.", "ascenseur", [A("karim", "centre", "surpris", "leve", r=3.14, tLeve=.3), refl(None, 1.0)], c=VUE, mv="fixe", o=dict(etage="3")),
   L("Le lendemain : <b>deux secondes</b>.", "ascenseur", [A("karim", "centre", "peur", "salue", r=3.14), refl("peur", 2.0)], c=VUE, o=dict(etage="2"), son=["tic", ("tic", .5), ("tic", 1)]),
   L("Puis <b>cinq</b>.", "fond", [], x=[X("led", txt="5 s", w=1.0, h=.5, col="#ff3b2f", rx=0)], c="insert", o=dict(couleur="#08080c"), son=["bip"]),
-  L("Le cinquième jour, quand les portes s'ouvrent… son reflet est <b>déjà là</b>.", "ascenseur", [RF("joie")], c=dict(p=[.3, 1.7, .9], l=[0, 1.6, -1.9], p1=[.2, 1.7, .4], f=40), o=dict(etage="0"), son=["ding"]),
-  L("Il l'attend. Et il <b>sourit</b>.", "ascenseur", [RF("joie")], c=dict(p=[.1, 1.85, .2], l=[0, 1.8, -1.95], p1=[.05, 1.85, -.4], f=36), fx=["froid"], o=dict(etage="0")),
+  L("Le cinquième jour, quand les portes s'ouvrent… son reflet est <b>déjà là</b>.", "ascenseur", [RF("joie")], c=dict(p=[.3, 1.7, .9], l=[0, 1.6, -2.7], p1=[.2, 1.7, .3], f=40), o=dict(etage="0"), son=["ding"]),
+  L("Il l'attend. Et il <b>sourit</b>.", "ascenseur", [RF("joie")], c=dict(p=[.1, 1.85, .4], l=[0, 1.8, -2.7], p1=[.05, 1.85, -.4], f=34), fx=["froid"], o=dict(etage="0")),
   L("Karim, lui, ne sourit pas.", "ascenseur", [A("karim", "centre", "peur", "tremble", r=3.14), RF("joie")], c="gros:karim", o=dict(etage="0")),
-  L("Le reflet articule sans un bruit : « À mon <b>tour</b>. »", "ascenseur", [RF("mechant", "parle")], c=dict(p=[.05, 1.85, -.3], l=[0, 1.8, -1.95], p1=[0, 1.85, -.7], f=36), fx=["rouge"], son=["chuchote"]),
-  L("Les lumières clignotent. Les portes se ferment.", "ascenseur", [A("karim", "centre", "terreur", r=3.14), RF("mechant")], c="large:2", o=dict(etage="0", vacille=1), fx=["sombre"], son=["porte", "glitch"]),
+  L("Le reflet articule sans un bruit : « À mon <b>tour</b>. »", "ascenseur", [RF("mechant", "parle")], c=dict(p=[.05, 1.85, -.2], l=[0, 1.8, -2.7], p1=[0, 1.85, -.8], f=34), fx=["rouge"], son=["chuchote"]),
+  L("Les lumières clignotent. Les portes se ferment.", "ascenseur", [A("karim", "centre", "terreur", r=3.14), RF("mechant")], c="moyen:karim", o=dict(etage="0", vacille=1), son=["porte", "glitch"]),
   L("Au sixième étage, Karim sort. Il ajuste sa veste…", "couloir", [A("karim", "debut", "moque", va="milieu")], c="large:0", o=dict(style="immeuble", etage=6)),
-  L("…et rentre chez lui, comme si de rien n'était.", "couloir", [A("karim", "porte1", "moque", "frappe")], c="gros:karim", o=dict(style="immeuble", etage=6)),
-  L("Mais dans le miroir de l'ascenseur, quelqu'un <b>tape</b> contre la vitre.", "ascenseur", [RF("terreur", "frappe", "tremble", s=[0, -1.35, 3.14, "debout"])], c=dict(p=[0, 1.75, .7], l=[0, 1.6, -1.4], p1=[0, 1.75, .3], f=40), o=dict(etage="6"), son=["coups3"]),
-  L("Le vrai Karim. Il hurle. Mais aucun son ne <b>sort</b>.", "ascenseur", [RF("cri", "visage", "tremble", s=[0, -1.35, 3.14, "debout"])], c=dict(p=[0, 1.8, -.2], l=[0, 1.75, -1.35], p1=[0, 1.8, -.55], f=38), o=dict(etage="6"), fx=["froid", "sombre"], son=["montee"]),
+  L("…et rentre chez lui, comme si de rien n'était.", "couloir", [A("karim", "porte1", "moque", "frappe")], c="large:0", o=dict(style="immeuble", etage=6)),
+  L("Mais dans le miroir de l'ascenseur, quelqu'un <b>tape</b> contre la vitre.", "ascenseur", [RF("terreur", "frappe", "tremble", s=[0, -1.5, 0, "debout"])], c=dict(p=[0, 1.75, .9], l=[0, 1.6, -1.5], p1=[0, 1.75, .4], f=40), o=dict(etage="6"), son=["coups3"]),
+  L("Le vrai Karim. Il hurle. Mais aucun son ne <b>sort</b>.", "ascenseur", [RF("cri", "tremble", s=[0, -1.5, 0, "debout"])], c=dict(p=[0, 1.75, .9], l=[0, 1.6, -1.5], p1=[0, 1.75, .3], f=40), o=dict(etage="6"), fx=["froid"], son=["montee"]),
 ], fin=["FIN", "rouge", 2.0]))
 
 # ---------- 06. La maison qui grandit ----------
@@ -198,15 +198,15 @@ HISTOIRES.append(H("08", "Le babysitting", "horreur", dict(chloe=chloe, mere=mer
   L("À vingt-trois heures, l'écoute-bébé <b>grésille</b>.", "salonG", [A("chloe", "canape", "surpris", "droite")], c="large:2", o=dict(lampe=.6, ecouteBebe=1), son=["radio"]),
   L("Une voix grave. Adulte. « Chloé… viens me <b>voir</b>. »", "salonG", [], c=dict(p=[-.1, .9, .5], l=[-.3, .55, -.3], p1=[-.2, .8, .2], f=40), o=dict(lampe=.4, ecouteBebe=1), fx=["sombre"], son=["chuchote"]),
   L("Elle ne répond pas. Règle numéro quatre.", "salonG", [A("chloe", "canape", "peur", "tremble")], c="gros:chloe", o=dict(lampe=.4, ecouteBebe=1), fx=["sombre"]),
-  L("Mais elle monte quand même. Marche après marche.", "escalierG", [A("chloe", "bas", "peur", r=0, va="milieu")], c="large:1", o=dict(lum=.3), son=[("pas", .1, 6), "grince"]),
+  L("Mais elle monte quand même. Marche après marche.", "escalierG", [A("chloe", "bas", "peur", r=0, va="milieu")], c="large:0", o=dict(lum=.6), son=[("pas", .1, 6), "grince"]),
   L("La chambre du bébé. Le berceau est <b>vide</b>.", "chambreEnfant", [], c=dict(p=[-.4, 1.4, 1.2], l=[.9, .6, -.9], p1=[0, 1.25, .5], f=40), o=dict(nuit=1, berceau=1, berce=0), fx=["froid"]),
   L("La fenêtre est grande ouverte. Le rideau bouge.", "chambreEnfant", [A("chloe", "fenetre", "terreur")], c="gros:chloe", o=dict(nuit=1, berceau=1, berce=0), fx=["froid"], son=["souffle"]),
   L("Derrière elle, l'écoute-bébé parle encore : « Je suis <b>en bas</b>. »", "chambreEnfant", [A("chloe", "fenetre", "terreur", "tremble", r=1.57)], c="gros:chloe", mv="choc", o=dict(nuit=1, berceau=1, berce=0), son=["chuchote", ("frappe", 1.6)]),
   L("En bas, la porte d'entrée s'ouvre. <b>Lentement</b>.", "salonG", [], c="large:3", o=dict(lampe=.5, porteOuverte=1), son=["grince"]),
-  L("Ce sont les parents. Ils rentrent en avance… avec le bébé dans les bras.", "salonG", [A("mere", "entree", "sourire", "porte", obj="b"), A("pere", [2.5, .2, 1.57])], x=[X("bebe", id="b")], c="deux:mere:pere", o=dict(lampe=1, porteOuverte=1)),
-  L("« On l'avait emmené avec nous. Tout va bien ? »", "salonG", [A("mere", "entree", "sourire", "parle", "porte", obj="b")], x=[X("bebe", id="b")], c="gros:mere", o=dict(lampe=1)),
+  L("Ce sont les parents. Ils rentrent en avance… avec le bébé dans les bras.", "salonG", [A("mere", "entree", "sourire", "porte", obj="b", r=-1.57), A("pere", [2.5, .2, 1.57])], x=[X("bebe", id="b")], c="large:0", o=dict(lampe=1, porteOuverte=1)),
+  L("« On l'avait emmené avec nous. Tout va bien ? »", "salonG", [A("mere", "entree", "sourire", "parle", "porte", obj="b", r=-1.57)], x=[X("bebe", id="b")], c="gros:mere", o=dict(lampe=1)),
   L("Chloé tremble : « Alors… qui m'a <b>appelée</b> ? »", "salonG", [A("chloe", "centre", "terreur", "parle", r=1.2)], c="gros:chloe", o=dict(lampe=1)),
-  L("La mère pâlit. « Chloé… On n'a <b>pas</b> d'écoute-bébé. »", "salonG", [A("mere", "entree", "peur", "porte", obj="b")], x=[X("bebe", id="b")], c="gros:mere", mv="choc", o=dict(lampe=.6, ecouteBebe=1), fx=["rouge"], son=["frappe"]),
+  L("La mère pâlit. « Chloé… On n'a <b>pas</b> d'écoute-bébé. »", "salonG", [A("mere", "entree", "peur", "porte", obj="b", r=-1.57)], x=[X("bebe", id="b")], c="gros:mere", mv="choc", o=dict(lampe=.6, ecouteBebe=1), fx=["rouge"], son=["frappe"]),
   L("Sur la table basse, la petite lumière rouge clignote encore.", "salonG", [], c=dict(p=[-.1, .85, .45], l=[-.3, .55, -.3], p1=[-.25, .7, .05], f=36), o=dict(lampe=.4, ecouteBebe=1), fx=["rouge", "sombre"], son=["radio"]),
 ], fin=["FIN", "rouge", 2.0]))
 
@@ -237,21 +237,21 @@ livr = P3("brune", "noir", "court", 0x2a8a4a, 0x2a2a3a, "tshirt", casquetteCoul=
 vieille = vieux(coiffure="chignons", haut=0x5a4a6a, bas=0x3a3a44, type="robe", face="fille", lunettes=True)
 VX = dict(style="vieux", numeros=["ƐƖƐƖ"] * 10)
 HISTOIRES.append(H("10", "Le dernier étage", "horreur", dict(livr=livr, vieille=vieille), [
-  L("Si un jour on te demande de livrer un colis au <b>treizième étage</b>… refuse.", "ascenseur", [A("livr", "centre", "neutre", "porte", r=3.14, obj="c")], x=[X("colis", id="c", k=.7)], c="large:0", o=dict(etage="1")),
-  L("Samir est livreur. Ce soir, dernier colis : appartement 1313.", "ascenseur", [A("livr", "centre", "neutre", "porte", r=3.14, obj="c")], x=[X("colis", id="c", k=.7)], c="gros:livr", o=dict(etage="5")),
-  L("L'ascenseur s'arrête au douzième. Il n'y a pas de bouton <b>treize</b>.", "ascenseur", [A("livr", "centre", "surpris", "porte", r=3.14, obj="c")], x=[X("colis", id="c", k=.7)], c="large:2", o=dict(etage="12"), son=["ding"]),
-  L("Alors il prend l'escalier.", "escalierG", [A("livr", "bas", "neutre", "porte", r=0, va="milieu", obj="c")], x=[X("colis", id="c", k=.7)], c="large:1", o=dict(lum=.5), son=[("pas", .2, 6)]),
+  L("Si un jour on te demande de livrer un colis au <b>treizième étage</b>… refuse.", "ascenseur", [A("livr", "centre", "neutre", "porte", r=3.14, obj="c")], x=[X("colis", id="c", k=.7)], c="moyen:livr", o=dict(etage="1")),
+  L("Samir est livreur. Ce soir, dernier colis : appartement 1313.", "ascenseur", [A("livr", "centre", "neutre", "porte", r=3.14, obj="c")], x=[X("colis", id="c", k=.7)], c="moyen:livr", o=dict(etage="5")),
+  L("L'ascenseur s'arrête au douzième. Il n'y a pas de bouton <b>treize</b>.", "ascenseur", [A("livr", "centre", "surpris", "porte", r=3.14, obj="c")], x=[X("colis", id="c", k=.7)], c="pied:livr", o=dict(etage="12"), son=["ding"]),
+  L("Alors il prend l'escalier.", "escalierG", [A("livr", "bas", "neutre", "porte", r=0, va="milieu", obj="c")], x=[X("colis", id="c", k=.7)], c="pied:livr", o=dict(lum=.6), son=[("pas", .2, 6)]),
   L("Treizième étage. Un couloir éclairé à la <b>bougie</b>.", "couloir", [A("livr", "debut", "surpris", "porte", obj="c")], x=[X("colis", id="c", k=.7)], c="large:0", o=VX, fx=["sepia"]),
-  L("Les numéros des portes sont écrits <b>à l'envers</b>.", "couloir", [], c="large:3", mv="g", o=VX, fx=["sepia"]),
-  L("Il frappe. Une vieille dame ouvre.", "couloir", [A("livr", "porte1", "neutre", "frappe"), A("vieille", "seuil1", "sourire")], c="epaule:livr:vieille", o=dict(VX, ouvre=[1, 1]), fx=["sepia"], son=["coups3"]),
+  L("Les numéros des portes sont écrits <b>à l'envers</b>.", "couloir", [], c="large:0", mv="g", o=VX, fx=["sepia"]),
+  L("Il frappe. Une vieille dame ouvre.", "couloir", [A("livr", "porte1", "neutre", "frappe"), A("vieille", "seuil1", "sourire")], c="moyen:vieille", o=dict(VX, ouvre=[1, 1]), fx=["sepia"], son=["coups3"]),
   L("« Enfin. Ça fait <b>soixante ans</b> que j'attends ce colis. »", "couloir", [A("vieille", "seuil1", "sourire", "parle")], c="gros:vieille", o=dict(VX, ouvre=[1, 1]), fx=["sepia"]),
   L("Elle l'ouvre. Dedans, une montre à gousset.", "fond", [], x=[X("montre", rx=-.5, anime="aiguilles")], c="insert", o=dict(couleur="#1a120a")),
   L("Dès qu'elle la touche, les aiguilles s'<b>arrêtent</b>.", "fond", [], x=[X("montre", rx=-.5, anime="aiguilles", stop=1.0)], c="insert", mv="av", o=dict(couleur="#1a120a"), son=["tic", ("tic", .5), ("frappe", 1.0)]),
   L("« Merci, jeune homme. Vous pouvez <b>partir</b>, maintenant. »", "couloir", [A("vieille", "seuil1", "mechant", "parle")], c="tgros:vieille", o=dict(VX, ouvre=[1, 1]), fx=["sepia"]),
-  L("Samir redescend. Douzième… onzième… dixième…", "escalierG", [A("livr", "haut", "neutre", va="bas")], c="large:0", o=dict(lum=.4), son=[("pas", .2, 8)]),
-  L("Il descend pendant des minutes. Puis des <b>heures</b>.", "escalierG", [A("livr", "milieu", "peur", va="bas")], c="large:2", o=dict(lum=.25), fx=["sombre"], son=[("pas", .2, 8)]),
-  L("Les étages ne s'arrêtent <b>jamais</b>.", "escalierG", [A("livr", "bas", "terreur", "tremble", r=3.14)], c="gros:livr", o=dict(lum=.3), fx=["sombre"]),
-  L("Sur chaque palier, la même plaque.", "escalierG", [], c=dict(p=[.1, -2.1, -7.3], l=[.69, -2.1, -8.8], p1=[.3, -2.1, -7.9], f=40), o=dict(lum=.3), fx=["sombre"]),
+  L("Samir redescend. Douzième… onzième… dixième…", "escalierG", [A("livr", "haut", "neutre", va="bas")], c="large:0", o=dict(lum=.55), son=[("pas", .2, 8)]),
+  L("Il descend pendant des minutes. Puis des <b>heures</b>.", "escalierG", [A("livr", "milieu", "peur", va="bas")], c="large:0", o=dict(lum=.5), son=[("pas", .2, 8)]),
+  L("Les étages ne s'arrêtent <b>jamais</b>.", "escalierG", [A("livr", "bas", "terreur", "tremble", r=3.14)], c="moyen:livr", o=dict(lum=.5)),
+  L("Sur chaque palier, la même plaque.", "escalierG", [], c=dict(p=[.1, -2.1, -7.3], l=[.69, -2.1, -8.8], p1=[.3, -2.1, -7.9], f=40), o=dict(lum=.55)),
   L("<b>Treize.</b>", "fond", [], x=[X("led", txt="13", w=.8, h=.6, col="#e8d8b0", fond="#2a2018", rx=0)], c="insert", mv="choc", o=dict(couleur="#0a0806"), son=["frappe"]),
-  L("Et quelque part en bas… on entend une montre se remettre à <b>battre</b>.", "escalierG", [], c="large:3", mv="av", o=dict(lum=.15), fx=["sombre", "sepia"], son=["tic", ("tic", .5), ("tic", 1), ("tic", 1.5), ("frappe", 2.2)]),
+  L("Et quelque part en bas… on entend une montre se remettre à <b>battre</b>.", "escalierG", [], c=dict(p=[.1, -2.1, -7.3], l=[.69, -2.1, -8.8], p1=[.4, -2.1, -8.1], f=40), o=dict(lum=.5), fx=["sepia"], son=["tic", ("tic", .5), ("tic", 1), ("tic", 1.5), ("frappe", 2.2)]),
 ], fin=["FIN", "rouge", 2.0]))
