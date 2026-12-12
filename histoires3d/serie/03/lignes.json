@@ -1,0 +1,138 @@
+{
+"titre": "L'appel de 3 h 33",
+"lignes": [
+[
+"p0",
+"Si ton téléphone sonne à 3 h 33… ne décroche pas.",
+[
+"3",
+"h",
+"33"
+],
+0.3
+],
+[
+"p1",
+"Cette nuit-là, Inès dort. Le téléphone vibre sur la table de nuit.",
+[],
+0.3
+],
+[
+"p2",
+"Elle décroche… et entend sa propre voix.",
+[
+"propre",
+"voix"
+],
+0.3
+],
+[
+"p3",
+"« Ne descends pas à la cuisine. »",
+[
+"cuisine"
+],
+0.3
+],
+[
+"p4",
+"La voix raccroche. Inès fixe l'écran. L'appel n'apparaît nulle part.",
+[
+"nulle",
+"part"
+],
+0.3
+],
+[
+"p5",
+"Elle a dû rêver… Mais elle a soif.",
+[],
+0.3
+],
+[
+"p6",
+"Elle descend. Une marche. Puis une autre.",
+[],
+0.3
+],
+[
+"p7",
+"En bas, la lumière de la cuisine est allumée.",
+[
+"allumée"
+],
+0.3
+],
+[
+"p8",
+"Une femme lui tourne le dos, téléphone à l'oreille.",
+[],
+0.3
+],
+[
+"p9",
+"Elle porte le même pyjama qu'Inès.",
+[
+"même",
+"pyjama"
+],
+0.3
+],
+[
+"p10",
+"Les mêmes cheveux. La même voix.",
+[],
+0.3
+],
+[
+"p11",
+"Elle chuchote : « Ne descends pas à la cuisine… »",
+[],
+0.3
+],
+[
+"p12",
+"Puis elle se retourne.",
+[
+"retourne"
+],
+0.3
+],
+[
+"p13",
+"Ses yeux sont entièrement noirs.",
+[
+"noirs"
+],
+0.3
+],
+[
+"p14",
+"« Trop tard. Maintenant, c'est toi qui appelles. »",
+[
+"toi"
+],
+0.3
+],
+[
+"p15",
+"Inès court vers l'escalier. Mais à l'étage, son téléphone sonne déjà.",
+[
+"déjà"
+],
+0.3
+],
+[
+"p16",
+"Sur l'écran : 3 h 33. Appel de… Inès.",
+[
+"3",
+"h",
+"33"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

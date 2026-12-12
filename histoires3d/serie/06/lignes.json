@@ -1,0 +1,131 @@
+{
+"titre": "La maison qui grandit",
+"lignes": [
+[
+"p0",
+"Une maison de trois pièces. Pas chère. Trop pas chère.",
+[
+"Trop"
+],
+0.3
+],
+[
+"p1",
+"Les Morel emménagent. Les enfants sont ravis, le jardin est immense.",
+[],
+0.3
+],
+[
+"p2",
+"Le premier matin, ils comptent les pièces. Il y en a quatre.",
+[
+"quatre"
+],
+0.3
+],
+[
+"p3",
+"Une porte qui n'existait pas, au bout du couloir.",
+[
+"bout",
+"du",
+"couloir"
+],
+0.3
+],
+[
+"p4",
+"Derrière : une chambre d'enfant. Mais les Morel n'ont pas de bébé.",
+[],
+0.3
+],
+[
+"p5",
+"Au milieu, un berceau se balance. Tout seul.",
+[
+"berceau"
+],
+0.3
+],
+[
+"p6",
+"Chaque nuit, une nouvelle pièce apparaît.",
+[],
+0.3
+],
+[
+"p7",
+"Une cave sans fond. Un escalier qui descend, qui descend…",
+[],
+0.3
+],
+[
+"p8",
+"Le père dessine le plan pour comprendre.",
+[
+"comprendre"
+],
+0.3
+],
+[
+"p9",
+"Cinq pièces. Six. Sept.",
+[
+"Sept"
+],
+0.3
+],
+[
+"p10",
+"Il recule. Les pièces forment une silhouette. Un visage.",
+[
+"visage"
+],
+0.3
+],
+[
+"p11",
+"Deux pièces pour les yeux. Un couloir pour le nez.",
+[],
+0.3
+],
+[
+"p12",
+"Et la septième nuit, la dernière porte apparaît… à la place de la bouche.",
+[
+"bouche"
+],
+0.3
+],
+[
+"p13",
+"Le père l'ouvre.",
+[],
+0.3
+],
+[
+"p14",
+"Derrière, il n'y a pas de pièce.",
+[],
+0.3
+],
+[
+"p15",
+"Juste une gorge sombre et humide… qui respire.",
+[
+"respire"
+],
+0.3
+],
+[
+"p16",
+"La maison n'a jamais grandi. Elle avait faim.",
+[
+"faim"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

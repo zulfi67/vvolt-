@@ -1,0 +1,134 @@
+{
+"titre": "Le bunker",
+"lignes": [
+[
+"p0",
+"Si on frappe à la porte de ton bunker… n'ouvre pas.",
+[
+"n'ouvre",
+"pas"
+],
+0.3
+],
+[
+"p1",
+"Une alerte retentit dans tout le quartier. La famille Roche court vers le jardin.",
+[],
+0.3
+],
+[
+"p2",
+"Ils s'enferment dans le bunker. La porte se verrouille pour 30 jours.",
+[
+"30",
+"jours"
+],
+0.3
+],
+[
+"p3",
+"C'est le protocole. Personne n'entre. Personne ne sort.",
+[],
+0.3
+],
+[
+"p4",
+"Jour 5. On frappe.",
+[
+"Jour",
+"5"
+],
+0.3
+],
+[
+"p5",
+"« Ouvrez ! C'est moi, votre voisin ! Ouvrez, s'il vous plaît ! »",
+[],
+0.3
+],
+[
+"p6",
+"Le fils supplie. Le père refuse. Le protocole est clair.",
+[
+"refuse"
+],
+0.3
+],
+[
+"p7",
+"Jour 12. On frappe encore. La même voix.",
+[
+"Jour",
+"12"
+],
+0.3
+],
+[
+"p8",
+"Mais cette fois… elle rit.",
+[
+"rit"
+],
+0.3
+],
+[
+"p9",
+"Plus personne ne dort. Ils comptent les jours.",
+[],
+0.3
+],
+[
+"p10",
+"Jour 30. La porte s'ouvre.",
+[
+"Jour",
+"30"
+],
+0.3
+],
+[
+"p11",
+"Dehors… tout est normal. Les oiseaux chantent. Les voisins tondent leur pelouse.",
+[],
+0.3
+],
+[
+"p12",
+"L'alerte ? Un exercice. Une erreur. Personne n'a été en danger.",
+[
+"exercice"
+],
+0.3
+],
+[
+"p13",
+"Le voisin leur fait coucou : « Vous étiez partis en vacances ? »",
+[],
+0.3
+],
+[
+"p14",
+"Il n'est jamais venu frapper. Il ne savait même pas qu'ils étaient là.",
+[],
+0.3
+],
+[
+"p15",
+"Le père retourne fermer le bunker. Il regarde la porte… de l'extérieur.",
+[
+"extérieur"
+],
+0.3
+],
+[
+"p16",
+"Des traces de griffes. Profondes. Toutes à hauteur de serrure.",
+[
+"griffes"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

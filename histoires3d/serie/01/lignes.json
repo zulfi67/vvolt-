@@ -1,0 +1,152 @@
+{
+"titre": "Le dernier passager",
+"lignes": [
+[
+"p0",
+"Ne prends jamais le dernier bus de nuit. Jamais.",
+[
+"dernier",
+"bus"
+],
+0.3
+],
+[
+"p1",
+"Ce soir-là, Léa rentre tard. Elle monte, s'assoit au fond.",
+[],
+0.3
+],
+[
+"p2",
+"Elle est seule. Juste elle… et le chauffeur.",
+[
+"chauffeur"
+],
+0.3
+],
+[
+"p3",
+"À chaque arrêt, les portes s'ouvrent… mais personne ne monte.",
+[
+"personne"
+],
+0.3
+],
+[
+"p4",
+"Pourtant, le compteur de passagers augmente.",
+[
+"augmente"
+],
+0.3
+],
+[
+"p5",
+"Douze. Vingt. Vingt-sept.",
+[],
+0.3
+],
+[
+"p6",
+"Elle sent un poids s'asseoir à côté d'elle.",
+[
+"à",
+"côté"
+],
+0.3
+],
+[
+"p7",
+"Le siège s'enfonce. Mais il n'y a personne.",
+[
+"personne"
+],
+0.3
+],
+[
+"p8",
+"Puis un souffle froid contre son oreille.",
+[
+"souffle",
+"froid"
+],
+0.3
+],
+[
+"p9",
+"Elle bondit dans l'allée : « Arrêtez le bus ! »",
+[],
+0.3
+],
+[
+"p10",
+"Le chauffeur se tourne lentement…",
+[
+"lentement"
+],
+0.3
+],
+[
+"p11",
+"Il n'a pas de visage.",
+[
+"pas",
+"de",
+"visage"
+],
+0.3
+],
+[
+"p12",
+"« Impossible. Le bus est complet. »",
+[
+"complet"
+],
+0.3
+],
+[
+"p13",
+"Le compteur affiche 40 sur 40.",
+[
+"40",
+"sur",
+"40"
+],
+0.3
+],
+[
+"p14",
+"Dans la vitre, Léa voit enfin les autres passagers.",
+[
+"autres",
+"passagers"
+],
+0.3
+],
+[
+"p15",
+"Tous trempés. Tous tournés vers elle.",
+[
+"trempés"
+],
+0.3
+],
+[
+"p16",
+"Sur le panneau, la destination change.",
+[],
+0.3
+],
+[
+"p17",
+"Ce bus ne s'arrêtera plus jamais.",
+[
+"plus",
+"jamais"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

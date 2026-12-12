@@ -1,0 +1,122 @@
+{
+"titre": "La poupée de la brocante",
+"lignes": [
+[
+"p0",
+"Il y a des objets qu'on ne devrait jamais acheter.",
+[
+"jamais"
+],
+0.3
+],
+[
+"p1",
+"Dans une brocante, une mère trouve une vieille poupée de porcelaine. Deux euros.",
+[
+"Deux",
+"euros"
+],
+0.3
+],
+[
+"p2",
+"La vendeuse attrape son bras : « Ne lui donnez jamais de prénom. »",
+[
+"prénom"
+],
+0.3
+],
+[
+"p3",
+"La mère rit. Une superstition de vieille dame.",
+[],
+0.3
+],
+[
+"p4",
+"Le soir même, la petite Jade serre la poupée et l'appelle Margot.",
+[
+"Margot"
+],
+0.3
+],
+[
+"p5",
+"Le lendemain matin, Margot est assise au bout du lit.",
+[
+"bout",
+"du",
+"lit"
+],
+0.3
+],
+[
+"p6",
+"Jade jure qu'elle ne l'a pas bougée.",
+[],
+0.3
+],
+[
+"p7",
+"Le surlendemain, la poupée est sur l'oreiller. Juste à côté de son visage.",
+[
+"oreiller"
+],
+0.3
+],
+[
+"p8",
+"Le troisième matin, Jade se réveille par terre…",
+[
+"par",
+"terre"
+],
+0.3
+],
+[
+"p9",
+"…et Margot est dans le lit, sous la couverture. Elle sourit.",
+[
+"sourit"
+],
+0.3
+],
+[
+"p10",
+"Les parents jettent la poupée à la poubelle. Couvercle fermé.",
+[],
+0.3
+],
+[
+"p11",
+"La nuit suivante, on frappe trois coups à la porte.",
+[
+"trois",
+"coups"
+],
+0.3
+],
+[
+"p12",
+"Personne. Juste… sur le paillasson.",
+[],
+0.3
+],
+[
+"p13",
+"Margot.",
+[
+"Margot"
+],
+0.3
+],
+[
+"p14",
+"Autour de son cou, une étiquette écrite en lettres d'enfant…",
+[],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

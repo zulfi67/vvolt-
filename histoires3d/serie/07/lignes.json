@@ -1,0 +1,127 @@
+{
+"titre": "Le chantier de l'autoroute",
+"lignes": [
+[
+"p0",
+"Il y a des pierres qu'on ne doit jamais déplacer.",
+[
+"jamais"
+],
+0.3
+],
+[
+"p1",
+"Une nuit, sur le chantier de l'autoroute, une pelleteuse heurte quelque chose.",
+[],
+0.3
+],
+[
+"p2",
+"Les ouvriers déterrent une vieille borne en pierre.",
+[
+"borne"
+],
+0.3
+],
+[
+"p3",
+"Dessus, gravé à la main : KM 0.",
+[
+"KM",
+"0"
+],
+0.3
+],
+[
+"p4",
+"Le contremaître hausse les épaules : « Déplacez-la de quelques mètres. »",
+[],
+0.3
+],
+[
+"p5",
+"Ils la déplacent. Aussitôt, la radio crépite.",
+[
+"crépite"
+],
+0.3
+],
+[
+"p6",
+"Une voix lente compte : « Un… deux… trois… »",
+[],
+0.3
+],
+[
+"p7",
+"Au loin, des lumières s'allument une par une. Sans un bruit.",
+[],
+0.3
+],
+[
+"p8",
+"« Quarante-sept… quarante-huit… quarante-neuf… »",
+[],
+0.3
+],
+[
+"p9",
+"Ce sont des lanternes. Portées par des silhouettes d'un autre siècle.",
+[
+"lanternes"
+],
+0.3
+],
+[
+"p10",
+"Elles avancent. Lentement. Vers la borne.",
+[],
+0.3
+],
+[
+"p11",
+"« Cinquante. »",
+[
+"Cinquante"
+],
+0.3
+],
+[
+"p12",
+"La première silhouette pose la main sur la borne.",
+[],
+0.3
+],
+[
+"p13",
+"Une voix sort de partout à la fois.",
+[],
+0.3
+],
+[
+"p14",
+"« Vous l'avez déplacée. Alors, c'est vous qui marcherez. »",
+[
+"vous"
+],
+0.3
+],
+[
+"p15",
+"Le lendemain matin, le chantier est vide. Les machines sont froides.",
+[],
+0.3
+],
+[
+"p16",
+"Et au loin, dans la brume, il y a deux lanternes de plus.",
+[
+"deux",
+"lanternes"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

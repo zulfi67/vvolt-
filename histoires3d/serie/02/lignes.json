@@ -1,0 +1,132 @@
+{
+"titre": "Ne regarde pas sous le lit",
+"lignes": [
+[
+"p0",
+"Tous les enfants ont peur de ce qu'il y a sous le lit.",
+[
+"sous",
+"le",
+"lit"
+],
+0.3
+],
+[
+"p1",
+"Chaque soir, Tom vérifie. Il se penche… Rien.",
+[
+"Rien"
+],
+0.3
+],
+[
+"p2",
+"Et chaque soir, il entend gratter.",
+[
+"gratter"
+],
+0.3
+],
+[
+"p3",
+"Un soir, il décide de ne plus regarder.",
+[],
+0.3
+],
+[
+"p4",
+"Il ferme les yeux. Et là, une petite voix murmure : « Merci. »",
+[
+"Merci"
+],
+0.3
+],
+[
+"p5",
+"Tom se redresse d'un coup. « Merci de quoi ? »",
+[],
+0.3
+],
+[
+"p6",
+"« De ne plus regarder. Moi aussi, j'ai peur. »",
+[
+"peur"
+],
+0.3
+],
+[
+"p7",
+"Une petite main grise sort de sous le lit… et tremble.",
+[
+"main",
+"grise"
+],
+0.3
+],
+[
+"p8",
+"« Il y a quelque chose dans ton placard. »",
+[
+"placard"
+],
+0.3
+],
+[
+"p9",
+"« Ça fait des semaines que je te protège. »",
+[
+"protège"
+],
+0.3
+],
+[
+"p10",
+"« Chaque nuit, il essaie de sortir. Chaque nuit, je l'en empêche. »",
+[],
+0.3
+],
+[
+"p11",
+"La porte du placard s'ouvre… toute seule.",
+[
+"toute",
+"seule"
+],
+0.3
+],
+[
+"p12",
+"Dans le noir, deux yeux jaunes s'allument.",
+[
+"yeux",
+"jaunes"
+],
+0.3
+],
+[
+"p13",
+"Sous le lit, la petite main serre celle de Tom.",
+[],
+0.3
+],
+[
+"p14",
+"« Cette nuit… je n'y arriverai pas seul. »",
+[
+"seul"
+],
+0.3
+],
+[
+"p15",
+"Et toi… tu as vérifié ton placard ce soir ?",
+[
+"placard"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

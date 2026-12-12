@@ -1,0 +1,128 @@
+{
+"titre": "Le dernier humain du centre commercial",
+"lignes": [
+[
+"p0",
+"Karl se réveille sur un banc. Dans un centre commercial. Vide.",
+[
+"Vide"
+],
+0.3
+],
+[
+"p1",
+"Les escalators tournent. La musique joue. Mais il n'y a plus personne.",
+[
+"plus",
+"personne"
+],
+0.3
+],
+[
+"p2",
+"« Il y a quelqu'un ? » Seul l'écho lui répond.",
+[],
+0.3
+],
+[
+"p3",
+"Dehors, un brouillard épais. Et quelque chose bouge dedans.",
+[
+"bouge"
+],
+0.3
+],
+[
+"p4",
+"Il ne sort pas. Jamais.",
+[],
+0.3
+],
+[
+"p5",
+"Il survit des semaines. Le magasin de sport. La supérette. Les jouets.",
+[],
+0.3
+],
+[
+"p6",
+"Il parle aux mannequins. Il joue au foot contre lui-même.",
+[],
+0.3
+],
+[
+"p7",
+"Un soir, un talkie-walkie grésille : « Il y a quelqu'un ? »",
+[
+"quelqu'un"
+],
+0.3
+],
+[
+"p8",
+"Une voix de femme. Lina. Dans un autre centre commercial, de l'autre côté de la ville.",
+[],
+0.3
+],
+[
+"p9",
+"Ils parlent toutes les nuits pendant un mois. De tout. De rien.",
+[],
+0.3
+],
+[
+"p10",
+"Puis ils décident de se rejoindre. En traversant le brouillard au même moment.",
+[
+"même",
+"moment"
+],
+0.3
+],
+[
+"p11",
+"Il pousse la porte.",
+[],
+0.3
+],
+[
+"p12",
+"Le parking est immense. On ne voit pas à trois mètres.",
+[],
+0.3
+],
+[
+"p13",
+"Quelque chose bouge sur la gauche. Il continue d'avancer.",
+[],
+0.3
+],
+[
+"p14",
+"Au milieu du parking, deux lampes torches se cherchent.",
+[
+"se",
+"cherchent"
+],
+0.3
+],
+[
+"p15",
+"Et elles se trouvent.",
+[
+"trouvent"
+],
+0.3
+],
+[
+"p16",
+"Dans le brouillard, la chose s'est arrêtée. Elle les regarde partir… ensemble.",
+[
+"ensemble"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

@@ -1,0 +1,134 @@
+{
+"titre": "Le dernier étage",
+"lignes": [
+[
+"p0",
+"Si un jour on te demande de livrer un colis au treizième étage… refuse.",
+[
+"treizième",
+"étage"
+],
+0.3
+],
+[
+"p1",
+"Samir est livreur. Ce soir, dernier colis : appartement 1313.",
+[],
+0.3
+],
+[
+"p2",
+"L'ascenseur s'arrête au douzième. Il n'y a pas de bouton treize.",
+[
+"treize"
+],
+0.3
+],
+[
+"p3",
+"Alors il prend l'escalier.",
+[],
+0.3
+],
+[
+"p4",
+"Treizième étage. Un couloir éclairé à la bougie.",
+[
+"bougie"
+],
+0.3
+],
+[
+"p5",
+"Les numéros des portes sont écrits à l'envers.",
+[
+"à",
+"l'envers"
+],
+0.3
+],
+[
+"p6",
+"Il frappe. Une vieille dame ouvre.",
+[],
+0.3
+],
+[
+"p7",
+"« Enfin. Ça fait soixante ans que j'attends ce colis. »",
+[
+"soixante",
+"ans"
+],
+0.3
+],
+[
+"p8",
+"Elle l'ouvre. Dedans, une montre à gousset.",
+[],
+0.3
+],
+[
+"p9",
+"Dès qu'elle la touche, les aiguilles s'arrêtent.",
+[
+"arrêtent"
+],
+0.3
+],
+[
+"p10",
+"« Merci, jeune homme. Vous pouvez partir, maintenant. »",
+[
+"partir"
+],
+0.3
+],
+[
+"p11",
+"Samir redescend. Douzième… onzième… dixième…",
+[],
+0.3
+],
+[
+"p12",
+"Il descend pendant des minutes. Puis des heures.",
+[
+"heures"
+],
+0.3
+],
+[
+"p13",
+"Les étages ne s'arrêtent jamais.",
+[
+"jamais"
+],
+0.3
+],
+[
+"p14",
+"Sur chaque palier, la même plaque.",
+[],
+0.3
+],
+[
+"p15",
+"Treize.",
+[
+"Treize"
+],
+0.3
+],
+[
+"p16",
+"Et quelque part en bas… on entend une montre se remettre à battre.",
+[
+"battre"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

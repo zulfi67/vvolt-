@@ -1,0 +1,134 @@
+{
+"titre": "72 heures sur le toit",
+"lignes": [
+[
+"p0",
+"En une heure, toute la ville a disparu sous l'eau.",
+[
+"une",
+"heure"
+],
+0.3
+],
+[
+"p1",
+"Samir, quinze ans, se réfugie sur le toit avec sa petite sœur… et le chien du voisin.",
+[],
+0.3
+],
+[
+"p2",
+"Jour 1. L'eau monte d'un étage par heure.",
+[
+"Jour",
+"1"
+],
+0.3
+],
+[
+"p3",
+"Il récupère tout ce qui flotte. Des bouteilles. Un sac. Une bâche.",
+[],
+0.3
+],
+[
+"p4",
+"Sa sœur ne dit rien. Elle serre le chien contre elle.",
+[],
+0.3
+],
+[
+"p5",
+"Jour 2. La batterie du téléphone est presque vide.",
+[
+"Jour",
+"2"
+],
+0.3
+],
+[
+"p6",
+"Alors il écrit SOS sur le toit, avec des draps.",
+[
+"SOS"
+],
+0.3
+],
+[
+"p7",
+"Jour 3. Un hélicoptère passe au-dessus d'eux…",
+[
+"Jour",
+"3"
+],
+0.3
+],
+[
+"p8",
+"…et ne les voit pas.",
+[
+"pas"
+],
+0.3
+],
+[
+"p9",
+"Sa sœur se met à pleurer. Il n'a plus rien à lui promettre.",
+[],
+0.3
+],
+[
+"p10",
+"Soudain, le chien aboie vers l'eau.",
+[
+"aboie"
+],
+0.3
+],
+[
+"p11",
+"Une barque vide dérive vers eux.",
+[
+"barque",
+"vide"
+],
+0.3
+],
+[
+"p12",
+"Samir n'hésite pas. Il saute.",
+[],
+0.3
+],
+[
+"p13",
+"Il attrape la barque. Il ramène tout le monde à bord.",
+[],
+0.3
+],
+[
+"p14",
+"Il fait nuit. Une seule lumière brille encore dans la ville : le clocher.",
+[
+"clocher"
+],
+0.3
+],
+[
+"p15",
+"Ils pagaient vers elle. Toute la nuit.",
+[],
+0.3
+],
+[
+"p16",
+"Et quand ils arrivent, c'est le chien qui saute le premier.",
+[
+"premier"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

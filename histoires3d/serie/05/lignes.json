@@ -1,0 +1,119 @@
+{
+"titre": "Le miroir de l'ascenseur",
+"lignes": [
+[
+"p0",
+"Regarde bien ton reflet. Tu es sûr qu'il bouge en même temps que toi ?",
+[
+"sûr"
+],
+0.3
+],
+[
+"p1",
+"Chaque matin, Karim prend l'ascenseur de son immeuble.",
+[],
+0.3
+],
+[
+"p2",
+"Un jour, il remarque un détail. Son reflet a une seconde de retard.",
+[
+"retard"
+],
+0.3
+],
+[
+"p3",
+"Il lève la main. Le reflet lève la main… une seconde après.",
+[
+"après"
+],
+0.3
+],
+[
+"p4",
+"Le lendemain : deux secondes.",
+[
+"deux",
+"secondes"
+],
+0.3
+],
+[
+"p5",
+"Puis cinq.",
+[
+"cinq"
+],
+0.3
+],
+[
+"p6",
+"Le cinquième jour, quand les portes s'ouvrent… son reflet est déjà là.",
+[
+"déjà",
+"là"
+],
+0.3
+],
+[
+"p7",
+"Il l'attend. Et il sourit.",
+[
+"sourit"
+],
+0.3
+],
+[
+"p8",
+"Karim, lui, ne sourit pas.",
+[],
+0.3
+],
+[
+"p9",
+"Le reflet articule sans un bruit : « À mon tour. »",
+[
+"tour"
+],
+0.3
+],
+[
+"p10",
+"Les lumières clignotent. Les portes se ferment.",
+[],
+0.3
+],
+[
+"p11",
+"Au sixième étage, Karim sort. Il ajuste sa veste…",
+[],
+0.3
+],
+[
+"p12",
+"…et rentre chez lui, comme si de rien n'était.",
+[],
+0.3
+],
+[
+"p13",
+"Mais dans le miroir de l'ascenseur, quelqu'un tape contre la vitre.",
+[
+"tape"
+],
+0.3
+],
+[
+"p14",
+"Le vrai Karim. Il hurle. Mais aucun son ne sort.",
+[
+"sort"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

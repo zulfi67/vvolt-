@@ -1,0 +1,122 @@
+{
+"titre": "Le stagiaire immortel",
+"lignes": [
+[
+"p0",
+"Ce stagiaire est dans l'entreprise depuis trois cents ans.",
+[
+"trois",
+"cents",
+"ans"
+],
+0.3
+],
+[
+"p1",
+"Il est poli. Efficace. Il apporte des croissants tous les matins.",
+[],
+0.3
+],
+[
+"p2",
+"Le patron l'adore. Jusqu'au jour où il range les vieilles archives.",
+[],
+0.3
+],
+[
+"p3",
+"Sur la photo de l'entreprise de 1974… le même stagiaire.",
+[
+"1974"
+],
+0.3
+],
+[
+"p4",
+"Même sourire. Même cravate. Même croissant.",
+[],
+0.3
+],
+[
+"p5",
+"Et sur celle de 1952. Et sur une gravure de 1803.",
+[
+"1952",
+"1803"
+],
+0.3
+],
+[
+"p6",
+"Le patron le convoque. Porte fermée.",
+[],
+0.3
+],
+[
+"p7",
+"« Qui êtes-vous ? »",
+[],
+0.3
+],
+[
+"p8",
+"Le stagiaire soupire. « Je suis maudit. »",
+[
+"maudit"
+],
+0.3
+],
+[
+"p9",
+"« Je ne peux pas mourir tant que je ne suis pas embauché… en CDI. »",
+[
+"CDI"
+],
+0.3
+],
+[
+"p10",
+"« Ça fait trois siècles. »",
+[
+"trois",
+"siècles"
+],
+0.3
+],
+[
+"p11",
+"Silence dans le bureau. Même la machine à café se tait.",
+[],
+0.3
+],
+[
+"p12",
+"Le patron réfléchit longtemps. Puis il ouvre un tiroir.",
+[],
+0.3
+],
+[
+"p13",
+"Il tend une feuille, avec un grand sourire.",
+[],
+0.3
+],
+[
+"p14",
+"« On peut vous proposer… un nouveau stage de six mois. »",
+[
+"nouveau",
+"stage"
+],
+0.3
+],
+[
+"p15",
+"Le stagiaire hoche la tête, épuisé : « Comme d'habitude. »",
+[],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

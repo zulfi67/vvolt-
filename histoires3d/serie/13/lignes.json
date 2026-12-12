@@ -1,0 +1,129 @@
+{
+"titre": "Coincés dans le téléphérique",
+"lignes": [
+[
+"p0",
+"À cent mètres au-dessus du vide, le téléphérique s'arrête.",
+[
+"s'arrête"
+],
+0.3
+],
+[
+"p1",
+"En pleine tempête de neige. Plus de courant. Plus rien.",
+[],
+0.3
+],
+[
+"p2",
+"À bord : un grand-père, une influenceuse, un ado… et un cuisinier.",
+[],
+0.3
+],
+[
+"p3",
+"L'influenceuse filme : « Les gars, on est coincés, c'est fou ! »",
+[
+"fou"
+],
+0.3
+],
+[
+"p4",
+"La radio grésille : les secours ne viendront pas avant l'aube.",
+[
+"aube"
+],
+0.3
+],
+[
+"p5",
+"Il fait moins quinze. Les vitres se couvrent de givre.",
+[
+"givre"
+],
+0.3
+],
+[
+"p6",
+"Le cuisinier ouvre son sac et partage ses sandwichs.",
+[],
+0.3
+],
+[
+"p7",
+"L'influenceuse sacrifie sa batterie pour faire une lampe.",
+[
+"lampe"
+],
+0.3
+],
+[
+"p8",
+"L'ado se souvient d'une vidéo : dos à dos, on garde la chaleur.",
+[],
+0.3
+],
+[
+"p9",
+"Alors ils se collent tous les quatre. Des inconnus.",
+[],
+0.3
+],
+[
+"p10",
+"Le grand-père sent qu'ils s'endorment. Et dans ce froid, dormir, c'est dangereux.",
+[
+"s'endorment"
+],
+0.3
+],
+[
+"p11",
+"Alors toute la nuit, il raconte. Sa jeunesse. Ses montagnes. Son premier amour.",
+[],
+0.3
+],
+[
+"p12",
+"Personne ne dort. Tout le monde l'écoute.",
+[],
+0.3
+],
+[
+"p13",
+"À l'aube, un bruit. Un hélicoptère !",
+[
+"hélicoptère"
+],
+0.3
+],
+[
+"p14",
+"Ils sont tous vivants.",
+[
+"tous",
+"vivants"
+],
+0.3
+],
+[
+"p15",
+"Et l'influenceuse n'a pas filmé une seule seconde de la nuit.",
+[],
+0.3
+],
+[
+"p16",
+"Pour la première fois… elle n'en avait pas envie.",
+[
+"pas",
+"envie"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

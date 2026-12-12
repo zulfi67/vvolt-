@@ -1,0 +1,119 @@
+{
+"titre": "Le mariage et le pigeon",
+"lignes": [
+[
+"p0",
+"C'est le plus beau jour de leur vie. Jusqu'à l'arrivée d'un pigeon.",
+[
+"pigeon"
+],
+0.3
+],
+[
+"p1",
+"Thomas sort l'alliance. Le maire sourit. Toute la salle retient son souffle.",
+[],
+0.3
+],
+[
+"p2",
+"Au moment de dire « oui »…",
+[],
+0.3
+],
+[
+"p3",
+"…un pigeon entre par la fenêtre et lui vole l'alliance.",
+[
+"vole",
+"l'alliance"
+],
+0.3
+],
+[
+"p4",
+"Silence total. Puis la mariée hurle : « ATTRAPEZ-LE ! »",
+[
+"ATTRAPEZ-LE",
+""
+],
+0.3
+],
+[
+"p5",
+"Toute la noce se lance à sa poursuite.",
+[],
+0.3
+],
+[
+"p6",
+"Le maire. Les témoins. Et la grand-mère… en fauteuil électrique.",
+[],
+0.3
+],
+[
+"p7",
+"Le pigeon se pose tout en haut de la statue du parc.",
+[],
+0.3
+],
+[
+"p8",
+"Il les regarde. Il roucoule. Il a la bague dans le bec.",
+[],
+0.3
+],
+[
+"p9",
+"La mariée enlève ses talons. Et grimpe sur la statue.",
+[
+"grimpe"
+],
+0.3
+],
+[
+"p10",
+"Elle tend la main. Le pigeon hésite… et lâche la bague.",
+[],
+0.3
+],
+[
+"p11",
+"Elle l'attrape ! Les passants applaudissent.",
+[
+"applaudissent"
+],
+0.3
+],
+[
+"p12",
+"Le maire, essoufflé, sort son écharpe : « Bon… on le fait ici. »",
+[
+"ici"
+],
+0.3
+],
+[
+"p13",
+"Ils se disent oui au milieu du parc, devant toute la ville.",
+[],
+0.3
+],
+[
+"p14",
+"Et le pigeon se pose sur l'épaule du marié.",
+[],
+0.3
+],
+[
+"p15",
+"Il est sur toutes les photos du mariage. Toutes.",
+[
+"toutes"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

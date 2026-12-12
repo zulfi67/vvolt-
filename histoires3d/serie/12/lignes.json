@@ -1,0 +1,130 @@
+{
+"titre": "La forêt sans nord",
+"lignes": [
+[
+"p0",
+"Si un jour tu te perds en forêt… ne cherche surtout pas le chemin.",
+[
+"surtout",
+"pas"
+],
+0.3
+],
+[
+"p1",
+"Trois amis partent en randonnée. Pas de réseau. Pas de problème.",
+[],
+0.3
+],
+[
+"p2",
+"Le troisième jour, la boussole se met à tourner en rond.",
+[
+"tourner",
+"en",
+"rond"
+],
+0.3
+],
+[
+"p3",
+"Nils tapote l'écran de son téléphone. Rien.",
+[],
+0.3
+],
+[
+"p4",
+"Alors ils marquent les arbres d'une croix. Pour ne plus tourner en rond.",
+[],
+0.3
+],
+[
+"p5",
+"Une heure plus tard, ils retombent sur leur croix.",
+[
+"croix"
+],
+0.3
+],
+[
+"p6",
+"Ils repartent dans l'autre sens. Encore une croix.",
+[],
+0.3
+],
+[
+"p7",
+"Puis des croix qu'ils n'ont pas faites. Couvertes de mousse.",
+[
+"pas",
+"faites"
+],
+0.3
+],
+[
+"p8",
+"Des dizaines. D'autres se sont perdus ici avant eux.",
+[],
+0.3
+],
+[
+"p9",
+"Leo panique : « On va mourir ici ! »",
+[],
+0.3
+],
+[
+"p10",
+"Maya, elle, s'arrête. Elle écoute.",
+[],
+0.3
+],
+[
+"p11",
+"« On ne cherche plus le chemin. On suit l'eau. »",
+[
+"eau"
+],
+0.3
+],
+[
+"p12",
+"Un ruisseau. Puis une rivière.",
+[
+"rivière"
+],
+0.3
+],
+[
+"p13",
+"Toute rivière finit par croiser des humains.",
+[],
+0.3
+],
+[
+"p14",
+"Deux jours plus tard, ils sortent de la forêt. À 40 kilomètres du départ.",
+[
+"40",
+"kilomètres"
+],
+0.3
+],
+[
+"p15",
+"Ils se retournent une dernière fois.",
+[],
+0.3
+],
+[
+"p16",
+"Sur le dernier arbre, quelqu'un a gravé : « Bravo. »",
+[
+"Bravo"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

@@ -1,0 +1,122 @@
+{
+"titre": "Le super-héros de quartier",
+"lignes": [
+[
+"p0",
+"Momo a un super-pouvoir. Il peut arrêter le temps.",
+[
+"arrêter",
+"le",
+"temps"
+],
+0.3
+],
+[
+"p1",
+"Pendant exactement… trois secondes.",
+[
+"trois",
+"secondes"
+],
+0.3
+],
+[
+"p2",
+"Il essaie d'arrêter un voleur de sac. Le temps se fige.",
+[],
+0.3
+],
+[
+"p3",
+"Trois secondes. Juste assez pour courir… un mètre.",
+[
+"un",
+"mètre"
+],
+0.3
+],
+[
+"p4",
+"Il essaie de rattraper le vase préféré de sa mère.",
+[],
+0.3
+],
+[
+"p5",
+"Il le touche du bout du doigt. Le temps repart. Crac.",
+[
+"Crac"
+],
+0.3
+],
+[
+"p6",
+"Ses amis se moquent : « Super Momo ! Trois secondes de gloire ! »",
+[],
+0.3
+],
+[
+"p7",
+"Momo rentre chez lui, la tête basse.",
+[],
+0.3
+],
+[
+"p8",
+"Un jour, au passage piéton, une petite fille lâche la main de sa mère.",
+[],
+0.3
+],
+[
+"p9",
+"Un bus arrive. Il ne pourra jamais freiner.",
+[
+"bus"
+],
+0.3
+],
+[
+"p10",
+"Trois secondes.",
+[],
+0.3
+],
+[
+"p11",
+"Momo bondit. Il la prend dans ses bras. Il roule sur le trottoir.",
+[],
+0.3
+],
+[
+"p12",
+"Le temps repart. Le bus passe dans un souffle.",
+[],
+0.3
+],
+[
+"p13",
+"La petite fille le regarde, les yeux ronds : « T'es un super-héros ? »",
+[
+"super-héros"
+],
+0.3
+],
+[
+"p14",
+"Momo sourit : « À temps partiel. »",
+[
+"temps",
+"partiel"
+],
+0.3
+],
+[
+"p15",
+"Trois secondes. C'était tout ce qu'il fallait.",
+[],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

@@ -1,0 +1,136 @@
+{
+"titre": "La grotte",
+"lignes": [
+[
+"p0",
+"Tu as trente secondes de souffle. Et trente mètres à nager dans le noir.",
+[
+"nager",
+"dans",
+"le",
+"noir"
+],
+0.3
+],
+[
+"p1",
+"Une équipe de spéléologues explore une grotte, à deux kilomètres sous terre.",
+[],
+0.3
+],
+[
+"p2",
+"Soudain, l'eau se met à monter.",
+[
+"monter"
+],
+0.3
+],
+[
+"p3",
+"Dehors, un orage. La pluie s'engouffre dans la montagne.",
+[],
+0.3
+],
+[
+"p4",
+"Ils courent vers la sortie. Elle est déjà noyée.",
+[
+"noyée"
+],
+0.3
+],
+[
+"p5",
+"L'air commence à se raréfier.",
+[],
+0.3
+],
+[
+"p6",
+"Une seule issue : plonger dans un siphon de 30 mètres. Sans rien voir.",
+[
+"30",
+"mètres"
+],
+0.3
+],
+[
+"p7",
+"Le plus jeune n'a jamais plongé. Il panique.",
+[
+"jamais",
+"plongé"
+],
+0.3
+],
+[
+"p8",
+"La cheffe lui attache une corde autour de la taille.",
+[],
+0.3
+],
+[
+"p9",
+"« Tu ne verras rien. Mais tu me sentiras. »",
+[],
+0.3
+],
+[
+"p10",
+"« Quand je tire deux fois… tu nages. »",
+[
+"deux",
+"fois"
+],
+0.3
+],
+[
+"p11",
+"Elle plonge. La corde se déroule. Puis plus rien.",
+[],
+0.3
+],
+[
+"p12",
+"Dans le noir total, la corde se tend. Deux coups.",
+[
+"Deux",
+"coups"
+],
+0.3
+],
+[
+"p13",
+"Il nage. Il compte. Vingt secondes. Quarante. Ses poumons brûlent.",
+[
+"brûlent"
+],
+0.3
+],
+[
+"p14",
+"Une main l'attrape par le col.",
+[],
+0.3
+],
+[
+"p15",
+"De l'air.",
+[],
+0.3
+],
+[
+"p16",
+"Et au bout de la galerie… la lumière du jour.",
+[
+"lumière",
+"du",
+"jour"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

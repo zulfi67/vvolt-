@@ -1,0 +1,130 @@
+{
+"titre": "Le désert",
+"lignes": [
+[
+"p0",
+"Une gorgée d'eau peut sauver une vie. Ou deux.",
+[],
+0.3
+],
+[
+"p1",
+"Un 4x4 tombe en panne en plein désert. Le moteur fume.",
+[
+"fume"
+],
+0.3
+],
+[
+"p2",
+"À bord : deux frères qui ne se parlent plus depuis cinq ans.",
+[
+"cinq",
+"ans"
+],
+0.3
+],
+[
+"p3",
+"Pas de réseau. La ville la plus proche est à 60 kilomètres.",
+[
+"60",
+"kilomètres"
+],
+0.3
+],
+[
+"p4",
+"Ils n'ont qu'une gourde. Ils marcheront de nuit.",
+[],
+0.3
+],
+[
+"p5",
+"Et ils se disputent. Sur la route, sur leur père, sur le passé.",
+[],
+0.3
+],
+[
+"p6",
+"Chacun marche de son côté. À dix mètres l'un de l'autre.",
+[],
+0.3
+],
+[
+"p7",
+"La deuxième nuit, le plus jeune s'effondre.",
+[
+"s'effondre"
+],
+0.3
+],
+[
+"p8",
+"« Hé… hé ! Réveille-toi ! »",
+[],
+0.3
+],
+[
+"p9",
+"Alors l'aîné le soulève. Et le porte sur son dos. Pendant des kilomètres.",
+[],
+0.3
+],
+[
+"p10",
+"Pour le garder éveillé, il lui raconte leurs souvenirs d'enfance.",
+[
+"souvenirs",
+"d'enfance"
+],
+0.3
+],
+[
+"p11",
+"La cabane dans l'arbre. Le vélo volé. La fois où ils ont fait pleurer la maîtresse.",
+[],
+0.3
+],
+[
+"p12",
+"Dans son dos, le petit frère sourit.",
+[],
+0.3
+],
+[
+"p13",
+"À l'aube, une route. Un camion s'arrête.",
+[
+"route"
+],
+0.3
+],
+[
+"p14",
+"Dans la cabine, l'aîné tend la gourde à son frère.",
+[],
+0.3
+],
+[
+"p15",
+"Il reste une gorgée.",
+[
+"une",
+"gorgée"
+],
+0.3
+],
+[
+"p16",
+"L'aîné n'y avait jamais touché. Pas une seule fois.",
+[
+"jamais",
+"touché"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

@@ -1,0 +1,138 @@
+{
+"titre": "Seule en mer",
+"lignes": [
+[
+"p0",
+"À trois mille kilomètres de la première terre, une baleine percute son bateau.",
+[
+"baleine"
+],
+0.3
+],
+[
+"p1",
+"Elle s'appelle Clara. Elle fait le tour du monde. Seule.",
+[],
+0.3
+],
+[
+"p2",
+"Jusqu'à cette seconde, tout allait bien.",
+[],
+0.3
+],
+[
+"p3",
+"La coque se fend. L'eau entre.",
+[
+"fend"
+],
+0.3
+],
+[
+"p4",
+"Elle colmate avec un sac-poubelle, du silicone… et ses propres chaussures.",
+[
+"chaussures"
+],
+0.3
+],
+[
+"p5",
+"Elle écope pendant 18 heures. Sans s'arrêter.",
+[
+"18",
+"heures"
+],
+0.3
+],
+[
+"p6",
+"Elle s'effondre. Il lui reste 4 litres d'eau.",
+[
+"4",
+"litres"
+],
+0.3
+],
+[
+"p7",
+"Alors elle fabrique un dessalinisateur. Une bâche, une casserole, le soleil.",
+[],
+0.3
+],
+[
+"p8",
+"Une goutte. Puis deux. Elle rit toute seule au milieu de l'océan.",
+[],
+0.3
+],
+[
+"p9",
+"Jour 9. Un orage. Elle remplit tout ce qu'elle trouve, en dansant sous la pluie.",
+[
+"Jour",
+"9"
+],
+0.3
+],
+[
+"p10",
+"Jour 14. Un cargo, à l'horizon.",
+[
+"Jour",
+"14"
+],
+0.3
+],
+[
+"p11",
+"Elle crie. Elle agite les bras. Il ne la voit pas.",
+[
+"pas"
+],
+0.3
+],
+[
+"p12",
+"Il lui reste une seule chose. Sa dernière fusée de détresse.",
+[
+"dernière",
+"fusée"
+],
+0.3
+],
+[
+"p13",
+"Elle tire.",
+[],
+0.3
+],
+[
+"p14",
+"Une seconde. Deux. Puis le cargo fait demi-tour.",
+[
+"fait",
+"demi-tour"
+],
+0.3
+],
+[
+"p15",
+"Une semaine plus tard, on lui propose de rentrer chez elle.",
+[],
+0.3
+],
+[
+"p16",
+"Elle a dit non. Son tour du monde n'est pas fini.",
+[
+"pas",
+"fini"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

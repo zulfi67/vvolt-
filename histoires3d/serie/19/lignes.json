@@ -1,0 +1,133 @@
+{
+"titre": "Le chat qui a fait l'école de commerce",
+"lignes": [
+[
+"p0",
+"Ce chat a négocié un meilleur salaire que son maître.",
+[
+"meilleur",
+"salaire"
+],
+0.3
+],
+[
+"p1",
+"Tout commence un lundi. Paul verse les croquettes. Le chat le fixe… et s'en va.",
+[
+"s'en",
+"va"
+],
+0.3
+],
+[
+"p2",
+"Le lendemain, un papier l'attend sur la table.",
+[],
+0.3
+],
+[
+"p3",
+"En lettres capitales : « Nouveau contrat alimentaire ».",
+[
+"",
+"Nouveau",
+"contrat",
+"alimentaire",
+""
+],
+0.3
+],
+[
+"p4",
+"Paul éclate de rire. Il déchire le contrat.",
+[],
+0.3
+],
+[
+"p5",
+"Erreur. Le chat lance une grève.",
+[
+"grève"
+],
+0.3
+],
+[
+"p6",
+"Il s'assoit devant la télé. Pile pendant le match.",
+[],
+0.3
+],
+[
+"p7",
+"Il miaule à trois heures du matin. Tous les soirs.",
+[],
+0.3
+],
+[
+"p8",
+"Paul craque. Il fait une contre-proposition. Sur papier.",
+[],
+0.3
+],
+[
+"p9",
+"Le chat la pousse lentement… du bout de la patte… jusqu'au bord de la table.",
+[],
+0.3
+],
+[
+"p10",
+"Et la fait tomber. En le regardant droit dans les yeux.",
+[
+"tomber"
+],
+0.3
+],
+[
+"p11",
+"Trois jours de tensions. Des regards. Des silences.",
+[],
+0.3
+],
+[
+"p12",
+"Enfin, accord trouvé.",
+[
+"accord",
+"trouvé"
+],
+0.3
+],
+[
+"p13",
+"Le chat signe. Avec sa patte pleine d'encre.",
+[],
+0.3
+],
+[
+"p14",
+"Depuis, tout va bien. Le chat ronronne. Paul dort.",
+[],
+0.3
+],
+[
+"p15",
+"Mais ce matin, sur la fiche de paie de Paul, une nouvelle ligne est apparue…",
+[],
+0.3
+],
+[
+"p16",
+"« Cotisation chat. »",
+[
+"",
+"Cotisation",
+"chat",
+""
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

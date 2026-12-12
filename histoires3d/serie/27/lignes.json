@@ -1,0 +1,122 @@
+{
+"titre": "Le perroquet témoin",
+"lignes": [
+[
+"p0",
+"Le seul témoin du cambriolage… est un perroquet.",
+[
+"perroquet"
+],
+0.3
+],
+[
+"p1",
+"Le salon est retourné. Les bijoux ont disparu. Lui seul a tout vu.",
+[],
+0.3
+],
+[
+"p2",
+"Alors la police l'emmène au commissariat. Pour un interrogatoire.",
+[
+"interrogatoire"
+],
+0.3
+],
+[
+"p3",
+"« Alors, mon petit. Qu'est-ce que tu as vu ? »",
+[],
+0.3
+],
+[
+"p4",
+"Le perroquet répète tout… dans le désordre. Avec la voix de tous ceux qu'il connaît.",
+[],
+0.3
+],
+[
+"p5",
+"« Où sont les clés ? » Avec la voix de la boulangère.",
+[
+"boulangère"
+],
+0.3
+],
+[
+"p6",
+"« Chérie, tu as éteint le four ? » Avec la voix du voisin.",
+[
+"voisin"
+],
+0.3
+],
+[
+"p7",
+"Le jeune policier pouffe de rire. Le commissaire, lui, s'énerve.",
+[],
+0.3
+],
+[
+"p8",
+"« C'est inutile. On arrête tout. »",
+[],
+0.3
+],
+[
+"p9",
+"Mais soudain, le perroquet siffle. Une sonnerie. Une vieille chanson très particulière.",
+[
+"siffle"
+],
+0.3
+],
+[
+"p10",
+"Le jeune policier arrête de rire. Il connaît cette sonnerie.",
+[],
+0.3
+],
+[
+"p11",
+"C'est celle du téléphone… du commissaire.",
+[
+"commissaire"
+],
+0.3
+],
+[
+"p12",
+"Et le perroquet ajoute. Avec sa voix à lui.",
+[],
+0.3
+],
+[
+"p13",
+"« Le butin est dans le coffre de ma voiture. »",
+[
+"coffre",
+"de",
+"ma",
+"voiture"
+],
+0.3
+],
+[
+"p14",
+"Le jeune policier sort les menottes. Doucement.",
+[],
+0.3
+],
+[
+"p15",
+"Le perroquet a été décoré. Il a même une médaille.",
+[
+"médaille"
+],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

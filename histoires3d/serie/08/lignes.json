@@ -1,0 +1,128 @@
+{
+"titre": "Le babysitting",
+"lignes": [
+[
+"p0",
+"Chloé a accepté le babysitting le mieux payé de sa vie. Elle aurait dû refuser.",
+[
+"refuser"
+],
+0.3
+],
+[
+"p1",
+"Une grande maison. Un bébé de six mois. Et une liste de règles.",
+[
+"règles"
+],
+0.3
+],
+[
+"p2",
+"Règle numéro quatre…",
+[],
+0.3
+],
+[
+"p3",
+"Elle rit. Un bébé de six mois, ça ne parle pas.",
+[],
+0.3
+],
+[
+"p4",
+"À vingt-trois heures, l'écoute-bébé grésille.",
+[
+"grésille"
+],
+0.3
+],
+[
+"p5",
+"Une voix grave. Adulte. « Chloé… viens me voir. »",
+[
+"voir"
+],
+0.3
+],
+[
+"p6",
+"Elle ne répond pas. Règle numéro quatre.",
+[],
+0.3
+],
+[
+"p7",
+"Mais elle monte quand même. Marche après marche.",
+[],
+0.3
+],
+[
+"p8",
+"La chambre du bébé. Le berceau est vide.",
+[
+"vide"
+],
+0.3
+],
+[
+"p9",
+"La fenêtre est grande ouverte. Le rideau bouge.",
+[],
+0.3
+],
+[
+"p10",
+"Derrière elle, l'écoute-bébé parle encore : « Je suis en bas. »",
+[
+"en",
+"bas"
+],
+0.3
+],
+[
+"p11",
+"En bas, la porte d'entrée s'ouvre. Lentement.",
+[
+"Lentement"
+],
+0.3
+],
+[
+"p12",
+"Ce sont les parents. Ils rentrent en avance… avec le bébé dans les bras.",
+[],
+0.3
+],
+[
+"p13",
+"« On l'avait emmené avec nous. Tout va bien ? »",
+[],
+0.3
+],
+[
+"p14",
+"Chloé tremble : « Alors… qui m'a appelée ? »",
+[
+"appelée"
+],
+0.3
+],
+[
+"p15",
+"La mère pâlit. « Chloé… On n'a pas d'écoute-bébé. »",
+[
+"pas"
+],
+0.3
+],
+[
+"p16",
+"Sur la table basse, la petite lumière rouge clignote encore.",
+[],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}

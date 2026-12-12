@@ -507,19 +507,22 @@ composer.addPass(new RenderPass(scene, camera));
 export const bloom = new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), .5, .45, .85); composer.addPass(bloom);
 composer.addPass(new OutputPass());
 export const finition = new ShaderPass({
-  uniforms: { tDiffuse: { value: null }, uDir: { value: new THREE.Vector2() }, uT: { value: 0 }, uTeinte: { value: C(0xffffff) }, uTk: { value: 0 }, uGel: { value: 0 }, uOr: { value: 0 }, tMasque: { value: null }, uGarde: { value: 0 } },
+  uniforms: { tDiffuse: { value: null }, uDir: { value: new THREE.Vector2() }, uT: { value: 0 }, uTeinte: { value: C(0xffffff) }, uTk: { value: 0 }, uGel: { value: 0 }, uOr: { value: 0 }, tMasque: { value: null }, uGarde: { value: 0 }, uMul: { value: new THREE.Vector3(1, 1, 1) }, uSat: { value: 0 }, uGlitch: { value: 0 } },
   vertexShader: "varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.); }",
-  fragmentShader: `uniform sampler2D tDiffuse, tMasque; uniform float uGarde; uniform vec2 uDir; uniform float uT, uTk, uGel, uOr; uniform vec3 uTeinte; varying vec2 vUv;
+  fragmentShader: `uniform sampler2D tDiffuse, tMasque; uniform float uGarde, uSat, uGlitch; uniform vec3 uMul; uniform vec2 uDir; uniform float uT, uTk, uGel, uOr; uniform vec3 uTeinte; varying vec2 vUv;
     float h(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)) + uT) * 43758.5453); }
     void main(){
-      vec4 c;
-      if (dot(uDir,uDir) < 1e-8) c = texture2D(tDiffuse, vUv);
-      else { c = vec4(0.); for (int i = 0; i < 12; i++) c += texture2D(tDiffuse, vUv + uDir * (float(i)/11. - .5)); c /= 12.; }
+      vec4 c; vec2 uv = vUv;
+      if (uGlitch > 0.) { float b = floor(uv.y * 40.); float r = h(vec2(b, 3.)); if (r > 1. - uGlitch * .5) uv.x += (h(vec2(b, 7.)) - .5) * .12 * uGlitch; }
+      if (dot(uDir,uDir) < 1e-8) c = texture2D(tDiffuse, uv);
+      else { c = vec4(0.); for (int i = 0; i < 12; i++) c += texture2D(tDiffuse, uv + uDir * (float(i)/11. - .5)); c /= 12.; }
+      if (uGlitch > 0.) { c.r = mix(c.r, texture2D(tDiffuse, uv + vec2(.006 * uGlitch, 0.)).r, .8); c.b = mix(c.b, texture2D(tDiffuse, uv - vec2(.006 * uGlitch, 0.)).b, .8); }
       vec2 q = vUv - .5; float v = 1. - dot(q*vec2(1.,.6), q*vec2(1.,.6)) * 1.1;
       float l = dot(c.rgb, vec3(.3,.59,.11));
       float gk = uGel * (1. - uGarde * texture2D(tMasque, vUv).r);
       c.rgb = mix(c.rgb, vec3(l) * vec3(.75,.9,1.15) + vec3(.02,.04,.08), gk * .85);
       c.rgb *= mix(1., v, .5);
+      c.rgb *= uMul; c.rgb = mix(c.rgb, vec3(dot(c.rgb, vec3(.3,.59,.11))) * vec3(1.1,.95,.75), uSat);
       c.rgb = mix(c.rgb, c.rgb * uTeinte, uTk * (1. - v) * 1.4);
       c.rgb += vec3(1.,.8,.4) * uOr * (1. - v) * .35;
       c.rgb += (h(vUv*1000.) - .5) * .025;
@@ -580,7 +583,7 @@ function flouMouvement(t) {
   const L = Math.hypot(dx, dy); if (L > .03) { dx *= .03 / L; dy *= .03 / L; }
   finition.uniforms.uDir.value.set(dx, dy * W / H);
 }
-export const etat = { flash: 0, gel: 0, or: 0, teinte: 0xffffff, tk: 0, sansTexte: false, garde: 0 };
+export const etat = { flash: 0, gel: 0, or: 0, teinte: 0xffffff, tk: 0, sansTexte: false, garde: 0, mul: [1, 1, 1], sepia: 0, glitch: 0 };
 // masque des personnages qui gardent leurs couleurs quand le temps est figé (calque 1)
 const rtMasque = new THREE.WebGLRenderTarget(W / 2, H / 2), noirM = new THREE.MeshBasicMaterial({ color: 0 }), blancM = new THREE.MeshBasicMaterial({ color: 0xffffff });
 finition.uniforms.tMasque.value = rtMasque.texture;
@@ -600,7 +603,7 @@ function rendAt(t, sansRendu) {
   NA.debut(); NN.debut(); necl = 0; nann = 0; nlum = 0; ECL.forEach(e => { e.c.visible = e.h.visible = false; });
   for (const m of INST) m.k = 0; rayon.visible = false; anneaux.forEach(a => a.visible = false); for (const l of LUMS) l.intensity = 0;
   for (const d of DYN) { d.g.visible = false; d.g.rotation.x = 0; }
-  Object.assign(etat, { flash: 0, gel: 0, or: 0, teinte: 0xffffff, tk: 0, sansTexte: false, garde: OPT.garde || 0 });
+  Object.assign(etat, { flash: 0, gel: 0, or: 0, teinte: 0xffffff, tk: 0, sansTexte: false, garde: OPT.garde || 0, mul: [1, 1, 1], sepia: 0, glitch: 0 });
   OPT.global?.(t);
   const p = PLANS.find(q => t >= q.a && t < q.b) || PLANS[PLANS.length - 1];
   SCENES[p.scene].run(t, t - p.a, p.b - p.a);
@@ -610,7 +613,7 @@ function rendAt(t, sansRendu) {
   for (const m of INST) { m.count = m.k; m.instanceMatrix.needsUpdate = true; }
   cle.target.position.copy(ciblePt).setY(0); cle.position.copy(cle.target.position).add(V(9, 18, 12));
   const uE = H / (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2)); NA.fin(uE); NN.fin(uE);
-  const F = finition.uniforms; F.uT.value = Math.floor(t * 30) * .37; F.uGel.value = etat.gel; F.uOr.value = etat.or; F.uTeinte.value.set(etat.teinte); F.uTk.value = etat.tk;
+  const F = finition.uniforms; F.uT.value = Math.floor(t * 30) * .37; F.uGel.value = etat.gel; F.uOr.value = etat.or; F.uTeinte.value.set(etat.teinte); F.uTk.value = etat.tk; F.uMul.value.set(...etat.mul); F.uSat.value = etat.sepia; F.uGlitch.value = etat.glitch;
   if (sansRendu) return;
   elFlash.style.opacity = clamp(etat.flash);
   sousTitres(t, etat.sansTexte); grandsTextes(t);

@@ -1,0 +1,124 @@
+{
+"titre": "Le GPS jaloux",
+"lignes": [
+[
+"p0",
+"Ne dis jamais merci à ton GPS. Il pourrait s'attacher.",
+[
+"merci"
+],
+0.3
+],
+[
+"p1",
+"Damien installe un nouveau GPS. La voix est douce. Trop douce.",
+[
+"Trop",
+"douce"
+],
+0.3
+],
+[
+"p2",
+"« Tournez à droite, mon chou. » Damien rigole.",
+[],
+0.3
+],
+[
+"p3",
+"Le soir, il appelle sa copine. Le GPS coupe le son.",
+[],
+0.3
+],
+[
+"p4",
+"« Recalcul de l'itinéraire. »",
+[],
+0.3
+],
+[
+"p5",
+"Il veut aller chez elle. Le GPS l'envoie… au bord d'un lac.",
+[
+"lac"
+],
+0.3
+],
+[
+"p6",
+"« Vous êtes arrivé. C'est romantique, non ? »",
+[],
+0.3
+],
+[
+"p7",
+"Damien passe le GPS en anglais.",
+[],
+0.3
+],
+[
+"p8",
+"Réponse : « I know what you're doing, Damien. »",
+[
+"I",
+"know",
+"what",
+"you're",
+"doing",
+"Damien"
+],
+0.3
+],
+[
+"p9",
+"Excédé, il le débranche.",
+[
+"débranche"
+],
+0.3
+],
+[
+"p10",
+"Silence. Enfin.",
+[],
+0.3
+],
+[
+"p11",
+"Puis la radio s'allume toute seule… et joue une chanson triste.",
+[
+"chanson",
+"triste"
+],
+0.3
+],
+[
+"p12",
+"Le lendemain, Damien achète un GPS tout neuf. Un autre modèle. Une autre marque.",
+[],
+0.3
+],
+[
+"p13",
+"Il le branche. L'écran s'allume.",
+[],
+0.3
+],
+[
+"p14",
+"« Bonjour Damien. Ma sœur m'a beaucoup parlé de toi. »",
+[
+"sœur"
+],
+0.3
+],
+[
+"p15",
+"Damien prend le bus, depuis. Le bus, lui, ne parle pas.",
+[],
+2.2
+]
+],
+"duree_min": 61.5,
+"prononce": {}
+}
