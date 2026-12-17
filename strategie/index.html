@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>body{margin:0}</style>
+<title>Stratégie marketing VVolt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0c0f1a,#e8ecfb);--mute:light-dark(#4a5068,#a2aac6);--zone:light-dark(#eef2ff,#121a33);--line:light-dark(#c9d2f5,#26315a);--cobalt:#1240e0;--hi:light-dark(#1240e0,#7d98ff);--good:light-dark(#0d7a4f,#4fd39b);--bad:light-dark(#b42318,#ff8a7a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk","Segoe UI",system-ui,sans-serif;margin:0;line-height:1.05}
+p,ul{margin:0}
+html{scroll-padding-top:24px}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.strip{background:var(--cobalt);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(28px,4vw,56px))}
+.strip .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px 48px;align-items:end}
+.strip h1{font-size:clamp(32px,5vw,52px);font-weight:700;letter-spacing:-0.02em}
+.strip .sub{opacity:.85;margin-top:10px;font-size:17px}
+.key{background:#fff;color:#0c0f1a;border-radius:6px;padding:18px 20px}
+.key h2{font-size:18px;margin-bottom:8px}
+.key ol{margin:0;padding-left:20px;display:grid;gap:6px;font-size:15px}
+.scroll{display:flex;gap:8px;margin-top:24px;overflow-x:auto}
+.scroll a{flex:none;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.5);padding:10px 14px;border-radius:6px;font-weight:600;font-size:15px}
+.scroll a:hover,.scroll a:focus-visible{background:#fff;color:#1240e0;outline:none}
+@media(max-width:800px){.strip .wrap{grid-template-columns:1fr}}
+
+section{border-top:1px solid var(--line)}
+.head{display:grid;gap:8px;max-width:760px;margin-bottom:24px}
+.head h2{font-size:clamp(26px,3.4vw,38px);font-weight:700;color:var(--hi)}
+.head p{color:var(--mute)}
+.grid{display:grid;gap:3px;background:var(--line);border:3px solid var(--line);border-radius:6px;overflow:hidden}
+.box{background:var(--bg);padding:16px 16px 18px;display:flex;flex-direction:column;gap:10px}
+.box h3{font-size:18px;font-weight:600}
+.box h3 small{display:block;font:500 13px Inter,sans-serif;color:var(--mute);margin-top:3px}
+.box ul{padding-left:18px;display:grid;gap:6px;font-size:15px;line-height:1.45}
+.box li::marker{color:var(--hi)}
+.zone{background:var(--zone)}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.plus h3{color:var(--good)}.minus h3{color:var(--bad)}
+.letter{font-family:"Space Grotesk",sans-serif;font-size:40px;line-height:1;font-weight:700;color:var(--hi)}
+@media(max-width:1000px){.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.g2,.g3,.g4{grid-template-columns:1fr}}
+
+.forces{display:grid;gap:12px}
+.force{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:8px 24px;align-items:start;border-bottom:1px solid var(--line);padding-bottom:14px}
+.force b{font-family:"Space Grotesk",sans-serif;font-size:18px}
+.meter{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.track{flex:1;height:12px;background:var(--zone);border-radius:3px;overflow:hidden}
+.track i{display:block;height:100%;background:var(--hi)}
+.lvl{font-weight:600;font-size:14px;min-width:5.5em}
+.force p{color:var(--mute);font-size:15px}
+@media(max-width:700px){.force{grid-template-columns:1fr}}
+.verdict{margin-top:20px;background:var(--zone);border-radius:6px;padding:16px 18px;font-size:16px}
+.verdict b{color:var(--hi)}
+
+.range{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:4px}
+.tier{border:1px solid var(--line);border-radius:6px;padding:10px;display:grid;gap:2px;font-size:14px}
+.tier b{font-family:"Space Grotesk",sans-serif;font-size:20px}
+.tier span{color:var(--mute)}
+@media(max-width:700px){.range{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.check{margin-top:20px;display:grid;gap:8px}
+.check div{display:grid;grid-template-columns:auto 1fr;gap:12px;font-size:15px;align-items:start}
+.tag{font:600 13px Inter,sans-serif;padding:3px 8px;border-radius:4px;background:var(--zone);color:var(--hi);white-space:nowrap}
+.note{color:var(--mute);font-size:14px;margin-top:16px;max-width:90ch}
+</style>
+</head>
+<body>
+
+<header class="band strip">
+  <div class="wrap">
+    <div>
+      <h1>Stratégie marketing VVolt</h1>
+      <p class="sub">Le projet VVolt passé au SWOT, au PESTEL, aux 5 forces de Porter et au mix marketing.</p>
+      <nav class="scroll" aria-label="Sections">
+        <a href="#swot">SWOT</a><a href="#pestel">PESTEL</a><a href="#porter">5 forces de Porter</a><a href="#mix">Mix marketing (4P)</a>
+      </nav>
+    </div>
+    <div class="key">
+      <h2>Ce qu'il faut retenir</h2>
+      <ol>
+        <li>Le besoin est réel et le marché du vélo porte le projet, mais l'idée est facile à copier : il faut aller vite.</li>
+        <li>Les premiers clients à viser sont les livreurs et les vélotafeurs, puis les mairies pour les gros volumes.</li>
+        <li>L'offre doit être simplifiée : une gamme claire en trois niveaux, avec l'abonnement en option.</li>
+      </ol>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="band" id="swot">
+    <div class="wrap">
+      <div class="head">
+        <h2>SWOT</h2>
+        <p>Forces et faiblesses internes du projet, opportunités et menaces de son environnement.</p>
+      </div>
+      <div class="grid g2">
+        <div class="box plus">
+          <h3>Forces<small>Interne · positif</small></h3>
+          <ul>
+            <li>Un produit tout-en-un que personne ne propose : dynamo, stockage, USB-C et induction</li>
+            <li>Une énergie gratuite et propre, produite en pédalant</li>
+            <li>Une gamme qui va de 40 € à 300 €, pour les particuliers et les pros</li>
+            <li>L'abonnement apporte des revenus réguliers et fidélise le client</li>
+          </ul>
+        </div>
+        <div class="box minus">
+          <h3>Faiblesses<small>Interne · négatif</small></h3>
+          <ul>
+            <li>Marque inconnue, pas encore de produit fabriqué</li>
+            <li>Une dynamo produit peu (environ 3 W) : la recharge est lente</li>
+            <li>Coûts de fabrication et de certification élevés pour une jeune entreprise</li>
+            <li>Trop d'offres différentes : le client peut s'y perdre</li>
+          </ul>
+        </div>
+        <div class="box plus zone">
+          <h3>Opportunités<small>Externe · positif</small></h3>
+          <ul>
+            <li>Le vélo se développe en ville : pistes cyclables, vélotaf</li>
+            <li>De plus en plus de livreurs à vélo, qui dépendent de leur téléphone</li>
+            <li>L'écologie et la mobilité douce séduisent</li>
+            <li>Les mairies cherchent des services en plus pour leurs vélos en libre-service</li>
+          </ul>
+        </div>
+        <div class="box minus zone">
+          <h3>Menaces<small>Externe · négatif</small></h3>
+          <ul>
+            <li>Les vélos électriques ont souvent déjà un port USB</li>
+            <li>Les batteries externes sont bon marché et partout</li>
+            <li>Une grande enseigne de sport peut copier l'idée</li>
+            <li>Règles de plus en plus strictes sur les batteries au lithium</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="pestel">
+    <div class="wrap">
+      <div class="head">
+        <h2>PESTEL</h2>
+        <p>Les facteurs extérieurs qui peuvent influencer le projet sur le long terme.</p>
+      </div>
+      <div class="grid g3">
+        <div class="box"><span class="letter">P</span><h3>Politique</h3><ul><li>Plans vélo et pistes cyclables financés par l'État et les villes</li><li>Les mairies achètent par appels d'offres : il faut savoir y répondre</li></ul></div>
+        <div class="box"><span class="letter">É</span><h3>Économique</h3><ul><li>Pouvoir d'achat serré : l'abonnement permet d'étaler le prix</li><li>Le prix du lithium fait varier le coût des batteries</li></ul></div>
+        <div class="box"><span class="letter">S</span><h3>Social</h3><ul><li>Plus de gens vont au travail à vélo</li><li>Le téléphone est devenu indispensable : GPS, paiement, travail</li></ul></div>
+        <div class="box"><span class="letter">T</span><h3>Technologique</h3><ul><li>L'USB-C est devenu le chargeur commun en Europe</li><li>La recharge par induction (Qi2) se généralise</li><li>Les batteries sont de plus en plus légères et puissantes</li></ul></div>
+        <div class="box"><span class="letter">E</span><h3>Environnemental</h3><ul><li>Énergie renouvelable produite en pédalant</li><li>Mais la batterie a un impact : il faut prévoir la reprise et le recyclage</li></ul></div>
+        <div class="box"><span class="letter">L</span><h3>Légal</h3><ul><li>Marquage CE obligatoire</li><li>Règlement européen sur les batteries : collecte et recyclage</li><li>Garantie légale de 2 ans et droit de rétractation de 14 jours</li><li>Vendre une assurance exige un assureur partenaire</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="porter">
+    <div class="wrap">
+      <div class="head">
+        <h2>Les 5 forces de Porter</h2>
+        <p>Plus une force est forte, plus elle rend le secteur difficile et réduit la rentabilité.</p>
+      </div>
+      <div class="forces" id="forces"></div>
+      <p class="verdict"><b>Conclusion :</b> le secteur est attractif sur la niche du « vélo qui recharge le téléphone », mais l'entrée y est facile. La protection de VVolt viendra de la marque, de la rapidité de lancement et des contrats signés avec les mairies.</p>
+    </div>
+  </section>
+
+  <section class="band" id="mix">
+    <div class="wrap">
+      <div class="head">
+        <h2>Mix marketing (4P)</h2>
+        <p>Les quatre décisions qui transforment l'analyse en actions concrètes, alignées entre elles et avec la cible.</p>
+      </div>
+      <div class="grid g2">
+        <div class="box">
+          <h3>Produit<small>Le cœur de l'offre</small></h3>
+          <ul>
+            <li><b>Problème résolu :</b> ne plus tomber en panne de téléphone à vélo</li>
+            <li><b>Atouts distinctifs :</b> énergie produite en roulant, stockée, USB-C et induction</li>
+            <li><b>Services associés :</b> garantie, remplacement sous 48 h, assurance, échange de batterie</li>
+            <li><b>Marque et emballage :</b> univers « nuit et lumière orange », boîte en carton recyclé, notice illustrée</li>
+          </ul>
+          <div class="range" aria-label="Gamme">
+            <div class="tier"><span>Entrée</span><b>40 €</b><span>Batterie seule</span></div>
+            <div class="tier"><span>Milieu</span><b>69,99 €</b><span>Kit avec dynamo</span></div>
+            <div class="tier"><span>Premium</span><b>189,99 €</b><span>Kit Pro</span></div>
+            <div class="tier"><span>Pros</span><b>300 €</b><span>Par batterie</span></div>
+          </div>
+        </div>
+        <div class="box">
+          <h3>Prix<small>Refléter la valeur perçue en restant compétitif</small></h3>
+          <ul>
+            <li><b>Coûts :</b> le prix de 40 € doit couvrir batterie et régulateur avec une marge : à vérifier avec un fabricant</li>
+            <li><b>Valeur perçue :</b> une batterie externe coûte 25 à 30 € ; VVolt vaut plus car elle se recharge seule</li>
+            <li><b>Positionnement :</b> milieu de gamme accessible, avec une version premium</li>
+            <li><b>Élasticité :</b> ce n'est pas un produit de première nécessité ; l'abonnement de 50 à 90 € par mois aide à faire passer le prix du Pro</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Place<small>Être disponible là où le client cherche</small></h3>
+          <ul>
+            <li><b>Site VVolt :</b> vente directe, maîtrise de l'expérience et de la marge</li>
+            <li><b>Vélocistes partenaires :</b> le client voit le produit et peut le faire monter</li>
+            <li><b>Professionnels :</b> vente directe et réponse aux appels d'offres des mairies</li>
+            <li><b>Logistique :</b> livraison à domicile, retours simples, reprise des batteries usagées</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Promotion<small>Informer, convaincre, rappeler</small></h3>
+          <ul>
+            <li><b>Message :</b> « Tes jambes rechargent ton téléphone. »</li>
+            <li><b>Digital :</b> vidéos de trajets sur TikTok et Instagram, avant/après de la batterie du téléphone</li>
+            <li><b>Bouche-à-oreille :</b> kits prêtés à des livreurs et à des créateurs vélo</li>
+            <li><b>Relations publiques :</b> presse locale, salons vélo, démonstrations en mairie</li>
+            <li><b>Mesure :</b> taux de conversion du site et engagement sur les réseaux</li>
+          </ul>
+        </div>
+      </div>
+      <div class="check">
+        <div><span class="tag">Cohérence</span><span>Le message écologique et pratique colle au produit, au prix accessible et aux canaux choisis par une cible jeune et urbaine.</span></div>
+        <div><span class="tag">À corriger</span><span>Cinq offres et trois abonnements, c'est trop pour un lancement. Mieux vaut lancer le kit à 69,99 € et garder le reste pour plus tard.</span></div>
+      </div>
+      <p class="note">Les prix reprennent les offres des sites VVolt. Les niveaux des forces de Porter sont des estimations à justifier à l'oral.</p>
+    </div>
+  </section>
+</main>
+
+<script>
+{
+  const F = [
+    ['Rivalité entre concurrents', 'Moyenne', 50, 'Chargeurs de dynamo et batteries externes existent, mais presque personne ne vend un kit complet.'],
+    ['Menace de nouveaux entrants', 'Forte', 85, 'La technique est simple et peu protégée : une autre marque peut lancer la même idée rapidement.'],
+    ['Produits de substitution', 'Forte', 80, 'Batterie externe, recharge au bureau, vélo électrique avec port USB.'],
+    ['Pouvoir des fournisseurs', 'Moyen à fort', 65, 'Les cellules au lithium viennent surtout d\'Asie, et une petite marque commande de petits volumes.'],
+    ['Pouvoir des clients', 'Moyen', 50, 'Les particuliers comparent facilement en ligne ; les mairies, qui achètent en gros, négocient fort.']
+  ];
+  document.getElementById('forces').innerHTML = F.map(f =>
+    '<div class="force"><b>' + f[0] + '</b><div><div class="meter"><span class="track"><i style="width:' + f[2] + '%"></i></span><span class="lvl">' + f[1] + '</span></div><p>' + f[3] + '</p></div></div>'
+  ).join('');
+}
+</script>
+</body>
+</html>
