@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>body{margin:0}</style>
+<title>Lean canvas VVolt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0c0f1a,#e8ecfb);--mute:light-dark(#4a5068,#a2aac6);--zone:light-dark(#eef2ff,#121a33);--line:light-dark(#c9d2f5,#26315a);--cobalt:#1240e0;--hi:light-dark(#1240e0,#7d98ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk","Segoe UI",system-ui,sans-serif;margin:0;line-height:1.05}
+p,ul{margin:0}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.strip{background:var(--cobalt);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(24px,3.5vw,48px))}
+.strip .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.strip h1{font-size:clamp(32px,5vw,52px);font-weight:700;letter-spacing:-0.02em}
+.strip .sub{opacity:.85;margin-top:10px;font-size:17px}
+.uvp{background:#fff;color:#0c0f1a;border-radius:6px;padding:18px 20px}
+.uvp small{display:block;color:#4a5068;font-size:13px}
+.uvp b{display:block;font-family:"Space Grotesk",sans-serif;font-size:clamp(22px,2.6vw,30px);line-height:1.1;margin-top:4px}
+@media(max-width:760px){.strip .wrap{grid-template-columns:1fr}}
+
+.grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;background:var(--line);border:3px solid var(--line);border-radius:6px;overflow:hidden}
+.box{background:var(--bg);padding:16px 16px 18px;display:flex;flex-direction:column;gap:10px}
+.box h2{font-size:18px;font-weight:600;color:var(--hi)}
+.box h2 span{color:var(--mute);font-weight:500;font-size:13px;font-family:Inter,sans-serif;display:block;margin-top:2px}
+.box ul{padding-left:18px;display:grid;gap:6px;font-size:15px;line-height:1.45}
+.box li::marker{color:var(--hi)}
+.split{border-top:2px dashed var(--line);padding-top:12px;margin-top:4px;display:flex;flex-direction:column;gap:8px}
+.zone{background:var(--zone)}
+.big{font-family:"Space Grotesk",sans-serif;font-size:22px;line-height:1.15;font-weight:600}
+.money{display:grid;gap:6px}
+.row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-block:5px;font-size:15px}
+.row b{font-family:"Space Grotesk",sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums}
+.c2{grid-column:span 2}.c5{grid-column:span 5}.r2{grid-row:span 2}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.c2,.c5{grid-column:span 1}.r2{grid-row:auto}.uvpbox{grid-column:span 2}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.c2,.c5,.uvpbox{grid-column:auto}}
+.note{color:var(--mute);font-size:14px;margin-top:16px;max-width:90ch}
+</style>
+</head>
+<body>
+
+<header class="band strip">
+  <div class="wrap">
+    <div>
+      <h1>Lean Canvas VVolt</h1>
+      <p class="sub">La batterie de vélo qui se recharge en pédalant et recharge ton téléphone.</p>
+    </div>
+    <div class="uvp"><small>Proposition de valeur en une phrase</small><b>Ne plus jamais tomber en panne de téléphone à vélo, grâce à l'énergie de tes jambes.</b></div>
+  </div>
+</header>
+
+<main class="band">
+  <div class="wrap">
+    <div class="grid">
+      <section class="box c2 r2">
+        <h2>Problème</h2>
+        <ul>
+          <li>Le téléphone se vide pendant les trajets à vélo : GPS, musique, appels, appli de livraison.</li>
+          <li>Le froid de l'hiver vide les batteries encore plus vite.</li>
+          <li>Une batterie externe classique, il faut penser à la recharger sur une prise, et on oublie.</li>
+          <li>Rien ne permet de recharger plusieurs appareils en roulant.</li>
+        </ul>
+        <div class="split">
+          <h2>Alternatives existantes</h2>
+          <ul>
+            <li>Batterie externe classique (25 à 30 €)</li>
+            <li>Chargeur USB de dynamo, sans stockage : ne charge qu'en roulant</li>
+            <li>Vélo électrique avec port USB : très cher</li>
+            <li>Recharger au travail ou au café</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="box c2">
+        <h2>Solution</h2>
+        <ul>
+          <li>Une batterie fixée au vélo, rechargée par la dynamo quand on pédale</li>
+          <li>Un câble jusqu'au support du guidon pour charger le téléphone</li>
+          <li>Version Capsule : 4 ports USB-C + 2 plaques à induction</li>
+          <li>Un kit complet, prêt à monter en 15 minutes</li>
+        </ul>
+      </section>
+
+      <section class="box c2 r2 zone uvpbox">
+        <h2>Proposition de valeur unique</h2>
+        <p class="big">« Tes jambes rechargent ton téléphone. »</p>
+        <ul>
+          <li>Une énergie gratuite et propre, produite en pédalant</li>
+          <li>L'énergie est stockée : on recharge aussi à l'arrêt</li>
+          <li>Tout est inclus : batterie, dynamo, support, câbles</li>
+          <li>Étanche, pensée pour la route toute l'année</li>
+        </ul>
+      </section>
+
+      <section class="box c2">
+        <h2>Avantage concurrentiel</h2>
+        <ul>
+          <li>Le seul kit qui réunit dynamo, stockage, ports USB-C et induction</li>
+          <li>Abonnement avec échange de batterie au 6<sup>e</sup> mois</li>
+          <li>Partenariats avec les mairies et les loueurs, difficiles à copier une fois signés</li>
+        </ul>
+      </section>
+
+      <section class="box c2 r2">
+        <h2>Segments de clients</h2>
+        <ul>
+          <li>Les vélotafeurs en ville (trajet domicile-travail)</li>
+          <li>Les cyclotouristes et voyageurs à vélo</li>
+          <li>Les livreurs à vélo</li>
+          <li>Les pros : mairies (vélos en libre-service), loueurs de vélos, entreprises</li>
+        </ul>
+        <div class="split">
+          <h2>Early adopters <span>Les premiers à acheter</span></h2>
+          <ul>
+            <li>Les livreurs à vélo : leur téléphone est leur outil de travail toute la journée</li>
+            <li>Les vélotafeurs qui utilisent le GPS tous les jours</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="box c2">
+        <h2>Indicateurs clés de performance</h2>
+        <ul>
+          <li>Nombre de kits vendus et d'abonnés</li>
+          <li>Taux de réabonnement après 12 mois</li>
+          <li>Nombre de vélos équipés chez les pros</li>
+          <li>Taux de retours et de pannes</li>
+          <li>Visiteurs du site qui achètent (taux de conversion)</li>
+        </ul>
+      </section>
+
+      <section class="box c2">
+        <h2>Canaux</h2>
+        <ul>
+          <li>Le site VVolt</li>
+          <li>TikTok et Instagram : vidéos de trajets</li>
+          <li>Magasins de vélos partenaires</li>
+          <li>Salons et événements vélo</li>
+          <li>Démarchage direct des mairies et des loueurs</li>
+        </ul>
+      </section>
+
+      <section class="box c5">
+        <h2>Coûts</h2>
+        <ul>
+          <li>Fabrication : cellules de batterie, dynamo, régulateur, boîtier</li>
+          <li>Prototypes et certifications (marquage CE, étanchéité)</li>
+          <li>Site web et paiement en ligne</li>
+          <li>Publicité et réseaux sociaux</li>
+          <li>Livraison, stock et service après-vente</li>
+          <li>Assurance partenaire et stock de batteries pour les échanges</li>
+        </ul>
+      </section>
+
+      <section class="box c5">
+        <h2>Revenus</h2>
+        <div class="money">
+          <div class="row"><span>Batterie seule</span><b>40 €</b></div>
+          <div class="row"><span>Kit complet avec dynamo</span><b>69,99 €</b></div>
+          <div class="row"><span>Kit Pro (roue dynamo, induction)</span><b>189,99 €</b></div>
+          <div class="row"><span>Abonnements Essentiel, Confort, Premium (12 mois)</span><b>50 / 70 / 90 € par mois</b></div>
+          <div class="row"><span>Professionnels, achat direct</span><b>300 € la batterie</b></div>
+        </div>
+      </section>
+
+      <section class="box c5">
+        <h2>Coûts sociaux et environnementaux</h2>
+        <ul>
+          <li>Extraction du lithium et du cobalt pour les batteries</li>
+          <li>Émissions de CO₂ liées à la fabrication et au transport</li>
+          <li>Déchets électroniques en fin de vie</li>
+          <li>Emballages</li>
+        </ul>
+      </section>
+
+      <section class="box c5 zone">
+        <h2>Bénéfices sociaux et environnementaux</h2>
+        <ul>
+          <li>Énergie renouvelable produite par le corps : 0 émission à l'utilisation</li>
+          <li>Encourage le vélo plutôt que la voiture</li>
+          <li>Sécurité : téléphone, GPS et phare toujours chargés</li>
+          <li>Reprise et recyclage des batteries (échange de la formule Premium)</li>
+          <li>Un service en plus pour les usagers des vélos en libre-service</li>
+        </ul>
+      </section>
+    </div>
+    <p class="note">Les prix reprennent les offres des sites VVolt. Les coûts sont à chiffrer avec un fabricant.</p>
+  </div>
+</main>
+</body>
+</html>
